@@ -1088,6 +1088,28 @@ dialog.lb::backdrop{background:rgba(10,5,25,.7)}
  .xr .xr-stages li b{font-size:clamp(24px,2.6vw,38px);margin:0}
  .xr .xr-stages li p{max-width:32em;font-size:clamp(16px,1.3vw,18px)}
 }
+/* Discovery findings and quotes, styled like the home page "How I work" columns */
+.xr #x-discovery .xr-3{counter-reset:f;gap:0;margin-top:clamp(32px,5vw,64px)}
+.xr #x-discovery .xr-3 li,.xr #x-discovery .xr-3 li:nth-child(2),.xr #x-discovery .xr-3 li:nth-child(3){counter-increment:f;background:none;color:var(--ink);border:0;border-top:1px solid var(--line);border-radius:0;padding:clamp(24px,3.4vw,36px) 0 clamp(28px,4vw,48px)}
+.xr #x-discovery .xr-3 li:first-child{border-top:0;padding-top:0}
+.xr #x-discovery .xr-3 li::before{content:"0" counter(f);display:block;margin:0 0 clamp(14px,1.6vw,20px);font-size:14px;color:var(--accent);font-variant-numeric:tabular-nums}
+.xr #x-discovery .xr-3 li b{margin:0;font:500 clamp(24px,2vw,30px)/1.1 var(--f-display);letter-spacing:-.03em;color:var(--ink)}
+.xr #x-discovery .xr-3 li p,.xr #x-discovery .xr-3 li:nth-child(3) p{margin-top:clamp(14px,1.4vw,18px);max-width:34em;font-size:16px;line-height:1.55;color:var(--muted)}
+.xr #x-discovery .xr-3 .xr-stat{font:300 1.7em/1 var(--f-display);letter-spacing:-.04em;color:var(--accent)}
+.xr #x-discovery .xr-q{gap:0}
+.xr #x-discovery .xr-q figure{position:relative;margin:0;padding:clamp(24px,3.4vw,36px) 0 clamp(28px,4vw,48px);border:0;border-top:1px solid var(--line);border-radius:0;background:none;gap:clamp(20px,2vw,28px)}
+.xr #x-discovery .xr-q figure:first-child{border-top:0;padding-top:0}
+.xr #x-discovery .xr-q blockquote{position:relative;padding-top:18px;font:300 clamp(22px,1.9vw,28px)/1.18 var(--f-display);letter-spacing:-.03em;color:var(--accent);text-wrap:balance}
+.xr #x-discovery .xr-q blockquote::before{content:"";position:absolute;left:0;top:0;width:40px;height:2px;border-radius:2px;background:var(--accent)}
+@media(min-width:900px){
+ .xr #x-discovery .xr-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .xr #x-discovery .xr-3 li,.xr #x-discovery .xr-3 li:nth-child(2),.xr #x-discovery .xr-3 li:nth-child(3){border-top:0;border-left:1px solid var(--line);padding:0 clamp(24px,2.6vw,44px)}
+ .xr #x-discovery .xr-3 li:first-child{border-left:0;padding-left:0}
+ .xr #x-discovery .xr-3 li:last-child{padding-right:0}
+ .xr #x-discovery .xr-q{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(16px,2vw,28px)}
+ .xr #x-discovery .xr-q figure{border-top:0;border-left:1px solid var(--line);padding:0 clamp(24px,2.6vw,44px)}
+ .xr #x-discovery .xr-q figure:first-child{border-left:0;padding-left:0}
+}
 html,body{overflow-x:clip}
 </style>
 <link rel="stylesheet" href="assets/hero.css">
@@ -1761,7 +1783,7 @@ html,body{overflow-x:clip}
         <div class="kd-read rv"><p>I analyzed how customers interacted with the existing editor through product analytics, Hotjar session recordings, customer interviews, and competitor research.</p><p>I also compared the editing experience in Xara with typical business tools from Google and Microsoft, and analyzed how each handles everyday editing tasks.</p><p>The research highlighted three key issues:</p></div>
       </div>
       <ul class="tw-3 xr-3">
-        <li class="rv"><b>Limited feature discoverability</b><p>Essential tools were difficult to locate within the existing interface. For example, 60% of customers weren't using the image replacement feature, often importing images manually instead.</p></li>
+        <li class="rv"><b>Limited feature discoverability</b><p>Essential tools were difficult to locate within the existing interface. For example, <span class="xr-stat">60%</span> of customers weren't using the image replacement feature, often importing images manually instead.</p></li>
         <li class="rv"><b>Unfamiliar interaction patterns</b><p>The editor differed from established document editing tools customers regularly used, increasing the learning curve for basic tasks.</p></li>
         <li class="rv"><b>Inconsistent information hierarchy</b><p>Features had been introduced incrementally without a unified UX approach. Crowded menus, outdated iconography, and inconsistent controls made navigation and orientation difficult.</p></li>
       </ul>
