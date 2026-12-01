@@ -47,6 +47,9 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper
   header::before{height:calc(100% + 44px);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);background:linear-gradient(to bottom,color-mix(in srgb,var(--paper) 58%,transparent) 0,color-mix(in srgb,var(--paper) 30%,transparent) 60%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 48%,transparent 82%);mask-image:linear-gradient(to bottom,#000 0,#000 48%,transparent 82%)}
   header::after{height:calc(100% + 44px);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);-webkit-mask-image:linear-gradient(to bottom,#000 0,#000 70%,transparent 100%);mask-image:linear-gradient(to bottom,#000 0,#000 70%,transparent 100%)}
 }
+/* the blur is for the home page only: case studies keep the plain header */
+body:has(main#top[hidden]) header{background:color-mix(in srgb,var(--paper) 92%,transparent)}
+body:has(main#top[hidden]) header::before,body:has(main#top[hidden]) header::after{display:none}
 header .wrap{display:flex;justify-content:space-between;align-items:center;height:68px}
 .mark{font:600 20px/1 var(--f-display);letter-spacing:-.03em}
 nav ul{display:flex;gap:clamp(20px,3vw,44px);list-style:none;margin:0;padding:0}
