@@ -34,11 +34,14 @@
 .hv-h span{display:block}
 .hv-l2{color:var(--accent);font-weight:400;margin-top:.08em}
 .hv-sub{margin:clamp(24px,3vw,40px) 0 0;max-width:20em;font:400 clamp(20px,1.75vw,28px)/1.3 var(--f-display);letter-spacing:-.02em;color:var(--ink)}
-.hv-cta{display:inline-flex;align-items:center;gap:14px;height:56px;margin-top:clamp(32px,4vw,52px);padding:0 26px 0 30px;border-radius:99px;background:var(--plum);color:var(--ivory);font:500 17px/1 var(--f-body);transition:background .25s}
+.hv-cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px;margin-top:clamp(32px,4vw,52px)}
+.hv-cta{display:inline-flex;align-items:center;gap:14px;height:56px;padding:0 26px 0 30px;border-radius:99px;background:var(--plum);color:var(--ivory);font:500 17px/1 var(--f-body);transition:background .25s}
 .hv-cta:hover{background:color-mix(in srgb,var(--plum) 86%,#000)}
 .hv-cta-ar{display:inline-block;transition:transform .3s var(--hv-out)}
 .hv-cta:hover .hv-cta-ar{transform:translateY(3px)}
 .hv-cta:focus-visible{outline:2px solid var(--plum);outline-offset:4px}
+.hv-cta-2{padding:0 30px;background:transparent;color:var(--plum);box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--plum) 45%,transparent);transition:background .25s,box-shadow .25s,color .25s}
+.hv-cta-2:hover{background:color-mix(in srgb,var(--plum) 8%,transparent);box-shadow:inset 0 0 0 1.5px var(--plum)}
 
 /* ---------- figure + stage ---------- */
 .hv-fig{margin:0;width:100%;max-width:560px;justify-self:center}
