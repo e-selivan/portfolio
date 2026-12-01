@@ -1,7 +1,7 @@
 # portfolio
-# Ekaterina Selivanova
+# Katya Selivanova
 
-Personal portfolio of Ekaterina Selivanova, Senior Product Designer based in Berlin. The site presents selected case studies, work experience, a resume and contact details.
+Personal portfolio of Katya Selivanova, Senior Product Designer based in Berlin. The site presents selected case studies, how I work, a little about me, my experience, a resume and contact details.
 
 ## Selected work
 
@@ -14,8 +14,14 @@ Personal portfolio of Ekaterina Selivanova, Senior Product Designer based in Ber
 ## Project structure
 
 ```
-index.html          the whole website (HTML, CSS and JavaScript in one file)
-resume.html         resume page in English and German, linked from the About section
+index.html          the website: homepage and case studies (base styles and scripts are inline)
+assets/             styles and scripts for the homepage sections
+  hero.css/.js        interactive hero ("From chaos to clarity")
+  work.css/.js        Work carousel
+  how-i-work.css/.js  How I work section and its illustrations
+  about.css           About and Experience
+  sections.css        section titles
+resume.html         resume page in English and German, linked from the Experience section
 resume-en.pdf       resume download (English)
 resume-de.pdf       resume download (German)
 o2-prototype.html   interactive prototype opened from the O2 case study (Testing & Validation)
@@ -29,7 +35,7 @@ The site is a static page. Case studies open on the same page and have their own
 1. Download or clone this repository.
 2. Open `index.html` in a browser.
 
-Keep the `media` folder, `resume.html`, the PDFs and `o2-prototype.html` next to `index.html`, otherwise images, videos and links will not work.
+Keep the `assets` and `media` folders, `resume.html`, the PDFs and `o2-prototype.html` next to `index.html`, otherwise images, videos and links will not work.
 
 ## Publish with GitHub Pages
 
@@ -54,4 +60,4 @@ Keep the `media` folder, `resume.html`, the PDFs and `o2-prototype.html` next to
 
 ## Copyright
 
-© 2026 Ekaterina Selivanova. All rights reserved. The case study content, images and videos may not be copied or reused without permission. Product and company names belong to their respective owners.
+© 2026 Katya Selivanova. All rights reserved. The case study content, images and videos may not be copied or reused without permission. Product and company names belong to their respective owners.

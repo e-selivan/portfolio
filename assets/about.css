@@ -1,0 +1,49 @@
+/* =====================================================================
+   About (personal) + compact Experience.
+   About is the warm, typography-led moment of the page: no photo (for now), no icons, no cards —
+   three paragraphs set at different sizes on an asymmetric grid, with small accents in citron,
+   lavender and plum. Experience is the quiet counterpart: a compact list next to the CV.
+   ===================================================================== */
+
+/* ---------- About ---------- */
+.ab2{padding-bottom:var(--space)}
+.ab2-text{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(12px,2vw,28px);row-gap:clamp(32px,4.5vw,64px)}
+.ab2-text p{grid-column:1/-1;margin:0;color:var(--ink);font-family:var(--f-display);text-wrap:pretty}
+.ab2-p1{font-weight:300;font-size:clamp(32px,4.1vw,64px);line-height:1.08;letter-spacing:-.042em;font-variation-settings:"opsz" 96}
+.ab2-p2{font-weight:400;font-size:clamp(20px,1.75vw,26px);line-height:1.38;letter-spacing:-.015em;max-width:24em}
+.ab2-p3{font-weight:300;font-size:clamp(28px,3vw,46px);line-height:1.12;letter-spacing:-.035em;font-variation-settings:"opsz" 96}
+.ab2 mark{color:#1d1233;padding:0 .14em;margin:0 -.04em;border-radius:.16em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.ab2-c{background:var(--citron)}
+.ab2-l{background:color-mix(in srgb,var(--lilac) 70%,var(--paper))}
+.ab2-u{text-decoration:underline;text-decoration-color:var(--plum);text-decoration-thickness:.06em;text-underline-offset:.14em}
+.ab2-plum{color:var(--accent)}
+@media (min-width:900px){
+  .ab2-text .ab2-p1{grid-column:1/11}
+  .ab2-text .ab2-p2{grid-column:7/12}
+  .ab2-text .ab2-p3{grid-column:2/10}
+}
+
+/* ---------- Experience (compact) + CV ---------- */
+.xp2{padding-bottom:clamp(72px,9vw,136px)}
+.xp2-grid{display:grid;gap:clamp(28px,4vw,48px)}
+.xp2-list{margin:0;padding:0;list-style:none;border-top:1px solid var(--ink)}
+.xp2-list li{display:grid;grid-template-columns:8.5em minmax(0,1fr) auto;column-gap:clamp(16px,2.4vw,40px);align-items:baseline;padding:clamp(14px,1.4vw,20px) 0;border-bottom:1px solid var(--line)}
+.xp2-yr{font-size:15px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
+.xp2-co{font:500 clamp(20px,1.7vw,26px)/1.15 var(--f-display);letter-spacing:-.025em;color:var(--ink)}
+.xp2-role{font-size:15px;color:var(--muted);text-align:right}
+/* a short description under the company, in the same column */
+.xp2-d{grid-column:2/-1;margin:6px 0 0;max-width:46em;font-size:15px;line-height:1.5;color:var(--muted)}
+.xp2 .cv{margin:0}
+@media (min-width:900px){
+  .xp2-grid{grid-template-columns:minmax(0,8fr) minmax(0,4fr);column-gap:clamp(40px,6vw,104px);align-items:start}
+  .xp2 .cv{min-height:clamp(220px,20vw,280px)}
+  .xp2 .cv{flex-direction:column;align-items:flex-start;justify-content:space-between;gap:32px}
+  .xp2 .cv b{font-size:clamp(28px,2.8vw,44px)}
+}
+@media (max-width:640px){
+  .xp2-list li{grid-template-columns:minmax(0,1fr) auto;row-gap:2px}
+  .xp2-yr{grid-column:2;grid-row:1;text-align:right}
+  .xp2-co{grid-column:1;grid-row:1}
+  .xp2-role{grid-column:1/-1;text-align:left}
+  .xp2-d{grid-column:1/-1}
+}
