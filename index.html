@@ -1069,6 +1069,25 @@ dialog.lb::backdrop{background:rgba(10,5,25,.7)}
   .xr-m{grid-template-columns:repeat(3,1fr)}
   .xr-pair{grid-template-columns:1fr 1fr}
 }
+/* implementation stages as a timeline */
+.xr .xr-stages{counter-reset:st;position:relative;gap:0;margin-top:clamp(20px,2.4vw,32px);--tl-n:clamp(36px,3vw,44px)}
+.xr .xr-stages li,.xr .xr-stages li:nth-child(2),.xr .xr-stages li:nth-child(3){background:none;color:var(--ink);border:0;border-radius:0;min-height:0;display:block;position:relative;counter-increment:st;padding:2px 0 clamp(24px,3vw,40px) calc(var(--tl-n) + 20px)}
+.xr .xr-stages li:last-child{padding-bottom:0}
+.xr .xr-stages li p,.xr .xr-stages li:nth-child(3) p{color:var(--ink)}
+.xr .xr-stages li::before{content:counter(st);position:absolute;left:0;top:0;width:var(--tl-n);height:var(--tl-n);border-radius:50%;background:var(--plum);color:var(--paper);display:grid;place-items:center;font:500 16px/1 var(--f-display);z-index:1}
+.xr .xr-stages li:nth-child(1)::before{background:#E3DAF7;color:var(--plum);box-shadow:0 0 0 2px var(--plum) inset}
+.xr .xr-stages li:nth-child(2)::before{background:#EEF4BE;color:var(--plum);box-shadow:0 0 0 2px var(--plum) inset}
+.xr .xr-stages li:nth-child(3)::before{box-shadow:0 0 0 6px color-mix(in srgb,var(--plum) 22%,transparent)}
+.xr .xr-stages li:not(:last-child)::after{content:"";position:absolute;left:calc(var(--tl-n)/2 - 1px);top:calc(var(--tl-n) - 2px);bottom:-6px;width:2px;background:linear-gradient(color-mix(in srgb,var(--plum) 35%,var(--line)),var(--plum))}
+@media(min-width:900px){
+ .xr .xr-stages{display:block}
+ .xr .xr-stages li,.xr .xr-stages li:nth-child(2),.xr .xr-stages li:nth-child(3){display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:var(--kd-gap);align-items:baseline;padding:0 0 clamp(28px,3.6vw,52px) clamp(72px,7vw,104px)}
+ .xr .xr-stages li:last-child{padding-bottom:0}
+ .xr .xr-stages li::before{width:44px;height:44px;top:-8px;font-size:18px}
+ .xr .xr-stages li:not(:last-child)::after{left:21px;top:36px;bottom:-8px}
+ .xr .xr-stages li b{font-size:clamp(24px,2.6vw,38px);margin:0}
+ .xr .xr-stages li p{max-width:32em;font-size:clamp(16px,1.3vw,18px)}
+}
 html,body{overflow-x:clip}
 </style>
 <link rel="stylesheet" href="assets/hero.css">
