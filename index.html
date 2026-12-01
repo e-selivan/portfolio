@@ -322,7 +322,8 @@ footer .ct-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;alig
 footer .ct-bottom .ct-c{margin:0}
 footer .ct-note{margin:0;max-width:30em;font-size:14px;line-height:1.5;color:color-mix(in srgb,var(--ivory) 62%,transparent)}
 footer .ct-note b{font-weight:500;color:var(--ivory)}
-@media(min-width:900px){footer .ct-note{text-align:right}}
+@media(min-width:900px){footer .ct-note{text-align:right;margin-left:auto}}
+@media(min-width:1100px){footer .ct-note{max-width:none;white-space:nowrap}}
 .ctp-in{padding-top:clamp(56px,8vw,112px);padding-bottom:var(--space)}
 .ctp-k{margin:0 0 12px;font:500 clamp(18px,1.6vw,22px)/1.3 var(--f-display);color:var(--accent)}
 .ctp-h{margin:0;font:600 clamp(52px,9vw,136px)/1 var(--f-display);letter-spacing:-.05em;color:var(--ink)}
@@ -1226,24 +1227,7 @@ html,body{overflow-x:clip}
 
     <div class="wc" data-work-carousel>
     <div class="work-grid wc-track" aria-label="Work">
-        <a class="proj p1" href="#beyond-the-shop">
-      <div class="vis v1 cover"><img src="media/cover_beyond.webp" width="1600" height="900" alt="Three phone screens from the Beyond the Shop prototype: recommendations, cart and account" loading="lazy" decoding="async"></div>
-      <div class="info">
-        <h3><span class="u">From Browsing to AI-Guided Shopping</span></h3>
-        <div class="more"><div class="more-in"><p>Rethinking the telecom buying experience for an AI-driven environment.</p>
-        <dl class="wc-meta"><div><dt>Company</dt><dd>Telefónica Germany / O2</dd></div><div><dt>Role</dt><dd>Product Design Lead</dd></div></dl><p class="wc-lock"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg>Password protected</p></div></div>
-        </div>
-    </a>
-        <a class="proj p1" href="#kadewe-loyalty-portal">
-      <div class="vis v1 cover"><img src="media/cover_kadewe.webp" width="1600" height="900" alt="KaDeWe loyalty portal: the Meine Karte page on a laptop and the Premium Card benefits on a phone" loading="lazy" decoding="async"></div>
-      <div class="info">
-        <h3><span class="u">Connecting Loyalty &amp; Commerce</span></h3>
-        <div class="more"><div class="more-in"><p>Bringing three luxury department stores into one connected digital experience.</p>
-        <dl class="wc-meta"><div><dt>Company</dt><dd>KaDeWe Group</dd></div><div><dt>Role</dt><dd>Sole UX Designer</dd></div></dl><ul class="wc-out" aria-label="Outcomes"><li><b>18%</b> digital loyalty adoption in 6 months</li><li><b>20%</b> digital voucher redemption</li></ul></div></div>
-      </div>
-    </a>
-
-    <a class="proj p3 grid" href="#xara-cloud-editor">
+        <a class="proj p3 grid" href="#xara-cloud-editor">
       <div class="vis v1 cover"><img src="media/cover_xara.webp" width="3200" height="1800" alt="Xara Cloud editor: the redesigned editing interface with a Marketing Proposal slide" loading="lazy" decoding="async"></div>
       <div class="info">
         <h3><span class="u">Redesigning the Document Editing Experience</span></h3>
@@ -1252,12 +1236,21 @@ html,body{overflow-x:clip}
       </div>
     </a>
 
-    <a class="proj p2 grid" href="#twint-spin-win">
-      <div class="vis v1 cover"><img src="media/cover_spinwin.webp" width="1600" height="1000" alt="TWINT Spin &amp; Win: the Winner Wheel, prize, campaign info and menu screens in phone frames on a yellow background" loading="lazy" decoding="async"></div>
+    <a class="proj p1" href="#beyond-the-shop">
+      <div class="vis v1 cover"><img src="media/cover_beyond.webp" width="1600" height="900" alt="Three phone screens from the Beyond the Shop prototype: recommendations, cart and account" loading="lazy" decoding="async"></div>
       <div class="info">
-        <h3><span class="u">Making Gamification Work for Finance</span></h3>
-        <div class="more"><div class="more-in"><p>Designing a playful reward experience that balances customer engagement, sponsor visibility, and brand trust.</p>
-        <dl class="wc-meta"><div><dt>Company</dt><dd>TWINT</dd></div><div><dt>Role</dt><dd>Design Lead</dd></div></dl><ul class="wc-out" aria-label="Outcomes"><li><b>20M+</b> spins in 2025, reported by TWINT</li></ul></div></div>
+        <h3><span class="u">From Browsing to AI-Guided Shopping</span></h3>
+        <div class="more"><div class="more-in"><p>Rethinking the telecom buying experience for an AI-driven environment.</p>
+        <dl class="wc-meta"><div><dt>Company</dt><dd>Telefónica Germany / O2</dd></div><div><dt>Role</dt><dd>Product Design Lead</dd></div></dl><p class="wc-lock"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg>Password protected</p></div></div>
+        </div>
+    </a>
+
+    <a class="proj p1" href="#kadewe-loyalty-portal">
+      <div class="vis v1 cover"><img src="media/cover_kadewe.webp" width="1600" height="900" alt="KaDeWe loyalty portal: the Meine Karte page on a laptop and the Premium Card benefits on a phone" loading="lazy" decoding="async"></div>
+      <div class="info">
+        <h3><span class="u">Connecting Loyalty &amp; Commerce</span></h3>
+        <div class="more"><div class="more-in"><p>Bringing three luxury department stores into one connected digital experience.</p>
+        <dl class="wc-meta"><div><dt>Company</dt><dd>KaDeWe Group</dd></div><div><dt>Role</dt><dd>Sole UX Designer</dd></div></dl><ul class="wc-out" aria-label="Outcomes"><li><b>18%</b> digital loyalty adoption in 6 months</li><li><b>20%</b> digital voucher redemption</li></ul></div></div>
       </div>
     </a>
 
@@ -1267,6 +1260,15 @@ html,body{overflow-x:clip}
         <h3><span class="u">Simplifying Complex Campaign Management</span></h3>
         <div class="more"><div class="more-in"><p>Designing an intuitive admin platform for TWINT campaigns.</p>
         <dl class="wc-meta"><div><dt>Company</dt><dd>TWINT</dd></div><div><dt>Role</dt><dd>UX/UI Designer</dd></div></dl></div></div>
+      </div>
+    </a>
+
+    <a class="proj p2 grid" href="#twint-spin-win">
+      <div class="vis v1 cover"><img src="media/cover_spinwin.webp" width="1600" height="1000" alt="TWINT Spin &amp; Win: the Winner Wheel, prize, campaign info and menu screens in phone frames on a yellow background" loading="lazy" decoding="async"></div>
+      <div class="info">
+        <h3><span class="u">Making Gamification Work for Finance</span></h3>
+        <div class="more"><div class="more-in"><p>Designing a playful reward experience that balances customer engagement, sponsor visibility, and brand trust.</p>
+        <dl class="wc-meta"><div><dt>Company</dt><dd>TWINT</dd></div><div><dt>Role</dt><dd>Design Lead</dd></div></dl><ul class="wc-out" aria-label="Outcomes"><li><b>20M+</b> spins in 2025, reported by TWINT</li></ul></div></div>
       </div>
     </a>
 

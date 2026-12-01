@@ -42,7 +42,7 @@ Keep the `assets` and `media` folders, `resume.html`, the PDFs and `o2-prototype
 1. Push all files and the `media` folder to the root of a GitHub repository.
 2. Open **Settings > Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**, select the `main` branch and the `/ (root)` folder, then save.
-4. The site will be available at `https://<username>.github.io/<repository>/`.
+4. The site will be available at `https://katya-selivanova.pro/`.
 
 ## Notes
 
