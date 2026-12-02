@@ -143,20 +143,25 @@ footer .ct-k{font-size:var(--t-meta)}
 .hv2 .hv-lines circle{fill:var(--ink)}
 .hv2 .hv-chips span{border-radius:1cqw}
 /* hero copy: calmer rhythm */
-.hv-h{letter-spacing:-.048em}
-.hv-sub{font-weight:300;color:var(--muted)}
 
-/* "How I work": line illustrations with a single accent instead of four colours */
-.hw-a1 .focus{fill:var(--paper)}
+/* "How I work": same rules as the hero illustration: neutral surfaces, ink line work, a single purple accent */
+.hw-a1 .ring{stroke:color-mix(in srgb,var(--ink) 22%,transparent)}
+.hw-a1 .spokes path{stroke:var(--ink)}
+.hw-a1 .sig circle{fill:var(--ink)}
+.hw-a1 .focus{fill:var(--accent);stroke:var(--ink)}
 .hw-a2 .draft{fill:var(--tint);stroke:color-mix(in srgb,var(--ink) 30%,var(--paper))}
 .hw-a2 .draft-line{fill:color-mix(in srgb,var(--ink) 25%,transparent)}
-.hw-a2 .final-dot{fill:var(--paper)}
-.hw-s3 .s-tail,.hw-s3 .s-beak{fill:color-mix(in srgb,var(--ink) 30%,var(--paper))}
+.hw-a2 .final{fill:var(--ink)}
+.hw-a2 .final-dot{fill:var(--accent)}
+.hw-s3 .s-body{fill:var(--ink)}
+.hw-s3 .s-tail{fill:color-mix(in srgb,var(--ink) 30%,var(--paper))}
 .hw-s3 .s-wing,.hw-s3 .s-head{fill:color-mix(in srgb,var(--ink) 14%,var(--paper))}
-.hw-s3 .s-body{fill:var(--plum)}
+.hw-s3 .s-beak{fill:var(--accent)}
 
-/* About: highlights become quiet underlines instead of marker blocks */
-.ab2 mark,.ab2-c,.ab2-l,.about .lead mark,.hl{background:none;color:inherit;padding:0;margin:0;border-radius:0;text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:color-mix(in srgb,var(--ink) 45%,transparent);text-underline-offset:.16em}
+/* About: the personal highlights keep their marker */
+.ab2 mark{padding:0 .14em;margin:0 -.04em;border-radius:.16em;color:var(--ink);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.ab2-c{background:var(--citron)}
+.ab2-l{background:color-mix(in srgb,var(--lilac) 55%,var(--paper))}
 .ab2-u{text-decoration-color:var(--accent)}
 
 /* carousel cursor: a small, still, neutral dot */
