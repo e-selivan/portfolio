@@ -120,3 +120,48 @@ footer .ct-k{font-size:var(--t-meta)}
 /* accessibility: secondary hero button must stay legible in dark mode */
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hv-cta-2{color:var(--ink);box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--ink) 45%,transparent)}}
 :root[data-theme="dark"] .hv-cta-2{color:var(--ink);box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--ink) 45%,transparent)}
+
+/* =====================================================================
+   Calmer home page: a quieter hero and fewer decorative accents.
+   Same interactions and content; less tilt, motion, saturation and shadow.
+   ===================================================================== */
+/* hero: components sit almost level, barely drift, and use the neutral surface instead of sticker colours */
+.hv2{--hv-shadow:0 .3cqw .8cqw rgba(27,26,31,.04),0 1.2cqw 2.6cqw rgba(27,26,31,.06);--hv-shadow-lg:0 .4cqw 1cqw rgba(27,26,31,.05),0 2cqw 4cqw rgba(27,26,31,.09)}
+.hv2 .hv-c{rotate:calc(var(--cr)*.25deg)}
+@keyframes hv-float{from{transform:translate(0,0)}to{transform:translate(.1cqw,-.35cqw)}}
+.hv2 .hv-ui.hv-btn-x.hv-lilac,.hv2 .hv-ui.hv-btn-x.hv-citron{background:var(--hv-surf);color:var(--ink);border:1px solid var(--hv-uline);box-shadow:var(--hv-shadow)}
+.hv2 .hv-badge{background:var(--ink);color:var(--paper);border-radius:.8cqw;font-weight:500}
+.hv2 .hv-insight,.hv2:not([data-state="chaos"]) .hv-insight{background:var(--hv-surf);color:var(--ink);border:1px solid var(--hv-uline);box-shadow:var(--hv-shadow)}
+.hv2 .hv-dot{background:var(--ink);color:var(--paper)}
+.hv2:not([data-state="chaos"]) .hv-dot{background:var(--accent);color:var(--hv-surf)}
+.hv2 .hv-bars i,.hv2 .hv-bars i:nth-child(n){background:color-mix(in srgb,var(--ink) 16%,var(--hv-surf))}
+.hv2 .hv-bars i:nth-child(4n+2){background:color-mix(in srgb,var(--ink) 30%,var(--hv-surf))}
+.hv2 .hv-bars i.now,.hv2:not([data-state="chaos"]) .hv-bars i.now{background:var(--accent)}
+.hv2:not([data-state="chaos"]) .hv-bars i{background:color-mix(in srgb,var(--ink) 16%,var(--hv-surf))}
+.hv2:not([data-state="chaos"]) .hv-bars i.now{background:var(--accent)}
+.hv2 .hv-lines path{stroke:color-mix(in srgb,var(--ink) 22%,transparent)}
+.hv2 .hv-lines circle{fill:var(--ink)}
+.hv2 .hv-chips span{border-radius:1cqw}
+/* hero copy: calmer rhythm */
+.hv-h{letter-spacing:-.048em}
+.hv-sub{font-weight:300;color:var(--muted)}
+
+/* "How I work": line illustrations with a single accent instead of four colours */
+.hw-a1 .focus{fill:var(--paper)}
+.hw-a2 .draft{fill:var(--tint);stroke:color-mix(in srgb,var(--ink) 30%,var(--paper))}
+.hw-a2 .draft-line{fill:color-mix(in srgb,var(--ink) 25%,transparent)}
+.hw-a2 .final-dot{fill:var(--paper)}
+.hw-s3 .s-tail,.hw-s3 .s-beak{fill:color-mix(in srgb,var(--ink) 30%,var(--paper))}
+.hw-s3 .s-wing,.hw-s3 .s-head{fill:color-mix(in srgb,var(--ink) 14%,var(--paper))}
+.hw-s3 .s-body{fill:var(--plum)}
+
+/* About: highlights become quiet underlines instead of marker blocks */
+.ab2 mark,.ab2-c,.ab2-l,.about .lead mark,.hl{background:none;color:inherit;padding:0;margin:0;border-radius:0;text-decoration:underline;text-decoration-thickness:1px;text-decoration-color:color-mix(in srgb,var(--ink) 45%,transparent);text-underline-offset:.16em}
+.ab2-u{text-decoration-color:var(--accent)}
+
+/* carousel cursor: a small, still, neutral dot */
+.wc-cursor{width:68px;height:68px;margin:-34px 0 0 -34px;background:var(--ink);color:var(--paper)}
+.wc-cur-e .lid,.wc-cursor.is-view .wc-cur-e .pupil{animation:none}
+.wc-cur-e svg{width:30px;height:30px}
+.wc-cur-a svg{width:24px;height:24px}
+::selection{background:color-mix(in srgb,var(--accent) 22%,var(--paper))}
