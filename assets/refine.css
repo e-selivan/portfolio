@@ -176,3 +176,32 @@ footer .ct-k{font-size:var(--t-meta)}
 .hv-ask{justify-content:center;align-items:center;width:100%}
 .hv-q,.hv-go,.hv-replay{display:inline-flex;align-items:center;line-height:1}
 @media (max-width:520px){.hv-ask{justify-content:center}}
+
+/* =====================================================================
+   Xara case study: minimal stages timeline, quote panels, text highlights
+   ===================================================================== */
+/* highlighted phrases: accent colour, medium weight, no background */
+.xr .kd-read b,.xr .kd-opp b,.xr .xr-ch b,.xr .xr-stmt b,.xr .kd-close b{color:var(--accent);font-weight:500}
+.xr .xr-stmt b,.xr .kd-opp b,.xr .kd-close b{font-weight:400}
+.xr .xb-d b{color:var(--accent)}
+/* learnings: no yellow marker */
+.xr .xr-learn .hl{background:none;color:inherit;padding:0;border-radius:0}
+
+/* customer quotes: quiet panels */
+.xr #x-discovery .xr-q{gap:clamp(12px,1.6vw,24px)}
+.xr #x-discovery .xr-q figure,.xr #x-discovery .xr-q figure:first-child{background:var(--tint);border:0;border-radius:4px;padding:clamp(24px,3vw,40px)}
+@media(min-width:900px){.xr #x-discovery .xr-q figure{border-left:0;padding:clamp(24px,3vw,40px)}}
+
+/* implementation stages: a hairline with small markers */
+.xr .xr-stages{counter-reset:st;gap:clamp(24px,3vw,48px)}
+.xr .xr-stages li,.xr .xr-stages li:nth-child(2),.xr .xr-stages li:nth-child(3){position:relative;display:block;counter-increment:st;background:none;border:0;border-top:1px solid var(--ink);border-radius:0;padding:clamp(20px,2vw,28px) 0 0;min-height:0}
+.xr .xr-stages li::before,.xr .xr-stages li:nth-child(n)::before{content:"";position:absolute;left:0;top:-5px;width:9px;height:9px;border-radius:50%;background:var(--paper);box-shadow:none;border:1px solid var(--ink);display:block;font:inherit}
+.xr .xr-stages li:last-child::before{background:var(--accent);border-color:var(--accent)}
+.xr .xr-stages li::after,.xr .xr-stages li:not(:last-child)::after{display:none}
+.xr .xr-stages li b::before{content:"0" counter(st);display:block;margin-bottom:12px;font:400 var(--t-meta)/1 var(--f-body);letter-spacing:.01em;color:var(--muted)}
+@media(max-width:899px){
+  .xr .xr-stages{gap:0}
+  .xr .xr-stages li,.xr .xr-stages li:nth-child(2),.xr .xr-stages li:nth-child(3){border-top:0;border-left:1px solid var(--ink);padding:0 0 clamp(20px,5vw,32px) 24px}
+  .xr .xr-stages li:last-child{padding-bottom:0}
+  .xr .xr-stages li::before,.xr .xr-stages li:nth-child(n)::before{left:-5px;top:2px}
+}
