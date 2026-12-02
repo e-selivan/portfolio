@@ -205,3 +205,6 @@ footer .ct-k{font-size:var(--t-meta)}
   .xr .xr-stages li:last-child{padding-bottom:0}
   .xr .xr-stages li::before,.xr .xr-stages li:nth-child(n)::before{left:-5px;top:2px}
 }
+
+/* About: no underline under "good restaurants" */
+.ab2-u{text-decoration:none}
