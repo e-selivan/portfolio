@@ -170,3 +170,9 @@ footer .ct-k{font-size:var(--t-meta)}
 .wc-cur-e svg{width:30px;height:30px}
 .wc-cur-a svg{width:24px;height:24px}
 ::selection{background:color-mix(in srgb,var(--accent) 22%,var(--paper))}
+
+/* hero caption row: centred under the animation, items on one vertical centre line */
+.hv-cap{justify-content:center;align-items:center}
+.hv-ask{justify-content:center;align-items:center;width:100%}
+.hv-q,.hv-go,.hv-replay{display:inline-flex;align-items:center;line-height:1}
+@media (max-width:520px){.hv-ask{justify-content:center}}
