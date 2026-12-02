@@ -1,0 +1,122 @@
+/* =====================================================================
+   Refinement layer: a more editorial, neutral visual system.
+   Loaded last. It only re-tunes tokens and shared component treatments; no content or markup changes.
+   1. Colour: neutrals lead, purple is reserved for links, interactive states and small accents.
+   2. Type: one scale (display / title / heading / lead / body / meta), three weights (300, 400, 500).
+   3. Decoration: no pills for labels, small radii on containers, hairlines instead of shadows and tints.
+   ===================================================================== */
+:root{
+  /* type scale */
+  --t-display:clamp(44px,7.4vw,120px);   /* case-study titles */
+  --t-title:clamp(30px,4vw,60px);        /* chapter titles */
+  --t-statement:clamp(24px,2.7vw,40px);  /* pull statements */
+  --t-heading:clamp(20px,1.9vw,26px);    /* sub-headings, project titles */
+  --t-lead:clamp(19px,1.8vw,25px);       /* intros */
+  --t-body:clamp(16px,.35vw + 14.6px,18px);
+  --t-meta:13px;
+  --lh-tight:1.04; --lh-head:1.16; --lh-body:1.6;
+  --ls-display:-.045em; --ls-title:-.04em; --ls-head:-.025em;
+  --measure:36em;
+  --r:4px;
+  --hair:color-mix(in srgb,var(--ink) 11%,transparent);
+}
+
+/* ---------- 1. colour ---------- */
+/* dark surfaces are neutral; the accent colour stays for links and small highlights */
+footer,.band,.stmt{background:var(--deep)}
+.band.cit,.next{background:transparent;color:var(--ink);border-top:1px solid var(--line)}
+.next:focus-visible{outline-color:var(--accent)}
+.next:hover span{color:var(--accent)}
+.xr .xb-d{--paper:#1b1a1f;--muted:#a5a2ab;--accent:#cdbfff;background:#1b1a1f}
+.xr .xb-d .kd-k,.xr .xb-d .kd-fig figcaption{color:#a5a2ab}
+.xr .xb-p{background:var(--tint)}
+/* framing surfaces behind product imagery are neutral, so the imagery brings its own colour */
+.stg,.duo,.hstage{background:var(--tint)}
+.sw-band{background:var(--tint)}
+.job::before{background:var(--tint)}
+.cv{background:var(--tint);color:var(--ink)}
+.cv .pdf{border-color:var(--ink)}
+.sk>div,.sk>div.c1,.sk>div.c2,.sk>div.c3{background:none;border-top:1px solid var(--line);border-radius:0;padding:clamp(16px,2vw,24px) 0 0}
+.dec::before{color:color-mix(in srgb,var(--ink) 6%,transparent)}
+.ab2-l{background:var(--tint)}
+.portrait img{background:var(--tint)}
+/* purple was used for big numerals and manifesto lines; those are ink now, purple stays on the rule/link */
+.stats b,.facts .fig,.cs-sec .stat-n,.xr-m strong,.hw-m,.xr-q blockquote,.xr #x-discovery .xr-q blockquote{color:var(--ink)}
+.kd-n,.tw-3 .kd-n,.hw-n,.xr #x-discovery .xr-3 li::before{color:var(--muted)}
+.tw-own .kd-n,.tw-life .kd-k,.ctp-k{color:var(--muted)}
+.kd-flow li{border-left-color:var(--line)}
+.kd-flow li::before,.fw>div::before,.xr-flow li::before,#b-testing .vt-grid li::before{background:var(--ink)}
+.kd-opp,#b-explore .dec .read p:last-child{border-left:1px solid var(--accent)}
+/* inline emphasis inside reading text is a link-weight, not a coloured block */
+.kd-read b,.kd-read strong{color:inherit;font-weight:500}
+
+/* ---------- 2. typography ---------- */
+body{font:400 var(--t-body)/var(--lh-body) var(--f-body)}
+/* display */
+.cs-hero h1,.kd-h1{font:300 var(--t-display)/.94 var(--f-display);letter-spacing:-.05em}
+.kd-big{font-size:clamp(72px,10vw,168px);letter-spacing:-.06em}
+.kd-imp .kd-big{font-size:clamp(64px,9vw,148px)}
+/* chapter titles */
+.kd-title,.kd-h3,.cs-sec h2.title,.kd-pri h3,.kd-mt h3,.tw-ft h3,.kd-h3.big,.gate-t,.ctp-h,.about .lead,footer .ct-h,.cs-sec .statement,.i .statement{font-family:var(--f-display);font-weight:300;font-size:var(--t-title);line-height:var(--lh-tight);letter-spacing:var(--ls-title)}
+.kd-h3.big{font-size:clamp(32px,4.2vw,64px)}
+.about .lead{font-size:clamp(28px,3.6vw,54px);line-height:1.1}
+.ctp-h{font-size:clamp(44px,7vw,104px);letter-spacing:var(--ls-display)}
+footer .big{font:300 clamp(30px,5.4vw,88px)/1.02 var(--f-display);letter-spacing:var(--ls-title)}
+.next span{font:300 clamp(36px,6vw,96px)/1 var(--f-display);letter-spacing:var(--ls-title)}
+.next:hover span{letter-spacing:var(--ls-title)}
+/* statements and pull lines (secondary, so smaller than chapter titles) */
+.band p,.cs-sec p.shout,.kd-dec,.cs-sec .stmt p,.kd-xh,.kd-takep,.kd-close,.kd-after,.kd-opp,.xr .kd-close,.mix div,.xr-stmt{font-family:var(--f-display);font-weight:300;font-size:var(--t-statement);line-height:1.18;letter-spacing:var(--ls-head)}
+.band p{max-width:20em}
+.cs-sec p.shout{margin:clamp(48px,7vw,96px) 0}
+.cs-sec .stmt p{color:#f4f1ea}
+.mix div{font-size:clamp(22px,3vw,40px)}
+/* leads */
+.lede,.kd-lede,.hero-note p,.story p,.intro p{font-family:var(--f-display);font-weight:300;font-size:var(--t-lead);line-height:1.3;letter-spacing:-.02em}
+.kd-lede{max-width:24em}
+/* headings */
+.info h3,.work-grid .info h3,.tw-3 b,.tw-own b,.kd-f3 h3,.kd-imp h3,.kd-f4 b,.ins-h h3,.fw h3,.sc h3,.dec h3,#b-explore .dh,.jr-t,.kd-dec3 h5,.hw-t,.job h4,.ab-h,.sk>div h4,.three b,.three h3,.cmpf h3,.gate-hh,.xr-pr b,.xr .xr-stages li b,.cs-sec h2,.kd-sec h4{font-family:var(--f-display);font-weight:400;font-size:var(--t-heading);line-height:var(--lh-head);letter-spacing:var(--ls-head)}
+.kd-imp h3,.kd-f3 h3{font-size:clamp(22px,2.2vw,30px)}
+.kd-pri h3{font-weight:300;font-size:var(--t-title)}
+.work-grid .info h3,.info h3{font-size:clamp(26px,3vw,40px);line-height:1.08;letter-spacing:var(--ls-title)}
+.xr .xr-stages li b{font-size:clamp(22px,2.2vw,30px)}
+.stats b,.facts .fig,.cs-sec .stat-n,.xr-m strong,.kd-mc b{font-weight:300;letter-spacing:-.045em}
+.xr-m strong{font-size:clamp(40px,4.6vw,68px)}
+/* body text: one size, one line-height, a readable measure */
+.kd-read p,.kd-desc,.kd-dnote,.kd-xl,.kd-mc,.kd-dec3 p,.kd-mt p:not(.kd-k),.kd-imp p:not(.kd-big),.kd-dfoot,.kd-dec5 p,.cs-sec .ins-t,#b-testing .vt-grid p:not(.vt-l),#b-testing .vt-grid li,.tw-ft p,.ctp-p,.gate-p,.xr-m p,.hw-body p,.xr .xr-3 li p,.kd-method li,.kd-flow li,.job p,.ins p,.sp p,.cs-sec p{font-size:var(--t-body);line-height:var(--lh-body)}
+.kd-read p,.kd-desc,.kd-dnote,.kd-xl,.kd-mc,.kd-dec3 p,.kd-mt p,.kd-imp p,.kd-dfoot,.kd-dec5 p,.cs-sec .ins-t,.ins p,.sp p,.cs-sec p:not(.shout):not(.statement){max-width:var(--measure)}
+.xr-m p{font-size:15px}
+/* meta and labels: quiet */
+.kd-k,.kd-meta dt,.sec-head h2,.sec-head .count,.cs-sec .lbl,figcaption,.kd-fig figcaption,.kd-sq figcaption,.kd-ms figcaption,.cmpf figcaption,.dec .cmpf figcaption,.job .yr,.src,.hw-n,.kd-n,footer .ct-k,footer .ct-list dt,footer .ct-c,footer .cols{font-family:var(--f-body);font-weight:400;font-size:var(--t-meta);line-height:1.45;letter-spacing:.01em;color:var(--muted)}
+.cmpf figcaption,.dec .cmpf figcaption{color:var(--muted)}
+.sec-head h2{color:var(--ink);font-weight:500}
+.kd-meta dd{font-size:15px}
+footer .ct-k,footer .ct-list dt,footer .ct-c,footer .cols{color:color-mix(in srgb,#f4f1ea 62%,transparent)}
+footer .ct-k{font-size:var(--t-meta)}
+.mark{font-weight:500;letter-spacing:-.03em}
+
+/* ---------- 3. decoration ---------- */
+/* labels that were pills are plain text */
+.tw-chips,.chips,.tg,.jr-s,#b-testing .vt-scope{gap:4px 22px}
+.tw-chips li,.tw-life li,.job .yr,#b-testing .vt-scope li,.jr-s li,.chips span,.tg li,.jr-from,.chips.to span{border:0;border-radius:0;background:none;padding:0;color:var(--muted);font-size:var(--t-meta);font-weight:400;line-height:1.4}
+.tw-life li{font-size:var(--t-body);color:var(--ink);padding:10px 0;border-top:1px solid var(--line)}
+.chips.to span,.l3 .jr-from,.sc3c{background:none;color:var(--ink);font-weight:500;border:0}
+.l1 .jr-from,.l2 .jr-from,.l3 .jr-from{background:none;color:var(--ink);font-weight:500}
+.chips span,.jr-s li{color:var(--ink)}
+/* containers: small radii, hairlines instead of shadows */
+.kd-hd,.kd-bt,.kd-dashf,.kd-tile,.sw-vid,.sw-live,.xr-more .kimg,.xr-more .kph,.pn-c,.tw-iafig img,.sw-vs .kimg,.ds2 .stg,.kimg,.stmt,.duo,.stg,.cv,.ph,dialog.lb{border-radius:var(--r)}
+.kd-hd,.kd-bt,.kd-tile,.kd-gt,.kd-mp,.kd-sq img,.sw-live,.sw-vs .kimg,.xr-more .kimg,.kd-dashf{box-shadow:0 0 0 1px var(--hair)}
+.wc .wc-track .vis{border-radius:var(--r);box-shadow:0 18px 40px -28px rgba(27,26,31,calc(.22 - min(var(--ad,1),1) * .16))}
+.kd-mp.ph{box-shadow:none}
+/* quote and note containers become editorial rules */
+.xr-q figure{background:none;border:0;border-radius:0}
+/* buttons keep their shape: they are interactive. Primary stays purple, secondary is outlined ink. */
+.vt-link,#b-testing .vt-link{box-shadow:none}
+.hv-cta-2,.sw-cta,.cv .pdf{border-color:color-mix(in srgb,var(--ink) 55%,transparent)}
+
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) .cv,:root:not([data-theme="light"]) .stg{background:var(--tint)}
+}
+.kd-opp b,.xr-split .kd-read b,.xr-ch b,.xr-ch b{color:var(--ink);font-weight:500}
+/* accessibility: secondary hero button must stay legible in dark mode */
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hv-cta-2{color:var(--ink);box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--ink) 45%,transparent)}}
+:root[data-theme="dark"] .hv-cta-2{color:var(--ink);box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--ink) 45%,transparent)}

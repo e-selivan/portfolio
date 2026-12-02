@@ -12,7 +12,7 @@
 .ab2-p1{font-weight:300;font-size:clamp(32px,4.1vw,64px);line-height:1.08;letter-spacing:-.042em;font-variation-settings:"opsz" 96}
 .ab2-p2{font-weight:400;font-size:clamp(20px,1.75vw,26px);line-height:1.38;letter-spacing:-.015em;max-width:24em}
 .ab2-p3{font-weight:300;font-size:clamp(28px,3vw,46px);line-height:1.12;letter-spacing:-.035em;font-variation-settings:"opsz" 96}
-.ab2 mark{color:#1d1233;padding:0 .14em;margin:0 -.04em;border-radius:.16em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.ab2 mark{color:#1b1a1f;padding:0 .14em;margin:0 -.04em;border-radius:.16em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .ab2-c{background:var(--citron)}
 .ab2-l{background:color-mix(in srgb,var(--lilac) 70%,var(--paper))}
 .ab2-u{text-decoration:underline;text-decoration-color:var(--plum);text-decoration-thickness:.06em;text-underline-offset:.14em}

@@ -30,7 +30,7 @@
 .wc .wc-track{transform-style:preserve-3d}
 .wc .wc-track .proj{transform-style:preserve-3d;backface-visibility:hidden;will-change:transform}
 .wc .wc-track .vis{aspect-ratio:16/10;border-radius:6px;opacity:calc(1 - min(var(--ad,1),1.6) * .32);
-  box-shadow:0 30px 60px -30px rgba(29,18,51,calc(.28 - min(var(--ad,1),1) * .2))}
+  box-shadow:0 30px 60px -30px rgba(27,26,31,calc(.28 - min(var(--ad,1),1) * .2))}
 .wc .wc-track .proj:not(.is-active):hover .vis{opacity:calc(1 - min(var(--ad,1),1.6) * .2)}
 .wc .wc-track .proj:not(.is-active):hover .vis img{transform:none}
 .wc .wc-track .proj.is-active:hover .vis img{transform:scale(1.03)}
