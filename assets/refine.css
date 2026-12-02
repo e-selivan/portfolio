@@ -151,8 +151,8 @@ footer .ct-k{font-size:var(--t-meta)}
 .hw-a1 .focus{fill:var(--accent);stroke:var(--ink)}
 .hw-a2 .draft{fill:var(--tint);stroke:color-mix(in srgb,var(--ink) 30%,var(--paper))}
 .hw-a2 .draft-line{fill:color-mix(in srgb,var(--ink) 25%,transparent)}
-.hw-a2 .final{fill:var(--ink)}
-.hw-a2 .final-dot{fill:var(--accent)}
+.hw-a2 .final{fill:var(--plum)}
+.hw-a2 .final-dot{fill:var(--paper)}
 .hw-s3 .s-body{fill:var(--ink)}
 .hw-s3 .s-tail{fill:color-mix(in srgb,var(--ink) 30%,var(--paper))}
 .hw-s3 .s-wing,.hw-s3 .s-head{fill:color-mix(in srgb,var(--ink) 14%,var(--paper))}
