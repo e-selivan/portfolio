@@ -208,3 +208,6 @@ footer .ct-k{font-size:var(--t-meta)}
 
 /* About: no underline under "good restaurants" */
 .ab2-u{text-decoration:none}
+
+/* hero illustration: primary buttons are black, not purple */
+.hv2:not([data-state="chaos"]) .hv-primary,.hv-primary-on{background:var(--ink);border-color:var(--ink);color:var(--paper)}
