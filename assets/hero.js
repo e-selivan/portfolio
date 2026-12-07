@@ -6,7 +6,7 @@
   var q=root.querySelector('.hv-q');
   var flts=[].slice.call(root.querySelectorAll('.hv-flt'));
   var calmQ=matchMedia('(prefers-reduced-motion: reduce)'),fineQ=matchMedia('(hover: hover) and (pointer: fine)');
-  var DURATION=1900,busy=false,NS='http://www.w3.org/2000/svg';
+  var DURATION=1400,busy=false,NS='http://www.w3.org/2000/svg';
 
   /* ---- tangled lines, drawn from each part's chaos position (stage is a 100×100 square) ---- */
   function box(name){

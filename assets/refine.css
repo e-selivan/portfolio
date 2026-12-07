@@ -127,8 +127,10 @@ footer .ct-k{font-size:var(--t-meta)}
    ===================================================================== */
 /* hero: components sit almost level, barely drift, and use the neutral surface instead of sticker colours */
 .hv2{--hv-shadow:0 .3cqw .8cqw rgba(27,26,31,.04),0 1.2cqw 2.6cqw rgba(27,26,31,.06);--hv-shadow-lg:0 .4cqw 1cqw rgba(27,26,31,.05),0 2cqw 4cqw rgba(27,26,31,.09)}
-.hv2 .hv-c{rotate:calc(var(--cr)*.7deg)}
+.hv2 .hv-c{rotate:calc(var(--cr)*.25deg)}
 @keyframes hv-float{from{transform:translate(0,0)}to{transform:translate(.1cqw,-.35cqw)}}
+.hv2 .hv-ui.hv-btn-x.hv-lilac,.hv2 .hv-ui.hv-btn-x.hv-citron{background:var(--hv-surf);color:var(--ink);border:1px solid var(--hv-uline);box-shadow:var(--hv-shadow)}
+.hv2 .hv-badge{background:var(--ink);color:var(--paper);border-radius:.8cqw;font-weight:500}
 .hv2 .hv-insight,.hv2:not([data-state="chaos"]) .hv-insight{background:var(--hv-surf);color:var(--ink);border:1px solid var(--hv-uline);box-shadow:var(--hv-shadow)}
 .hv2 .hv-dot{background:var(--ink);color:var(--paper)}
 .hv2:not([data-state="chaos"]) .hv-dot{background:var(--accent);color:var(--hv-surf)}
@@ -139,6 +141,7 @@ footer .ct-k{font-size:var(--t-meta)}
 .hv2:not([data-state="chaos"]) .hv-bars i.now{background:var(--accent)}
 .hv2 .hv-lines path{stroke:color-mix(in srgb,var(--ink) 22%,transparent)}
 .hv2 .hv-lines circle{fill:var(--ink)}
+.hv2 .hv-chips span{border-radius:1cqw}
 /* hero copy: calmer rhythm */
 
 /* "How I work": same rules as the hero illustration: neutral surfaces, ink line work, a single purple accent */
@@ -287,18 +290,6 @@ footer .ct-k{font-size:var(--t-meta)}
 .rvjs #work .work-grid .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.rvjs #work .work-grid .rv{opacity:1;transform:none;transition:none}}
 
-/* ---------- Hero: the scattered objects are the same objects that become the product ---------- */
-.hv2 .hv-tabs{justify-content:flex-start}
-.hv2 .hv-swap .a{opacity:0}
-.hv2 .hv-swap .b{opacity:1}
-.hv2 .hv-search{background:color-mix(in srgb,var(--ink) 4%,var(--hv-surf))}
-.hv2 .hv-bars i{background:color-mix(in srgb,var(--ink) 16%,var(--hv-surf))}
-.hv2 .hv-bars i.now{background:var(--accent)}
-.hv2 .hv-dot{background:var(--accent);color:var(--hv-surf)}
-.hv2 .hv-toggle .hv-sw{background:var(--accent)}
-.hv2 .hv-toggle .hv-sw::after{translate:2.8cqw 0}
-.hv2 .hv-primary{background:var(--ink);border-color:var(--ink);color:var(--paper);border-radius:5cqw}
-
 /* ---------- Work: "See details" ---------- */
 .proj-cta{display:inline-flex;align-items:center;gap:.1em;margin-top:18px;padding:10px 20px;border:1px solid var(--ink);border-radius:999px;font:500 15px/1 var(--f-body);color:var(--ink);transition:background-color .3s ease,color .3s ease}
 .proj:hover .proj-cta,.proj:focus-visible .proj-cta{background:var(--ink);color:var(--paper)}
@@ -314,39 +305,8 @@ footer .ct-k{font-size:var(--t-meta)}
 .work-grid .wc-out{margin-top:clamp(20px,2vw,28px);padding-top:clamp(20px,2vw,28px)}
 .work-grid .wc-lock{margin-top:14px}
 
-/* ---------- Hero: the spending figure, the arrow badge and the switch are separate objects ---------- */
-.hv-spend{flex-direction:column;align-items:flex-start;justify-content:center;gap:.4cqw;padding:2.2cqw 2.8cqw;white-space:normal;transition:padding .6s var(--hv-out) .3s,box-shadow .6s var(--hv-out) .35s,border-color .6s var(--hv-out) .35s,background-color .5s var(--hv-out) .35s}
-.hv-spend span{color:var(--muted);font-weight:400;font-size:2.1cqw}
-.hv-spend b{color:var(--ink);font:500 4.6cqw/1 var(--f-display);letter-spacing:-.04em}
-.hv2:not([data-state="chaos"]) .hv-spend{padding:0;background:transparent;border-color:transparent;box-shadow:none}
-.hv-c .hv-dot{width:100%;height:100%;margin:0;font-size:3.2cqw;box-shadow:var(--hv-shadow);transition:box-shadow .6s var(--hv-out) .35s,font-size .6s var(--hv-out) .3s}
-.hv2:not([data-state="chaos"]) .hv-c .hv-dot{box-shadow:none;font-size:2.2cqw}
-.hv2:not([data-state="chaos"]) /* the chart card keeps room at the top for the spending figure once the product is assembled */
-.hv-chart .hv-bars{margin-top:0;transition:margin-top .85s var(--hv-spring) .3s}
-.hv2:not([data-state="chaos"]) .hv-chart .hv-bars{margin-top:8.2cqw}
-
 /* work images do not zoom, on hover or on entry */
 #work .proj:hover .vis i,#work .proj:hover .vis.cover img,#work .proj .vis.cover img{transform:none!important;transition:none}
-/* the separate switch is purple and on, like the one inside the product */
-.hv2 .hv2 .hv-c .hv-sw::after{translate:2.8cqw 0}
-
-/* ---------- Hero: objects from the Activity and Cards tabs ---------- */
-.hv-txo{gap:2cqw;padding:0 2.4cqw;font:400 2.2cqw/1.25 var(--f-body)}
-.hv-txo i{flex:none;display:grid;place-items:center;width:5.4cqw;height:5.4cqw;border-radius:50%;background:color-mix(in srgb,var(--lilac) 26%,var(--hv-surf));color:var(--plum);font:500 2.2cqw/1 var(--f-display);font-style:normal}
-.hv-txo span{flex:1;display:flex;flex-direction:column;gap:.3cqw;min-width:0}
-.hv-txo b{font-weight:500}
-.hv-txo small{font-size:1.9cqw;color:var(--muted)}
-.hv-txo em{font-style:normal;font-weight:500;font-variant-numeric:tabular-nums}
-.hv-txo.in em{color:var(--accent)}
-.hv-txo.in i{background:var(--accent);color:var(--hv-surf)}
-.hv-c .hv-card,.hv-c .hv-limit{width:100%;height:100%;box-shadow:var(--hv-shadow)}
-.hv-c .hv-limit{flex:none}
-.hv-card{background:var(--deep)}
-.hv-card::before{background:color-mix(in srgb,var(--lilac) 55%,var(--deep))}
-.hv-card::after{background:var(--accent);opacity:.9}
-/* once the product is assembled these parts sit in their tabs: they land and tuck away */
-
-
 /* Hero: "Make it simple" uses the same filled pill the old "Explore my work" button had */
 .hv-go{height:56px;padding:0 30px;border:0;border-radius:99px;background:var(--plum);color:var(--ivory);font:500 17px/1 var(--f-body);transition:background .25s}
 .hv-go:hover{background:color-mix(in srgb,var(--plum) 86%,#000);color:var(--ivory)}
@@ -355,23 +315,3 @@ footer .ct-k{font-size:var(--t-meta)}
 /* breathing room under the animation and below the ask row */
 .hv-ask{margin-top:clamp(28px,3.4vw,44px)}
 .hv2-in{padding-bottom:clamp(88px,9vw,140px)}
-
-/* Hero: the debit card and the Continue button are light, so "Make it simple" is the one strong accent */
-.hv2 .hv-card{background:color-mix(in srgb,var(--lilac) 38%,var(--hv-surf));color:var(--ink);border:1px solid var(--hv-uline)}
-.hv2 .hv-card::before{background:var(--lilac);opacity:.7}
-.hv2 .hv-card::after{background:var(--accent);opacity:.22}
-.hv2 .hv-panel-cards.is-frozen .hv-card{background:color-mix(in srgb,var(--ink) 8%,var(--hv-surf))}
-.hv2 .hv-primary,.hv2:not([data-state="chaos"]) .hv-primary,.hv2 .hv-primary-on{background:var(--hv-surf);color:var(--ink);border:1px solid color-mix(in srgb,var(--ink) 28%,transparent);border-radius:5cqw;box-shadow:var(--hv-shadow)}
-
-/* Hero: no Continue button while scattered; in the simplified product it is the solid black primary */
-.hv2[data-state="chaos"] .hv-c[data-hv="primary"]{opacity:0;pointer-events:none}
-.hv2:not([data-state="chaos"]) .hv-primary,.hv2:not([data-state="chaos"]) .hv-primary-on{background:var(--ink);border-color:var(--ink);color:var(--paper);box-shadow:none}
-
-/* Hero transition: smoother, softer glide (no overshoot) */
-.hv2{--hv-glide:cubic-bezier(.45,.05,.2,1)}
-.hv-c{transition:translate 1.05s var(--hv-glide) var(--d),rotate 1.05s var(--hv-glide) var(--d),width 1.05s var(--hv-glide) var(--d),height 1.05s var(--hv-glide) var(--d)}
-.hv-chart .hv-bars{transition:margin-top 1s var(--hv-glide) .3s}
-/* Parts that do not belong to the Overview screen stay fully opaque while they travel, then simply disappear (and come back instantly on the way out) */
-.hv2:not([data-state="chaos"]) .hv-ap{visibility:hidden;transition:translate 1.05s var(--hv-glide) var(--d),rotate 1.05s var(--hv-glide) var(--d),width 1.05s var(--hv-glide) var(--d),height 1.05s var(--hv-glide) var(--d),visibility 0s .45s}
-.hv2[data-state="chaos"] .hv-ap{visibility:visible;transition:translate 1.05s var(--hv-glide) var(--d),rotate 1.05s var(--hv-glide) var(--d),width 1.05s var(--hv-glide) var(--d),height 1.05s var(--hv-glide) var(--d),visibility 0s .3s}
-.hv-c[data-hv="primary"]{transition:translate 1.05s var(--hv-glide) var(--d),rotate 1.05s var(--hv-glide) var(--d),width 1.05s var(--hv-glide) var(--d),height 1.05s var(--hv-glide) var(--d),opacity .3s ease 0s}
