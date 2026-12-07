@@ -291,8 +291,8 @@ footer .ct-k{font-size:var(--t-meta)}
 @media (prefers-reduced-motion:reduce){.rvjs #work .work-grid .rv{opacity:1;transform:none;transition:none}}
 
 /* ---------- Work: "See details" ---------- */
-.proj-cta{display:inline-flex;align-items:center;gap:.1em;margin-top:18px;padding:10px 20px;border:1px solid var(--ink);border-radius:999px;font:500 15px/1 var(--f-body);color:var(--ink);transition:background-color .3s ease,color .3s ease}
-.proj:hover .proj-cta,.proj:focus-visible .proj-cta{background:var(--ink);color:var(--paper)}
+.proj-cta{display:inline-flex;align-items:center;gap:.1em;margin-top:18px;padding:10px 20px;border:1px solid var(--ink);border-radius:999px;font:500 15px/1 var(--f-body);color:var(--ink);transition:background-color .3s ease,color .3s ease,border-color .3s ease}
+.proj:hover .proj-cta,.proj:focus-visible .proj-cta{background:var(--accent);border-color:var(--accent);color:#fff}
 .work-grid .more-in{justify-items:start}
 
 /* ---------- Work: no underline animation on titles; more room in the description column ---------- */
