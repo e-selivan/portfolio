@@ -352,3 +352,7 @@ footer .ct-k{font-size:var(--t-meta)}
 .hv2 .hv-lines path.tr{stroke-width:1.2;stroke-linecap:round;
   stroke-dasharray:none}
 .hv2 .hv-lines{color:var(--ink)}
+
+/* pencil feel: grainy, slightly wobbly, two loose passes */
+.hv2 .hv-lines path.tr{stroke-width:1.3;filter:url(#pencil)}
+.hv2 .hv-lines path.tr2{stroke-width:.9;opacity:.7}
