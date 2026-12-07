@@ -362,3 +362,7 @@ footer .ct-k{font-size:var(--t-meta)}
 .hv2 .hv-card::after{background:var(--accent);opacity:.22}
 .hv2 .hv-panel-cards.is-frozen .hv-card{background:color-mix(in srgb,var(--ink) 8%,var(--hv-surf))}
 .hv2 .hv-primary,.hv2:not([data-state="chaos"]) .hv-primary,.hv2 .hv-primary-on{background:var(--hv-surf);color:var(--ink);border:1px solid color-mix(in srgb,var(--ink) 28%,transparent);border-radius:5cqw;box-shadow:var(--hv-shadow)}
+
+/* Hero: no Continue button while scattered; in the simplified product it is the solid black primary */
+.hv2[data-state="chaos"] .hv-c[data-hv="primary"]{opacity:0;pointer-events:none}
+.hv2:not([data-state="chaos"]) .hv-primary,.hv2:not([data-state="chaos"]) .hv-primary-on{background:var(--ink);border-color:var(--ink);color:var(--paper);box-shadow:none}
