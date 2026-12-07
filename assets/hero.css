@@ -45,7 +45,7 @@
 
 /* ---------- figure + stage ---------- */
 .hv-fig{margin:0;width:100%;max-width:560px;justify-self:center}
-@media (min-width:1000px){.hv-fig{justify-self:end;max-width:min(640px,calc(100svh - 68px - 150px))}}
+@media (min-width:1000px){.hv-fig{justify-self:end;max-width:min(460px,calc(100svh - 68px - 220px))}}
 .hv-stage{position:relative;aspect-ratio:1/1;container-type:inline-size;isolation:isolate;user-select:none;-webkit-user-select:none}
 .hv-stage,.hv-stage *{cursor:default}
 
