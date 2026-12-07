@@ -347,13 +347,15 @@ footer .ct-k{font-size:var(--t-meta)}
 /* once the product is assembled these parts sit in their tabs: they land and tuck away */
 .hv2:not([data-state="chaos"]) .hv-ap{opacity:0;scale:.96;transition-delay:var(--d),var(--d),var(--d),var(--d),.7s,.7s}
 
-/* Hero: "Make it simple" is the main action, so it is a filled accent button with a soft attention pulse */
-.hv-go{height:52px;padding:0 28px;font-size:17px;font-weight:600;background:var(--accent);border-color:var(--accent);color:#fff;
-  box-shadow:0 8px 22px -8px color-mix(in srgb,var(--accent) 70%,transparent);position:relative;
-  transition:background .2s,border-color .2s,transform .2s,box-shadow .2s}
-.hv-go:hover{background:var(--ink);border-color:var(--ink);color:#fff;transform:translateY(-1px)}
-.hv-go::after{content:"";position:absolute;inset:-1px;border-radius:inherit;border:2px solid var(--accent);opacity:0;pointer-events:none;animation:hv-go-pulse 2.8s ease-out 1.2s infinite}
-@keyframes hv-go-pulse{0%{opacity:.5;transform:scale(1)}70%,100%{opacity:0;transform:scale(1.14,1.35)}}
-.hv-go[aria-disabled="true"]::after{animation:none}
-@media (prefers-reduced-motion:reduce){.hv-go::after{animation:none}}
+/* Hero: "Make it simple" uses the same filled pill the old "Explore my work" button had */
+.hv-go{height:56px;padding:0 30px;border:0;border-radius:99px;background:var(--plum);color:var(--ivory);font:500 17px/1 var(--f-body);transition:background .25s}
+.hv-go:hover{background:color-mix(in srgb,var(--plum) 86%,#000);color:var(--ivory)}
+.hv-go:focus-visible{outline:2px solid var(--plum);outline-offset:4px}
 .hv-q{font-size:18px}
+/* breathing room under the animation and below the ask row */
+.hv-ask{margin-top:clamp(28px,3.4vw,44px)}
+.hv2-in{padding-bottom:clamp(88px,9vw,140px)}
+
+/* Work covers: dark stage, and the full image is always shown (never cropped) */
+.vis.cover{background:#17161b}
+.vis.cover img{object-fit:contain}
