@@ -311,3 +311,13 @@ footer .ct-k{font-size:var(--t-meta)}
 .proj-cta{display:inline-flex;align-items:center;gap:.1em;margin-top:18px;padding:10px 20px;border:1px solid var(--ink);border-radius:999px;font:500 15px/1 var(--f-body);color:var(--ink);transition:background-color .3s ease,color .3s ease}
 .proj:hover .proj-cta,.proj:focus-visible .proj-cta{background:var(--ink);color:var(--paper)}
 .work-grid .more-in{justify-items:start}
+
+/* ---------- Work: no underline animation on titles; more room in the description column ---------- */
+.proj h3 .u::after,.proj:hover h3 .u::after{content:none;display:none}
+.work-grid .info h3{margin:0}
+.work-grid .more-in{padding-top:clamp(18px,1.8vw,26px)}
+.work-grid .more-in>p:first-child{line-height:1.6}
+.work-grid .proj-cta{margin-top:clamp(24px,2.4vw,32px)}
+.work-grid .wc-meta{margin-top:clamp(24px,2.4vw,32px)}
+.work-grid .wc-out{margin-top:clamp(20px,2vw,28px);padding-top:clamp(20px,2vw,28px)}
+.work-grid .wc-lock{margin-top:14px}
