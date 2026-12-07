@@ -321,14 +321,28 @@ footer .ct-k{font-size:var(--t-meta)}
 .hv2:not([data-state="chaos"]) .hv-spend{padding:0;background:transparent;border-color:transparent;box-shadow:none}
 .hv-c .hv-dot{width:100%;height:100%;margin:0;font-size:3.2cqw;box-shadow:var(--hv-shadow);transition:box-shadow .6s var(--hv-out) .35s,font-size .6s var(--hv-out) .3s}
 .hv2:not([data-state="chaos"]) .hv-c .hv-dot{box-shadow:none;font-size:2.2cqw}
-.hv-c .hv-sw{display:block;width:100%;height:100%;box-shadow:var(--hv-shadow)}
-.hv2:not([data-state="chaos"]) .hv-c .hv-sw{box-shadow:none}
-/* the chart card keeps room at the top for the spending figure once the product is assembled */
+.hv2:not([data-state="chaos"]) /* the chart card keeps room at the top for the spending figure once the product is assembled */
 .hv-chart .hv-bars{margin-top:0;transition:margin-top .85s var(--hv-spring) .3s}
 .hv2:not([data-state="chaos"]) .hv-chart .hv-bars{margin-top:8.2cqw}
 
 /* work images do not zoom, on hover or on entry */
 #work .proj:hover .vis i,#work .proj:hover .vis.cover img,#work .proj .vis.cover img{transform:none!important;transition:none}
 /* the separate switch is purple and on, like the one inside the product */
-.hv2 .hv-c .hv-sw{background:var(--accent)}
-.hv2 .hv-c .hv-sw::after{translate:2.8cqw 0}
+.hv2 .hv2 .hv-c .hv-sw::after{translate:2.8cqw 0}
+
+/* ---------- Hero: objects from the Activity and Cards tabs ---------- */
+.hv-txo{gap:2cqw;padding:0 2.4cqw;font:400 2.2cqw/1.25 var(--f-body)}
+.hv-txo i{flex:none;display:grid;place-items:center;width:5.4cqw;height:5.4cqw;border-radius:50%;background:color-mix(in srgb,var(--lilac) 26%,var(--hv-surf));color:var(--plum);font:500 2.2cqw/1 var(--f-display);font-style:normal}
+.hv-txo span{flex:1;display:flex;flex-direction:column;gap:.3cqw;min-width:0}
+.hv-txo b{font-weight:500}
+.hv-txo small{font-size:1.9cqw;color:var(--muted)}
+.hv-txo em{font-style:normal;font-weight:500;font-variant-numeric:tabular-nums}
+.hv-txo.in em{color:var(--accent)}
+.hv-txo.in i{background:var(--accent);color:var(--hv-surf)}
+.hv-c .hv-card,.hv-c .hv-limit{width:100%;height:100%;box-shadow:var(--hv-shadow)}
+.hv-c .hv-limit{flex:none}
+.hv-card{background:var(--deep)}
+.hv-card::before{background:color-mix(in srgb,var(--lilac) 55%,var(--deep))}
+.hv-card::after{background:var(--accent);opacity:.9}
+/* once the product is assembled these parts sit in their tabs: they land and tuck away */
+.hv2:not([data-state="chaos"]) .hv-ap{opacity:0;scale:.96;transition-delay:var(--d),var(--d),var(--d),var(--d),.7s,.7s}
