@@ -129,8 +129,6 @@ footer .ct-k{font-size:var(--t-meta)}
 .hv2{--hv-shadow:0 .3cqw .8cqw rgba(27,26,31,.04),0 1.2cqw 2.6cqw rgba(27,26,31,.06);--hv-shadow-lg:0 .4cqw 1cqw rgba(27,26,31,.05),0 2cqw 4cqw rgba(27,26,31,.09)}
 .hv2 .hv-c{rotate:calc(var(--cr)*.25deg)}
 @keyframes hv-float{from{transform:translate(0,0)}to{transform:translate(.1cqw,-.35cqw)}}
-.hv2 .hv-ui.hv-btn-x.hv-lilac,.hv2 .hv-ui.hv-btn-x.hv-citron{background:var(--hv-surf);color:var(--ink);border:1px solid var(--hv-uline);box-shadow:var(--hv-shadow)}
-.hv2 .hv-badge{background:var(--ink);color:var(--paper);border-radius:.8cqw;font-weight:500}
 .hv2 .hv-insight,.hv2:not([data-state="chaos"]) .hv-insight{background:var(--hv-surf);color:var(--ink);border:1px solid var(--hv-uline);box-shadow:var(--hv-shadow)}
 .hv2 .hv-dot{background:var(--ink);color:var(--paper)}
 .hv2:not([data-state="chaos"]) .hv-dot{background:var(--accent);color:var(--hv-surf)}
@@ -141,7 +139,6 @@ footer .ct-k{font-size:var(--t-meta)}
 .hv2:not([data-state="chaos"]) .hv-bars i.now{background:var(--accent)}
 .hv2 .hv-lines path{stroke:color-mix(in srgb,var(--ink) 22%,transparent)}
 .hv2 .hv-lines circle{fill:var(--ink)}
-.hv2 .hv-chips span{border-radius:1cqw}
 /* hero copy: calmer rhythm */
 
 /* "How I work": same rules as the hero illustration: neutral surfaces, ink line work, a single purple accent */
@@ -295,7 +292,6 @@ footer .ct-k{font-size:var(--t-meta)}
 @media (prefers-reduced-motion:reduce){.rvjs #work .work-grid .rv,.rvjs #work .work-grid .vis.rv img{opacity:1;transform:none;transition:none}}
 
 /* ---------- Hero: the scattered objects are the same objects that become the product ---------- */
-.hv2 .hv-x{display:none}
 .hv2 .hv-tabs{justify-content:flex-start}
 .hv2 .hv-swap .a{opacity:0}
 .hv2 .hv-swap .b{opacity:1}
