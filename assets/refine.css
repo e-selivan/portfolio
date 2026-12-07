@@ -127,7 +127,7 @@ footer .ct-k{font-size:var(--t-meta)}
    ===================================================================== */
 /* hero: components sit almost level, barely drift, and use the neutral surface instead of sticker colours */
 .hv2{--hv-shadow:0 .3cqw .8cqw rgba(27,26,31,.04),0 1.2cqw 2.6cqw rgba(27,26,31,.06);--hv-shadow-lg:0 .4cqw 1cqw rgba(27,26,31,.05),0 2cqw 4cqw rgba(27,26,31,.09)}
-.hv2 .hv-c{rotate:calc(var(--cr)*.25deg)}
+.hv2 .hv-c{rotate:calc(var(--cr)*.7deg)}
 @keyframes hv-float{from{transform:translate(0,0)}to{transform:translate(.1cqw,-.35cqw)}}
 .hv2 .hv-insight,.hv2:not([data-state="chaos"]) .hv-insight{background:var(--hv-surf);color:var(--ink);border:1px solid var(--hv-uline);box-shadow:var(--hv-shadow)}
 .hv2 .hv-dot{background:var(--ink);color:var(--paper)}
