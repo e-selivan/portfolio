@@ -271,3 +271,4 @@ footer .ct-k{font-size:var(--t-meta)}
   .xp2-yr{grid-area:yr}.xp2-co{grid-area:co}.xp2-role{grid-area:role}
   .xp2-d{grid-area:d;margin:0;align-self:start;max-width:34em}
 }
+.ab2[hidden]{display:none}
