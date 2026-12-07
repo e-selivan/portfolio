@@ -346,13 +346,3 @@ footer .ct-k{font-size:var(--t-meta)}
 .hv-card::after{background:var(--accent);opacity:.9}
 /* once the product is assembled these parts sit in their tabs: they land and tuck away */
 .hv2:not([data-state="chaos"]) .hv-ap{opacity:0;scale:.96;transition-delay:var(--d),var(--d),var(--d),var(--d),.7s,.7s}
-
-/* Hero: soft motion trails show where each part travels when the product comes together */
-.hv2 .hv-lines circle.tr-d{fill:var(--accent);opacity:.85}
-.hv2 .hv-lines path.tr{stroke-width:1.2;stroke-linecap:round;
-  stroke-dasharray:none}
-.hv2 .hv-lines{color:var(--ink)}
-
-/* pencil feel: grainy, slightly wobbly, two loose passes */
-.hv2 .hv-lines path.tr{stroke-width:1.3;filter:url(#pencil)}
-.hv2 .hv-lines path.tr2{stroke-width:.9;opacity:.7}
