@@ -53,8 +53,8 @@ footer,.band,.stmt{background:var(--deep)}
 /* ---------- 2. typography ---------- */
 body{font:400 var(--t-body)/var(--lh-body) var(--f-body)}
 /* display */
-.cs-hero h1,.kd-h1{font:300 var(--t-display)/.94 var(--f-display);letter-spacing:-.05em}
-.kd-big{font-size:clamp(72px,10vw,168px);letter-spacing:-.06em}
+.cs-hero h1,.kd-h1{font:300 var(--t-display)/.94 var(--f-display);letter-spacing:-.028em}
+.kd-big{font-size:clamp(72px,10vw,168px);letter-spacing:-.038em}
 .kd-imp .kd-big{font-size:clamp(64px,9vw,148px)}
 /* chapter titles */
 .kd-title,.kd-h3,.cs-sec h2.title,.kd-pri h3,.kd-mt h3,.tw-ft h3,.kd-h3.big,.gate-t,.ctp-h,.about .lead,footer .ct-h,.cs-sec .statement,.i .statement{font-family:var(--f-display);font-weight:300;font-size:var(--t-title);line-height:var(--lh-tight);letter-spacing:var(--ls-title)}
@@ -71,7 +71,7 @@ footer .big{font:300 clamp(30px,5.4vw,88px)/1.02 var(--f-display);letter-spacing
 .cs-sec .stmt p{color:#f4f1ea}
 .mix div{font-size:clamp(22px,3vw,40px)}
 /* leads */
-.lede,.kd-lede,.hero-note p,.story p,.intro p{font-family:var(--f-display);font-weight:300;font-size:var(--t-lead);line-height:1.3;letter-spacing:-.02em}
+.lede,.kd-lede,.hero-note p,.story p,.intro p{font-family:var(--f-display);font-weight:300;font-size:var(--t-lead);line-height:1.3;letter-spacing:0}
 .kd-lede{max-width:24em}
 /* headings */
 .info h3,.work-grid .info h3,.tw-3 b,.tw-own b,.kd-f3 h3,.kd-imp h3,.kd-f4 b,.ins-h h3,.fw h3,.sc h3,.dec h3,#b-explore .dh,.jr-t,.kd-dec3 h5,.hw-t,.job h4,.ab-h,.sk>div h4,.three b,.three h3,.cmpf h3,.gate-hh,.xr-pr b,.xr .xr-stages li b,.cs-sec h2,.kd-sec h4{font-family:var(--f-display);font-weight:400;font-size:var(--t-heading);line-height:var(--lh-head);letter-spacing:var(--ls-head)}
@@ -79,7 +79,7 @@ footer .big{font:300 clamp(30px,5.4vw,88px)/1.02 var(--f-display);letter-spacing
 .kd-pri h3{font-weight:300;font-size:var(--t-title)}
 .work-grid .info h3,.info h3{font-size:clamp(26px,3vw,40px);line-height:1.08;letter-spacing:var(--ls-title)}
 .xr .xr-stages li b{font-size:clamp(22px,2.2vw,30px)}
-.stats b,.facts .fig,.cs-sec .stat-n,.xr-m strong,.kd-mc b{font-weight:300;letter-spacing:-.045em}
+.stats b,.facts .fig,.cs-sec .stat-n,.xr-m strong,.kd-mc b{font-weight:300;letter-spacing:-.023em}
 .xr-m strong{font-size:clamp(40px,4.6vw,68px)}
 /* body text: one size, one line-height, a readable measure */
 .kd-read p,.kd-desc,.kd-dnote,.kd-xl,.kd-mc,.kd-dec3 p,.kd-mt p:not(.kd-k),.kd-imp p:not(.kd-big),.kd-dfoot,.kd-dec5 p,.cs-sec .ins-t,#b-testing .vt-grid p:not(.vt-l),#b-testing .vt-grid li,.tw-ft p,.ctp-p,.gate-p,.xr-m p,.hw-body p,.xr .xr-3 li p,.kd-method li,.kd-flow li,.job p,.ins p,.sp p,.cs-sec p{font-size:var(--t-body);line-height:var(--lh-body)}
@@ -92,7 +92,7 @@ footer .big{font:300 clamp(30px,5.4vw,88px)/1.02 var(--f-display);letter-spacing
 .kd-meta dd{font-size:15px}
 footer .ct-k,footer .ct-list dt,footer .ct-c,footer .cols{color:color-mix(in srgb,#f4f1ea 62%,transparent)}
 footer .ct-k{font-size:var(--t-meta)}
-.mark{font-weight:500;letter-spacing:-.03em}
+.mark{font-weight:500;letter-spacing:-.008em}
 
 /* ---------- 3. decoration ---------- */
 /* labels that were pills are plain text */
@@ -219,8 +219,8 @@ footer .ct-k{font-size:var(--t-meta)}
 .pfh{padding-top:clamp(48px,7vw,104px);padding-bottom:clamp(112px,13vw,200px)}
 .pfh-grid{list-style:none;margin:0;padding:0;display:grid;gap:clamp(40px,7vw,56px)}
 .pfh-i{display:grid;align-content:start;gap:0;min-width:0}
-.pfh-k{margin:0;font:300 clamp(30px,3vw,44px)/1.05 var(--f-display);letter-spacing:-.04em;color:var(--ink);font-variation-settings:"opsz" 96}
-.pfh-t{margin:clamp(16px,1.6vw,24px) 0 0;font:500 clamp(17px,1.35vw,20px)/1.3 var(--f-display);letter-spacing:-.015em;color:var(--ink)}
+.pfh-k{margin:0;font:300 clamp(30px,3vw,44px)/1.05 var(--f-display);letter-spacing:-.018em;color:var(--ink);font-variation-settings:"opsz" 96}
+.pfh-t{margin:clamp(16px,1.6vw,24px) 0 0;font:500 clamp(17px,1.35vw,20px)/1.3 var(--f-display);letter-spacing:0;color:var(--ink)}
 .pfh-d{margin:10px 0 0;max-width:26em;font-size:15px;line-height:1.55;color:var(--muted);text-wrap:pretty}
 @media (min-width:900px){
   .pfh-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
@@ -244,8 +244,8 @@ footer .ct-k{font-size:var(--t-meta)}
 .ab2{padding-bottom:clamp(72px,9vw,136px)}
 .ab2-text{display:block;max-width:none}
 .ab2-text p{margin:0}
-.ab2-p1{font-weight:300;font-size:clamp(26px,2.9vw,42px);line-height:1.18;letter-spacing:-.03em}
-.ab2-p2,.ab2-p3{font-weight:400;font-size:clamp(18px,1.45vw,21px);line-height:1.55;letter-spacing:-.005em;color:var(--muted)}
+.ab2-p1{font-weight:300;font-size:clamp(26px,2.9vw,42px);line-height:1.18;letter-spacing:-.008em}
+.ab2-p2,.ab2-p3{font-weight:400;font-size:clamp(18px,1.45vw,21px);line-height:1.55;letter-spacing:0;color:var(--muted)}
 .ab2-text .ab2-p2,.ab2-text .ab2-p3{margin-top:clamp(20px,2vw,28px)}
 .ab2 .ab2-plum{color:var(--ink)}
 .ab2-p2 .ab2-plum{background:linear-gradient(var(--accent),var(--accent)) 0 100%/100% 1px no-repeat;padding-bottom:1px}
@@ -261,7 +261,7 @@ footer .ct-k{font-size:var(--t-meta)}
 .xp2-list{border-top:1px solid var(--ink)}
 .xp2-list li{padding:clamp(20px,2.2vw,30px) 0}
 .xp2-yr{color:var(--muted);font-size:14px;letter-spacing:.01em}
-.xp2-co{font:500 clamp(20px,1.7vw,26px)/1.15 var(--f-display);letter-spacing:-.025em}
+.xp2-co{font:500 clamp(20px,1.7vw,26px)/1.15 var(--f-display);letter-spacing:-.003em}
 .xp2-role{color:var(--ink);font-size:15px;font-weight:400;text-align:left;margin-top:4px}
 .xp2-list li:first-child .xp2-co{font-size:clamp(24px,2.3vw,34px)}
 .xp2-list li:first-child .xp2-yr{color:var(--accent);font-weight:500}

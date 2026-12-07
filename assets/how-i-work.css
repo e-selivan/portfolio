@@ -10,13 +10,13 @@
 .hw-card{position:relative;display:grid;align-content:start;padding:clamp(28px,4vw,40px) 0 clamp(40px,6vw,64px);border-top:1px solid var(--line)}
 .hw-card:first-child{border-top:0;padding-top:0}
 .hw-n{display:block;margin:0 0 clamp(14px,1.6vw,20px);font-size:14px;color:var(--accent);font-variant-numeric:tabular-nums}
-.hw-t{margin:clamp(22px,2.4vw,32px) 0 0;font:500 clamp(24px,2vw,30px)/1.1 var(--f-display);letter-spacing:-.03em;color:var(--ink)}
+.hw-t{margin:clamp(22px,2.4vw,32px) 0 0;font:500 clamp(24px,2vw,30px)/1.1 var(--f-display);letter-spacing:-.008em;color:var(--ink)}
 .hw-body{margin-top:clamp(14px,1.4vw,18px);max-width:34em}
 .hw-body p{margin:0;font-size:16px;line-height:1.55;color:var(--muted)}
 .hw-body p+p{margin-top:.8em}
 /* the manifesto line */
 .hw-m{position:relative;margin:clamp(26px,3vw,40px) 0 0;padding-top:18px;max-width:18em;
-  font:300 clamp(24px,2.1vw,32px)/1.14 var(--f-display);letter-spacing:-.035em;color:var(--accent);text-wrap:balance}
+  font:300 clamp(24px,2.1vw,32px)/1.14 var(--f-display);letter-spacing:-.013em;color:var(--accent);text-wrap:balance}
 .hw-m::before{content:"";position:absolute;left:0;top:0;width:40px;height:2px;border-radius:2px;background:var(--accent)}
 
 /* ---------- illustration area (a button: hover, focus, tap) ---------- */

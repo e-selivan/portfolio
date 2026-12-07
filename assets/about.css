@@ -9,9 +9,9 @@
 .ab2{padding-bottom:var(--space)}
 .ab2-text{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(12px,2vw,28px);row-gap:clamp(32px,4.5vw,64px)}
 .ab2-text p{grid-column:1/-1;margin:0;color:var(--ink);font-family:var(--f-display);text-wrap:pretty}
-.ab2-p1{font-weight:300;font-size:clamp(32px,4.1vw,64px);line-height:1.08;letter-spacing:-.042em;font-variation-settings:"opsz" 96}
-.ab2-p2{font-weight:400;font-size:clamp(20px,1.75vw,26px);line-height:1.38;letter-spacing:-.015em;max-width:24em}
-.ab2-p3{font-weight:300;font-size:clamp(28px,3vw,46px);line-height:1.12;letter-spacing:-.035em;font-variation-settings:"opsz" 96}
+.ab2-p1{font-weight:300;font-size:clamp(32px,4.1vw,64px);line-height:1.08;letter-spacing:-.02em;font-variation-settings:"opsz" 96}
+.ab2-p2{font-weight:400;font-size:clamp(20px,1.75vw,26px);line-height:1.38;letter-spacing:0;max-width:24em}
+.ab2-p3{font-weight:300;font-size:clamp(28px,3vw,46px);line-height:1.12;letter-spacing:-.013em;font-variation-settings:"opsz" 96}
 .ab2 mark{color:#1b1a1f;padding:0 .14em;margin:0 -.04em;border-radius:.16em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .ab2-c{background:var(--citron)}
 .ab2-l{background:color-mix(in srgb,var(--lilac) 70%,var(--paper))}
@@ -29,7 +29,7 @@
 .xp2-list{margin:0;padding:0;list-style:none;border-top:1px solid var(--ink)}
 .xp2-list li{display:grid;grid-template-columns:8.5em minmax(0,1fr) auto;column-gap:clamp(16px,2.4vw,40px);align-items:baseline;padding:clamp(14px,1.4vw,20px) 0;border-bottom:1px solid var(--line)}
 .xp2-yr{font-size:15px;color:var(--muted);white-space:nowrap;font-variant-numeric:tabular-nums}
-.xp2-co{font:500 clamp(20px,1.7vw,26px)/1.15 var(--f-display);letter-spacing:-.025em;color:var(--ink)}
+.xp2-co{font:500 clamp(20px,1.7vw,26px)/1.15 var(--f-display);letter-spacing:-.003em;color:var(--ink)}
 .xp2-role{font-size:15px;color:var(--muted);text-align:right}
 /* a short description under the company, in the same column */
 .xp2-d{grid-column:2/-1;margin:6px 0 0;max-width:46em;font-size:15px;line-height:1.5;color:var(--muted)}

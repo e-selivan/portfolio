@@ -3,6 +3,6 @@
    Bricolage Grotesque, 500, clamp(22px, 2.4vw, 32px).
    ===================================================================== */
 #work>.sec-head,#about>.sec-head,#how>.sec-head,#experience>.sec-head{align-items:baseline}
-#work>.sec-head h2,#about>.sec-head h2,#how>.sec-head h2,#experience>.sec-head h2{font:500 clamp(22px,2.4vw,32px)/1.1 var(--f-display);letter-spacing:-.03em}
+#work>.sec-head h2,#about>.sec-head h2,#how>.sec-head h2,#experience>.sec-head h2{font:500 clamp(22px,2.4vw,32px)/1.1 var(--f-display);letter-spacing:-.008em}
 /* the centred project's details may run wider than a small cover (the space beside it is empty) */
 @media (min-width:701px){.wc .wc-track .proj.is-active .info{width:max(100%,560px)}}
