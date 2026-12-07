@@ -153,10 +153,6 @@ footer .ct-k{font-size:var(--t-meta)}
 .hw-a2 .draft-line{fill:color-mix(in srgb,var(--ink) 25%,transparent)}
 .hw-a2 .final{fill:var(--plum)}
 .hw-a2 .final-dot{fill:var(--paper)}
-.hw-s3 .s-body{fill:var(--ink)}
-.hw-s3 .s-tail{fill:color-mix(in srgb,var(--ink) 30%,var(--paper))}
-.hw-s3 .s-wing,.hw-s3 .s-head{fill:color-mix(in srgb,var(--ink) 14%,var(--paper))}
-.hw-s3 .s-beak{fill:var(--accent)}
 
 /* About: the personal highlights keep their marker */
 .ab2 mark{padding:0 .14em;margin:0 -.04em;border-radius:.16em;color:var(--ink);-webkit-box-decoration-break:clone;box-decoration-break:clone}
@@ -211,3 +207,67 @@ footer .ct-k{font-size:var(--t-meta)}
 
 /* hero illustration: primary buttons are black, not purple */
 .hv2:not([data-state="chaos"]) .hv-primary,.hv-primary-on{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+
+/* =====================================================================
+   Positioning pass: highlights, work cards, About, Experience
+   ===================================================================== */
+
+/* hero: the title leads the supporting line */
+.hv-sub strong{font-weight:500;color:var(--ink)}
+
+/* ---------- Professional highlights: three equal columns, no boxes ---------- */
+.pfh{padding-top:clamp(8px,2vw,24px);padding-bottom:clamp(72px,9vw,136px)}
+.pfh-grid{list-style:none;margin:0;padding:0;display:grid;gap:clamp(40px,7vw,56px)}
+.pfh-i{display:grid;align-content:start;gap:0;min-width:0}
+.pfh-k{margin:0;font:300 clamp(30px,3vw,44px)/1.05 var(--f-display);letter-spacing:-.04em;color:var(--ink);font-variation-settings:"opsz" 96}
+.pfh-t{margin:clamp(16px,1.6vw,24px) 0 0;font:500 clamp(17px,1.35vw,20px)/1.3 var(--f-display);letter-spacing:-.015em;color:var(--ink)}
+.pfh-d{margin:10px 0 0;max-width:26em;font-size:15px;line-height:1.55;color:var(--muted);text-wrap:pretty}
+@media (min-width:900px){
+  .pfh-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+  .pfh-i{padding:0 clamp(28px,3.4vw,56px)}
+  .pfh-i:first-child{padding-left:0}
+  .pfh-i:last-child{padding-right:0}
+  .pfh-i+.pfh-i{border-left:1px solid var(--line)}
+}
+
+/* ---------- Work: every card shows title, description, company, role and outcomes ---------- */
+.work-grid .vis{border-radius:4px}
+.work-grid .proj .more{grid-template-rows:1fr;opacity:1}
+.work-grid .proj .more-in{padding-top:12px;gap:0}
+.work-grid .info h3{font-weight:400}
+.work-grid .more-in>p:first-child{margin:0;max-width:30em;color:var(--muted);font-size:16px;line-height:1.5}
+.work-grid .wc-meta{margin:14px 0 0;gap:2px 20px}
+.work-grid .wc-out{margin-top:14px;padding-top:14px}
+.work-grid .wc-lock{margin-top:10px}
+.work-grid .proj:hover .vis.cover img{transform:scale(1.02)}
+
+/* ---------- About: a quiet, editorial personal introduction ---------- */
+.ab2{padding-bottom:clamp(72px,9vw,136px)}
+.ab2-text{display:block;max-width:none}
+.ab2-text p{margin:0}
+.ab2-p1{font-weight:300;font-size:clamp(26px,2.9vw,42px);line-height:1.18;letter-spacing:-.03em}
+.ab2-p2,.ab2-p3{font-weight:400;font-size:clamp(18px,1.45vw,21px);line-height:1.55;letter-spacing:-.005em;color:var(--muted)}
+.ab2-text .ab2-p2,.ab2-text .ab2-p3{margin-top:clamp(20px,2vw,28px)}
+.ab2 .ab2-plum{color:var(--ink)}
+.ab2-p2 .ab2-plum{background:linear-gradient(var(--accent),var(--accent)) 0 100%/100% 1px no-repeat;padding-bottom:1px}
+@media (min-width:900px){
+  .ab2{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);column-gap:clamp(40px,6vw,104px);align-items:start}
+  .ab2>.sec-head{margin:0}
+  .ab2-text .ab2-p1,.ab2-text .ab2-p2,.ab2-text .ab2-p3{grid-column:auto;max-width:34em}
+  .ab2-text .ab2-p1{max-width:22em}
+  .ab2-text .ab2-p3{max-width:34em}
+}
+
+/* ---------- Experience: company and role scan first, then the description ---------- */
+.xp2-list{border-top:1px solid var(--ink)}
+.xp2-list li{padding:clamp(20px,2.2vw,30px) 0}
+.xp2-yr{color:var(--muted);font-size:14px;letter-spacing:.01em}
+.xp2-co{font:500 clamp(20px,1.7vw,26px)/1.15 var(--f-display);letter-spacing:-.025em}
+.xp2-role{color:var(--ink);font-size:15px;font-weight:400;text-align:left;margin-top:4px}
+.xp2-list li:first-child .xp2-co{font-size:clamp(24px,2.3vw,34px)}
+.xp2-list li:first-child .xp2-yr{color:var(--accent);font-weight:500}
+@media (min-width:641px){
+  .xp2-list li{grid-template-columns:8.5em minmax(0,.85fr) minmax(0,1.25fr);grid-template-areas:"yr co d" "yr role d";grid-template-rows:auto 1fr;align-items:start}
+  .xp2-yr{grid-area:yr}.xp2-co{grid-area:co}.xp2-role{grid-area:role}
+  .xp2-d{grid-area:d;margin:0;align-self:start;max-width:34em}
+}
