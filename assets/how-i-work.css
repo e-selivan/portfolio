@@ -45,15 +45,13 @@
 .hw-a2 .final-dot{fill:var(--citron)}
 .hw-a2 .final-line{fill:#F7F4EE;opacity:.9}
 
-/* 03 — independent lines, each on its own path, gradually align into one shared direction.
-   Fine strokes; neutral to purple; static. */
-.hw-a3 .paths path{fill:none;stroke:url(#hw3g);stroke-width:1.3;stroke-linecap:round;vector-effect:non-scaling-stroke}
-.hw-a3 .aligned path{fill:none;stroke:var(--accent);stroke-width:1.3;vector-effect:non-scaling-stroke}
-.hw-a3 .starts circle{fill:var(--paper);stroke:color-mix(in srgb,var(--ink) 45%,transparent);stroke-width:1.2;vector-effect:non-scaling-stroke}
-.hw-a3 .rule{fill:none;stroke:var(--accent);stroke-width:1.3;vector-effect:non-scaling-stroke}
-.hw-a3 .hw3-s0{stop-color:color-mix(in srgb,var(--ink) 45%,var(--paper))}
-.hw-a3 .hw3-s1{stop-color:var(--accent)}
-:root[data-theme="dark"] .hw-a3 .hw3-s1,:root[data-theme="dark"] .hw-a3 .aligned path,:root[data-theme="dark"] .hw-a3 .rule{--accent:#cdbfff}
+/* 03 — three paths with different characters meet at one point and continue as a single line. Static. */
+.hw-a3 .paths path{fill:none;stroke:color-mix(in srgb,var(--ink) 55%,transparent);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.hw-a3 .starts circle{fill:var(--paper);stroke:color-mix(in srgb,var(--ink) 55%,transparent);stroke-width:1.2;vector-effect:non-scaling-stroke}
+.hw-a3 .go{fill:none;stroke:var(--accent);stroke-width:1.5;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.hw-a3 .node{fill:var(--accent)}
+:root[data-theme="dark"] .hw-a3 .go{stroke:#cdbfff}
+:root[data-theme="dark"] .hw-a3 .node{fill:#cdbfff}
 
 /* ---------- tablet: one principle per row, illustration beside the text ---------- */
 @media (min-width:700px) and (max-width:1099px){
