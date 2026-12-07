@@ -293,3 +293,21 @@ footer .ct-k{font-size:var(--t-meta)}
 .rvjs #work .work-grid .vis.rv.in img{transform:scale(1)}
 .rvjs #work .work-grid .proj:hover .vis.rv.in img{transform:scale(1.025);transition-duration:1.2s}
 @media (prefers-reduced-motion:reduce){.rvjs #work .work-grid .rv,.rvjs #work .work-grid .vis.rv img{opacity:1;transform:none;transition:none}}
+
+/* ---------- Hero: the scattered objects are the same objects that become the product ---------- */
+.hv2 .hv-x{display:none}
+.hv2 .hv-tabs{justify-content:flex-start}
+.hv2 .hv-swap .a{opacity:0}
+.hv2 .hv-swap .b{opacity:1}
+.hv2 .hv-search{background:color-mix(in srgb,var(--ink) 4%,var(--hv-surf))}
+.hv2 .hv-bars i{background:color-mix(in srgb,var(--ink) 16%,var(--hv-surf))}
+.hv2 .hv-bars i.now{background:var(--accent)}
+.hv2 .hv-dot{background:var(--accent);color:var(--hv-surf)}
+.hv2 .hv-toggle .hv-sw{background:var(--accent)}
+.hv2 .hv-toggle .hv-sw::after{translate:2.8cqw 0}
+.hv2 .hv-primary{background:var(--ink);border-color:var(--ink);color:var(--paper);border-radius:5cqw}
+
+/* ---------- Work: "See details" ---------- */
+.proj-cta{display:inline-flex;align-items:center;gap:.1em;margin-top:18px;padding:10px 20px;border:1px solid var(--ink);border-radius:999px;font:500 15px/1 var(--f-body);color:var(--ink);transition:background-color .3s ease,color .3s ease}
+.proj:hover .proj-cta,.proj:focus-visible .proj-cta{background:var(--ink);color:var(--paper)}
+.work-grid .more-in{justify-items:start}
