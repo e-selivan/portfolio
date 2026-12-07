@@ -272,3 +272,24 @@ footer .ct-k{font-size:var(--t-meta)}
   .xp2-d{grid-area:d;margin:0;align-self:start;max-width:34em}
 }
 .ab2[hidden]{display:none}
+
+/* =====================================================================
+   Work: one project per row, text beside the image, soft reveal
+   ===================================================================== */
+#work .work-grid{display:block}
+#work .work-grid .proj{margin-bottom:clamp(56px,8vw,112px)}
+#work .work-grid .proj:last-child{margin-bottom:0}
+@media (min-width:900px){
+  #work .work-grid .proj{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);column-gap:clamp(40px,6vw,104px);align-items:center}
+  #work .work-grid .vis{aspect-ratio:16/10}
+  #work .work-grid .info{margin:0}
+  #work .work-grid .info h3{font-size:clamp(26px,2.6vw,40px)}
+}
+/* images and text fade and rise gently as they enter; the image also settles from a slight zoom */
+.rvjs #work .work-grid .rv{opacity:0;transform:translateY(32px);transition:opacity 1.2s cubic-bezier(.22,.61,.36,1),transform 1.2s cubic-bezier(.22,.61,.36,1)}
+.rvjs #work .work-grid .info.rv{transition-delay:.18s}
+.rvjs #work .work-grid .rv.in{opacity:1;transform:none}
+.rvjs #work .work-grid .vis.rv img{transform:scale(1.07);transition:transform 1.8s cubic-bezier(.22,.61,.36,1)}
+.rvjs #work .work-grid .vis.rv.in img{transform:scale(1)}
+.rvjs #work .work-grid .proj:hover .vis.rv.in img{transform:scale(1.025);transition-duration:1.2s}
+@media (prefers-reduced-motion:reduce){.rvjs #work .work-grid .rv,.rvjs #work .work-grid .vis.rv img{opacity:1;transform:none;transition:none}}
