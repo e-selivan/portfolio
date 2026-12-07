@@ -18,7 +18,7 @@ index.html          the website: homepage and case studies (base styles and scri
 assets/             styles and scripts for the homepage sections
   hero.css/.js        interactive hero ("From chaos to clarity")
   work.css/.js        Work carousel
-  how-i-work.css/.js  How I work section and its illustrations
+  how-i-work.css     How I work section and its illustrations
   about.css           About and Experience
   sections.css        section titles
 resume.html         resume page in English and German, linked from the Experience section
