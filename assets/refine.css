@@ -345,7 +345,7 @@ footer .ct-k{font-size:var(--t-meta)}
 .hv-card::before{background:color-mix(in srgb,var(--lilac) 55%,var(--deep))}
 .hv-card::after{background:var(--accent);opacity:.9}
 /* once the product is assembled these parts sit in their tabs: they land and tuck away */
-.hv2:not([data-state="chaos"]) .hv-ap{opacity:0;scale:.96;transition-delay:var(--d),var(--d),var(--d),var(--d),.7s,.7s}
+
 
 /* Hero: "Make it simple" uses the same filled pill the old "Explore my work" button had */
 .hv-go{height:56px;padding:0 30px;border:0;border-radius:99px;background:var(--plum);color:var(--ivory);font:500 17px/1 var(--f-body);transition:background .25s}
@@ -366,3 +366,12 @@ footer .ct-k{font-size:var(--t-meta)}
 /* Hero: no Continue button while scattered; in the simplified product it is the solid black primary */
 .hv2[data-state="chaos"] .hv-c[data-hv="primary"]{opacity:0;pointer-events:none}
 .hv2:not([data-state="chaos"]) .hv-primary,.hv2:not([data-state="chaos"]) .hv-primary-on{background:var(--ink);border-color:var(--ink);color:var(--paper);box-shadow:none}
+
+/* Hero transition: smoother, softer glide (no overshoot) */
+.hv2{--hv-glide:cubic-bezier(.45,.05,.2,1)}
+.hv-c{transition:translate 1.05s var(--hv-glide) var(--d),rotate 1.05s var(--hv-glide) var(--d),width 1.05s var(--hv-glide) var(--d),height 1.05s var(--hv-glide) var(--d)}
+.hv-chart .hv-bars{transition:margin-top 1s var(--hv-glide) .3s}
+/* Parts that do not belong to the Overview screen stay fully opaque while they travel, then simply disappear (and come back instantly on the way out) */
+.hv2:not([data-state="chaos"]) .hv-ap{visibility:hidden;transition:translate 1.05s var(--hv-glide) var(--d),rotate 1.05s var(--hv-glide) var(--d),width 1.05s var(--hv-glide) var(--d),height 1.05s var(--hv-glide) var(--d),visibility 0s .45s}
+.hv2[data-state="chaos"] .hv-ap{visibility:visible;transition:translate 1.05s var(--hv-glide) var(--d),rotate 1.05s var(--hv-glide) var(--d),width 1.05s var(--hv-glide) var(--d),height 1.05s var(--hv-glide) var(--d),visibility 0s .3s}
+.hv-c[data-hv="primary"]{transition:translate 1.05s var(--hv-glide) var(--d),rotate 1.05s var(--hv-glide) var(--d),width 1.05s var(--hv-glide) var(--d),height 1.05s var(--hv-glide) var(--d),opacity .3s ease 0s}
