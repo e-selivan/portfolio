@@ -317,4 +317,4 @@ footer .ct-k{font-size:var(--t-meta)}
 .hv2-in{padding-bottom:clamp(88px,9vw,140px)}
 
 /* Navigation links are bold */
-header nav a{font-weight:600}
+header nav a{font-weight:500}
