@@ -315,3 +315,6 @@ footer .ct-k{font-size:var(--t-meta)}
 /* breathing room under the animation and below the ask row */
 .hv-ask{margin-top:clamp(28px,3.4vw,44px)}
 .hv2-in{padding-bottom:clamp(88px,9vw,140px)}
+
+/* Navigation links are bold */
+header nav a{font-weight:600}
