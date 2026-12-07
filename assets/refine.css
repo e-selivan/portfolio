@@ -236,7 +236,6 @@ footer .ct-k{font-size:var(--t-meta)}
 .work-grid .wc-meta{margin:14px 0 0;gap:2px 20px}
 .work-grid .wc-out{margin-top:14px;padding-top:14px}
 .work-grid .wc-lock{margin-top:10px}
-.work-grid .proj:hover .vis.cover img{transform:scale(1.02)}
 
 /* ---------- About: a quiet, editorial personal introduction ---------- */
 .ab2{padding-bottom:clamp(72px,9vw,136px)}
@@ -282,14 +281,11 @@ footer .ct-k{font-size:var(--t-meta)}
   #work .work-grid .info{margin:0}
   #work .work-grid .info h3{font-size:clamp(26px,2.6vw,40px)}
 }
-/* images and text fade and rise gently as they enter; the image also settles from a slight zoom */
+/* images and text fade and rise gently as they enter */
 .rvjs #work .work-grid .rv{opacity:0;transform:translateY(32px);transition:opacity 1.2s cubic-bezier(.22,.61,.36,1),transform 1.2s cubic-bezier(.22,.61,.36,1)}
 .rvjs #work .work-grid .info.rv{transition-delay:.18s}
 .rvjs #work .work-grid .rv.in{opacity:1;transform:none}
-.rvjs #work .work-grid .vis.rv img{transform:scale(1.07);transition:transform 1.8s cubic-bezier(.22,.61,.36,1)}
-.rvjs #work .work-grid .vis.rv.in img{transform:scale(1)}
-.rvjs #work .work-grid .proj:hover .vis.rv.in img{transform:scale(1.025);transition-duration:1.2s}
-@media (prefers-reduced-motion:reduce){.rvjs #work .work-grid .rv,.rvjs #work .work-grid .vis.rv img{opacity:1;transform:none;transition:none}}
+@media (prefers-reduced-motion:reduce){.rvjs #work .work-grid .rv{opacity:1;transform:none;transition:none}}
 
 /* ---------- Hero: the scattered objects are the same objects that become the product ---------- */
 .hv2 .hv-tabs{justify-content:flex-start}
@@ -317,3 +313,22 @@ footer .ct-k{font-size:var(--t-meta)}
 .work-grid .wc-meta{margin-top:clamp(24px,2.4vw,32px)}
 .work-grid .wc-out{margin-top:clamp(20px,2vw,28px);padding-top:clamp(20px,2vw,28px)}
 .work-grid .wc-lock{margin-top:14px}
+
+/* ---------- Hero: the spending figure, the arrow badge and the switch are separate objects ---------- */
+.hv-spend{flex-direction:column;align-items:flex-start;justify-content:center;gap:.4cqw;padding:2.2cqw 2.8cqw;white-space:normal;transition:padding .6s var(--hv-out) .3s,box-shadow .6s var(--hv-out) .35s,border-color .6s var(--hv-out) .35s,background-color .5s var(--hv-out) .35s}
+.hv-spend span{color:var(--muted);font-weight:400;font-size:2.1cqw}
+.hv-spend b{color:var(--ink);font:500 4.6cqw/1 var(--f-display);letter-spacing:-.04em}
+.hv2:not([data-state="chaos"]) .hv-spend{padding:0;background:transparent;border-color:transparent;box-shadow:none}
+.hv-c .hv-dot{width:100%;height:100%;margin:0;font-size:3.2cqw;box-shadow:var(--hv-shadow);transition:box-shadow .6s var(--hv-out) .35s,font-size .6s var(--hv-out) .3s}
+.hv2:not([data-state="chaos"]) .hv-c .hv-dot{box-shadow:none;font-size:2.2cqw}
+.hv-c .hv-sw{display:block;width:100%;height:100%;box-shadow:var(--hv-shadow)}
+.hv2:not([data-state="chaos"]) .hv-c .hv-sw{box-shadow:none}
+/* the chart card keeps room at the top for the spending figure once the product is assembled */
+.hv-chart .hv-bars{margin-top:0;transition:margin-top .85s var(--hv-spring) .3s}
+.hv2:not([data-state="chaos"]) .hv-chart .hv-bars{margin-top:8.2cqw}
+
+/* work images do not zoom, on hover or on entry */
+#work .proj:hover .vis i,#work .proj:hover .vis.cover img,#work .proj .vis.cover img{transform:none!important;transition:none}
+/* the separate switch is purple and on, like the one inside the product */
+.hv2 .hv-c .hv-sw{background:var(--accent)}
+.hv2 .hv-c .hv-sw::after{translate:2.8cqw 0}
