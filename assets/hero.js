@@ -30,8 +30,29 @@
     svg.appendChild(p);
     var L={p:p,a:byName[pair[0]],b:byName[pair[1]],k:(i%2?.55:-.45)+(i%3)*.12};links.push(L);drawLine(L);
   });
+  /* motion trails: each kept part leaves a soft curved tail pointing back from where it will land */
+  parts.forEach(function(p,i){
+    if(!p.el.classList.contains('hv-keep')||p.el.classList.contains('hv-ov'))return;
+    var g=function(k){return parseFloat(p.el.style.getPropertyValue(k))};
+    var kx=g('--kx'),ky=g('--ky'),kw=g('--kw'),kh=g('--kh'),cw=g('--cw'),ch=g('--ch');if(isNaN(kx)||isNaN(ky))return;
+    var tx=kx+kw/2,ty=ky+kh/2,dx=tx-p.bx,dy=ty-p.by,d=Math.hypot(dx,dy);if(d<6)return;
+    var path=document.createElementNS(NS,'path');path.setAttribute('class','tr');
+    var defs=svg.querySelector('defs')||svg.insertBefore(document.createElementNS(NS,'defs'),svg.firstChild);
+    var gr=document.createElementNS(NS,'linearGradient');gr.setAttribute('id','trg'+i);gr.setAttribute('gradientUnits','userSpaceOnUse');
+    gr.innerHTML='<stop offset="0" stop-color="currentColor" stop-opacity=".5"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/>';
+    defs.appendChild(gr);path.setAttribute('stroke','url(#trg'+i+')');svg.appendChild(path);
+    var L={gr:gr,tail:1,p:path,part:p,tx:tx,ty:ty,w:cw,h:ch,k:(i%2?1:-1)*.28};links.push(L);drawLine(L);
+  });
+  function drawTail(L){
+    var p=L.part,cx=p.bx+p.x,cy=p.by+p.y,dx=L.tx-cx,dy=L.ty-cy,d=Math.hypot(dx,dy)||1,ux=-dx/d,uy=-dy/d;
+    var t=Math.min((L.w/2)/(Math.abs(ux)||.001),(L.h/2)/(Math.abs(uy)||.001))*.9,len=t+Math.min(16,6+d*.3);
+    var ex=cx+ux*len,ey=cy+uy*len,mx=cx+ux*len*.5-uy*len*L.k,my=cy+uy*len*.5+ux*len*L.k;
+    var m=Math.min(L.w,L.h)*.0;L.gr.setAttribute('x1',cx+ux*t);L.gr.setAttribute('y1',cy+uy*t);L.gr.setAttribute('x2',ex);L.gr.setAttribute('y2',ey);
+    L.p.setAttribute('d','M'+cx.toFixed(2)+' '+cy.toFixed(2)+'Q'+mx.toFixed(2)+' '+my.toFixed(2)+' '+ex.toFixed(2)+' '+ey.toFixed(2));
+  }
   /* lines follow the parts when they get knocked around */
   function drawLine(L){
+    if(L.tail)return drawTail(L);
     var ax=L.a.bx+L.a.x,ay=L.a.by+L.a.y,bx=L.b.bx+L.b.x,by=L.b.by+L.b.y,dx=bx-ax,dy=by-ay,k=L.k;
     var c=[ax+dx*.25-dy*k,ay+dy*.25+dx*k,bx-dx*.25+dy*k*.9,by-dy*.25-dx*k*.9,bx,by];
     L.p.setAttribute('d','M'+ax.toFixed(2)+' '+ay.toFixed(2)+'C'+c.map(function(n){return n.toFixed(2)}).join(' '));
