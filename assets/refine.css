@@ -216,7 +216,7 @@ footer .ct-k{font-size:var(--t-meta)}
 .hv-sub strong{font-weight:500;color:var(--ink)}
 
 /* ---------- Professional highlights: three equal columns, no boxes ---------- */
-.pfh{padding-top:clamp(8px,2vw,24px);padding-bottom:clamp(72px,9vw,136px)}
+.pfh{padding-top:clamp(48px,7vw,104px);padding-bottom:clamp(112px,13vw,200px)}
 .pfh-grid{list-style:none;margin:0;padding:0;display:grid;gap:clamp(40px,7vw,56px)}
 .pfh-i{display:grid;align-content:start;gap:0;min-width:0}
 .pfh-k{margin:0;font:300 clamp(30px,3vw,44px)/1.05 var(--f-display);letter-spacing:-.04em;color:var(--ink);font-variation-settings:"opsz" 96}
