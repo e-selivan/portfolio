@@ -356,10 +356,6 @@ footer .ct-k{font-size:var(--t-meta)}
 .hv-ask{margin-top:clamp(28px,3.4vw,44px)}
 .hv2-in{padding-bottom:clamp(88px,9vw,140px)}
 
-/* Work covers: dark stage, and the full image is always shown (never cropped) */
-.vis.cover{background:#17161b}
-.vis.cover img{object-fit:contain}
-
 /* Hero: the debit card and the Continue button are light, so "Make it simple" is the one strong accent */
 .hv2 .hv-card{background:color-mix(in srgb,var(--lilac) 38%,var(--hv-surf));color:var(--ink);border:1px solid var(--hv-uline)}
 .hv2 .hv-card::before{background:var(--lilac);opacity:.7}
