@@ -148,7 +148,7 @@ footer#contact .ct-cta,footer#contact .ct-cta:hover{color:var(--red)}
 #work .work-grid .vis.cover:has(img[src*="cover_twint"]){aspect-ratio:1915/1138;background:transparent}
 
 /* Xara cover: vector-rendered editor with transparent corners, no backdrop */
-#work .work-grid .vis.cover:has(img[src*="cover_xara"]){aspect-ratio:1522/917;background:transparent}
+#work .work-grid .vis.cover:has(img[src*="cover_xara"]){aspect-ratio:1217/965;background:transparent}
 
 /* KaDeWe cover: phone recording, same canvas as the Telefónica cover */
 #work .work-grid .vis.cover:has(video[poster*="kadewe"]){aspect-ratio:1700/1550}
