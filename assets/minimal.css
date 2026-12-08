@@ -133,3 +133,6 @@ main#top .hw-n{display:none!important}
 #work .wc-meta dt,#work .wc-meta dd{font:400 14px/1.4 var(--f-body)!important;letter-spacing:0!important;text-transform:none!important}
 #work .wc-meta dt{color:var(--muted)}
 #work .wc-meta dd{color:var(--ink)}
+/* How I work: closing line = body style, red */
+.hw-m{font:400 18px/1.6 var(--f-body)!important;letter-spacing:0!important;color:var(--red)!important;max-width:34em;text-wrap:auto}
+.hw-m::before{background:var(--red)}
