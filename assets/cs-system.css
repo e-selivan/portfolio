@@ -477,3 +477,12 @@ main#case3 .tf-fs li{background:none;box-shadow:none;border-top:1px solid var(--
   main#case3 .tf-fs li:not(:last-child)::after{right:calc(-1 * clamp(20px,2.2vw,32px) + 6px);top:-5px;margin-top:0;width:9px;height:9px}
 }
 main#case3 .ins-row:last-child{border-bottom:0}
+/* design principles: quiet, equal columns (the screenshots below are the main visual) */
+main#case3 .pn{grid-template-columns:1fr;gap:var(--s3)}
+@media(min-width:900px){main#case3 .pn{grid-template-columns:repeat(3,1fr);align-items:start;gap:var(--cs-gap)}}
+main#case3 .pn .pn-c{min-height:0;border:0;border-top:1px solid var(--ink);border-radius:0;background:none;box-shadow:none;animation:none;overflow:visible;color:var(--ink);padding:var(--s4) 0 0;gap:var(--s4);justify-content:flex-start}
+main#case3 .pn .pn-c::before,main#case3 .pn .pn-c::after{display:none}
+main#case3 .pn .pn-n{font:600 clamp(40px,4vw,60px)/.9 var(--f-display);letter-spacing:-.04em;color:var(--ink);background:none;-webkit-text-fill-color:var(--ink)}
+main#case3 .pn .pn-n small{font-size:.4em;margin-left:.06em;color:var(--muted);-webkit-text-fill-color:var(--muted)}
+main#case3 .pn .pn-t h3{font:600 clamp(20px,1.9vw,26px)/1.15 var(--f-display);letter-spacing:-.02em}
+main#case3 .pn .pn-t p{color:var(--muted);font:400 16.5px/1.6 var(--f-body);max-width:30ch}
