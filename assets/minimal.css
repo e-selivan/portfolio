@@ -129,3 +129,7 @@ main#top .hw-n{display:none!important}
 .cv>span:first-child{flex:none}
 .cv .pdf{margin-bottom:2px!important}
 .hv-go:hover,.hv-go:focus-visible,#work .proj:hover .proj-cta,#work .proj:focus-visible .proj-cta,#work .proj-cta:hover{background:#0b0b0b!important;color:#fafaf8!important}
+/* case study meta: same type for label and value, label in grey */
+#work .wc-meta dt,#work .wc-meta dd{font:400 14px/1.4 var(--f-body)!important;letter-spacing:0!important;text-transform:none!important}
+#work .wc-meta dt{color:var(--muted)}
+#work .wc-meta dd{color:var(--ink)}
