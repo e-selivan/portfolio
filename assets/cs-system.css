@@ -290,3 +290,10 @@ main.cs2.ctp .ctp-s{margin-top:12px}
 /* footer title in white; arrow stays red, hover turns the whole line red */
 footer#contact .ct-cta{color:#fafaf8}
 footer#contact .ct-cta:hover{color:#F4262D}
+
+/* Get in touch: the page fills the first view, the footer appears only on scroll */
+main.cs2.ctp{min-height:calc(100vh - 69px);min-height:calc(100svh - 69px)}
+main.cs2.ctp .ctp-in{padding-top:clamp(48px,9vh,112px);padding-bottom:clamp(64px,10vh,120px)}
+@media(min-width:900px){
+  main.cs2.ctp .ctp-in{min-height:calc(100vh - 69px);min-height:calc(100svh - 69px);align-content:center;padding-top:clamp(48px,8vh,96px);padding-bottom:clamp(64px,12vh,140px)}
+}
