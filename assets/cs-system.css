@@ -509,10 +509,17 @@ main#case3 .tf-shots .stg{display:block;background:none;border-radius:2px;overfl
 main#case3 .tf-shots img{display:block;width:100%;height:auto}
 main#case3 .tf-shots figcaption{margin-top:var(--s5);font:500 13px/1.3 var(--f-body);color:rgba(250,250,248,.7)}
 @media(min-width:900px){
-  main#case3 .tf-shots{grid-template-columns:7fr 5fr;gap:var(--cs-gap);align-items:start}
-  main#case3 .tf-shots .tf-f2{margin-top:clamp(64px,9vw,140px)}
+  main#case3 .tf-shots{grid-template-columns:1fr 1fr;gap:var(--cs-gap);align-items:start}
+  main#case3 .tf-shots .tf-f2{margin-top:0}
 }
 main#case3 .tf-shots .stg{padding:0!important;margin:0!important;aspect-ratio:auto!important;height:auto!important;min-height:0!important;background:none!important;display:block}
 main#case3 .tf-shots .stg img{position:static!important;width:100%!important;height:auto!important;max-width:none!important;max-height:none!important;transform:none!important;margin:0!important}
 main#case3 .tf-claim{margin:0;max-width:14em;font:600 clamp(28px,3.4vw,48px)/1.08 var(--f-display);letter-spacing:-.03em;color:#fafaf8}
 main#case3 .tf-claim em{font-style:normal;color:#ff5a5f}
+
+/* Telefónica design: principles note sits above the claim */
+main#case3 .tf-pre{margin-top:var(--s3);max-width:44rem}
+main#case3 .tf-two2{display:block}
+
+main#case3 .tf-shots .stg{aspect-ratio:3/2!important}
+main#case3 .tf-shots .stg img{height:100%!important;object-fit:cover}
