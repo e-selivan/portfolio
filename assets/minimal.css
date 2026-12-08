@@ -207,3 +207,6 @@ footer#contact a:hover{color:var(--red)}
 /* Bold company names and roles: case study meta values and the experience list */
 #work .wc-meta dd{font-weight:700!important}
 .xp2-co,.xp2-role{font-weight:700!important}
+
+/* Case study results: description text on one line */
+#work .wc-out li,#work .wc-out span{white-space:nowrap}
