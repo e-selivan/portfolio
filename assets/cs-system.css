@@ -214,3 +214,10 @@ main.cs2 .kd-f3 h3,main.cs2 .kd-f4 b,main.cs2 .kd-dec3 h5{margin-bottom:14px}
 main.cs2 .kd-title{margin-bottom:6px}
 main.cs2 .kd-sub{margin-top:18px}
 main.cs2 .next small{display:block;margin-bottom:8px}
+
+/* ---------- more air above section tags (v3) ---------- */
+main.cs2 .kd-sec,main.cs2 .kd-glance{padding-top:calc(var(--cs-pad) * 1.5);padding-bottom:calc(var(--cs-pad) * .75)}
+main.cs2 .kd-dark{padding-top:calc(var(--cs-pad) * 1.3)}
+main.cs2 .kd-dark .kd-sec + .kd-sec,main.cs2 .kd-dark .kd-ch{padding-top:calc(var(--cs-pad) * 1.3)}
+main.cs2 .kd-ch{margin-top:calc(var(--cs-pad) * .9)}
+main.cs2 .next{padding-top:calc(var(--cs-pad) * 1.2)}
