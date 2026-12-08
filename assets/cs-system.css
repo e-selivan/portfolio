@@ -1,0 +1,192 @@
+/* ==========================================================================
+   Case-study system (exploration, loaded after minimal.css).
+   Extends the homepage visual language to every case study:
+   paper #fafaf8, ink #0b0b0b, red #F4262D, Inter Tight bold display, Inter body,
+   red label tags for section titles, hairline section dividers, square images.
+   Scope: main.cs2 only. The homepage is not touched.
+   ========================================================================== */
+
+/* ---------- tokens ---------- */
+body:has(main.cs2:not([hidden])){--paper:#fafaf8;background:#fafaf8}
+body:has(main.cs2:not([hidden])) header{background:#fafaf8}
+main.cs2{
+  --paper:#fafaf8; --ink:#0b0b0b; --muted:#6f6f69; --line:#e6e6e1; --accent:#F4262D; --tint:transparent;
+  --plum:#0b0b0b; --lilac:#d8d8d3; --ivory:#fafaf8; --citron:#fafaf8; --deep:#1b1a1f;
+  --r:2px; --hair:rgba(11,11,11,.1); --measure:38em;
+  --cs-pad:clamp(56px,7vw,104px);       /* vertical rhythm between sections */
+  --cs-gap:clamp(24px,3.4vw,56px);      /* column gap */
+  --t-h2:clamp(26px,2.8vw,40px);
+  --t-h3:clamp(20px,1.9vw,26px);
+  --t-lead:clamp(19px,1.7vw,24px);
+  background:#fafaf8;color:var(--ink);
+}
+main.cs2 ::selection{background:#F4262D;color:#fafaf8}
+
+/* ---------- shared grid: same gutter and max width as the homepage ---------- */
+main.cs2 .wrap{
+  max-width:none;margin:0;
+  padding-left:max(var(--gutter),calc((100% - 1600px)/2 + var(--gutter)));
+  padding-right:max(var(--gutter),calc((100% - 1600px)/2 + var(--gutter)));
+}
+main.cs2 .wrap .wrap{padding-left:0;padding-right:0}
+
+/* ---------- case sub-navigation ---------- */
+main.cs2 .csnav{background:#fafaf8;border-bottom:1px solid var(--line)}
+main.cs2 .csnav a{font:500 13px/1 var(--f-body);padding:16px 0 14px;color:var(--muted);letter-spacing:0}
+main.cs2 .csnav a:hover,main.cs2 .csnav a[aria-current]{color:var(--ink)}
+main.cs2 .csnav a[aria-current]{border-bottom-color:var(--accent)}
+main.cs2 .csnav .bk{font-weight:600;color:var(--ink)}
+main.cs2 .csnav .bk:hover{color:var(--accent)}
+
+/* ---------- hero ---------- */
+main.cs2 .kd-hero{padding-top:clamp(40px,5vw,72px);padding-bottom:var(--cs-pad)}
+main.cs2 .kd-eyebrow{font:600 12px/1.4 var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+main.cs2 .kd-h1{
+  margin:clamp(16px,2vw,28px) 0 0;max-width:16em;
+  font:700 clamp(40px,6.2vw,92px)/1 var(--f-display);letter-spacing:-.035em;color:var(--ink);
+}
+main.cs2 .kd-h1 span{display:inline;padding-left:0!important}
+main.cs2 .kd-h1 span+span{margin-left:.22em}
+main.cs2 .kd-intro{margin-top:clamp(28px,3.4vw,48px);margin-left:0!important;gap:var(--cs-gap);align-items:start}
+@media(min-width:900px){main.cs2 .kd-intro{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
+main.cs2 .kd-lede{max-width:24em;font:500 var(--t-lead)/1.3 var(--f-display);letter-spacing:-.02em;color:var(--ink)}
+main.cs2 .kd-desc{margin-top:16px;max-width:36em;font:400 16px/1.6 var(--f-body);color:var(--muted)}
+main.cs2 .kd-meta{gap:0;border-top:1px solid var(--ink)}
+main.cs2 .kd-meta div{grid-template-columns:120px 1fr;gap:16px;padding:12px 0;border-top:0;border-bottom:1px solid var(--line)}
+main.cs2 .kd-meta dt{font:600 12px/1.5 var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding-top:2px}
+main.cs2 .kd-meta dd{font:400 15px/1.5 var(--f-body);color:var(--ink)}
+main.cs2 .kd-herov{margin-top:clamp(32px,4vw,56px)}
+
+/* ---------- sections: label tag + title left, reading column right ---------- */
+main.cs2 .kd-sec{padding-top:var(--cs-pad);padding-bottom:var(--cs-pad);border-top:1px solid var(--line)}
+main.cs2 .kd-hero + .kd-glance,
+main.cs2 .kd-hero + .kd-sec{border-top:1px solid var(--line)}
+main.cs2 .kd-k{
+  display:inline-block;margin:0 0 18px;padding:5px 9px 4px;background:#F4262D;color:#fafaf8;
+  font:600 12px/1.3 var(--f-body);letter-spacing:.06em;text-transform:uppercase;
+}
+main.cs2 .kd-dark .kd-k,main.cs2 .xr .xb-d .kd-k{color:#fafaf8}
+main.cs2 .kd-title{
+  max-width:15em;font:700 var(--t-h2)/1.08 var(--f-display);letter-spacing:-.03em;color:var(--ink);
+}
+main.cs2 .kd-two{gap:var(--cs-gap)}
+@media(min-width:900px){
+  main.cs2 .kd-two{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start;gap:var(--cs-gap)}
+  main.cs2 .kd-two .kd-read{padding-top:2px}
+}
+main.cs2 .kd-read p{max-width:var(--measure);font:400 16.5px/1.65 var(--f-body);color:var(--ink);margin:0 0 1.1em}
+main.cs2 .kd-read p:last-child{margin-bottom:0}
+main.cs2 .kd-read b,main.cs2 .kd-read strong{font-weight:600;color:var(--ink)}
+main.cs2 .kd-sub{font:400 16px/1.55 var(--f-body);color:var(--muted);max-width:var(--measure)}
+
+/* statements: opportunity, takeaways, closing line */
+main.cs2 .kd-opp{
+  margin-top:clamp(32px,4vw,56px);max-width:26em;padding-left:clamp(16px,1.6vw,24px);border-left:2px solid var(--accent);
+  font:600 clamp(20px,2.1vw,30px)/1.22 var(--f-display);letter-spacing:-.02em;color:var(--ink);
+}
+main.cs2 .kd-opp b,main.cs2 .xr .kd-opp b{font-weight:600;color:var(--accent)}
+main.cs2 .xr-obj,main.cs2 .xr-q blockquote,main.cs2 .sw-take,main.cs2 .kd-dec,main.cs2 .kd-takep,main.cs2 .kd-after,main.cs2 .kd-close,main.cs2 .kd-xh,main.cs2 .xr-stmt,main.cs2 .xr .kd-close{
+  font:600 clamp(20px,2.1vw,30px)/1.22 var(--f-display);letter-spacing:-.02em;color:var(--ink);max-width:26em;
+}
+main.cs2 .kd-close b,main.cs2 .xr-stmt b,main.cs2 .xr .kd-close b{color:var(--accent);font-weight:600}
+main.cs2 .kd-after{margin-top:clamp(24px,3vw,40px)}
+main.cs2 .kd-take{margin-top:clamp(32px,4vw,56px)}
+
+/* sub-headings inside a chapter */
+main.cs2 .kd-h3,main.cs2 .kd-h3.big,main.cs2 .sw-h3,main.cs2 .sw-h4,main.cs2 .kd-mt h3,main.cs2 .xr-h,main.cs2 .tw-ft h3{
+  font:700 clamp(24px,2.4vw,34px)/1.12 var(--f-display);letter-spacing:-.03em;color:var(--ink);max-width:18em;
+}
+main.cs2 .kd-pri h3{font-size:var(--t-h3)!important;font-weight:600!important}
+main.cs2 .hl{background:none;color:var(--accent);padding:0;border-radius:0}
+main.cs2 .kd-f3 h3,main.cs2 .kd-imp h3,main.cs2 .kd-f4 b,main.cs2 .kd-dec3 h5,main.cs2 .tw-3 b,main.cs2 .tw-own b,main.cs2 .sw-3 b,main.cs2 .sw-3 h4,main.cs2 .sw-3>*>:first-child:not(.kd-n){
+  font:600 var(--t-h3)/1.2 var(--f-display);letter-spacing:-.02em;color:var(--ink)
+}
+main.cs2 .kd-f3 p,main.cs2 .kd-f4 p,main.cs2 .kd-pri p,main.cs2 .kd-dec3 p{font:400 15.5px/1.6 var(--f-body);color:var(--ink);max-width:30em}
+main.cs2 .kd-n,main.cs2 .tw-3 .kd-n,main.cs2 .tw-own .kd-n{font:600 12px/1 var(--f-body);letter-spacing:.06em;color:var(--accent)}
+main.cs2 .kd-f4,main.cs2 .kd-method{border-top:1px solid var(--ink)}
+main.cs2 .kd-f4 li,main.cs2 .kd-f3>div{border-color:var(--line)}
+main.cs2 .kd-method li{font:500 16px/1.3 var(--f-body);letter-spacing:0}
+
+/* chapter spacing inside a section: predictable, one step */
+main.cs2 .kd-learn,main.cs2 .kd-oppo,main.cs2 .kd-off,main.cs2 .kd-rg,main.cs2 .kd-wide,main.cs2 .kd-jmwrap,main.cs2 .kd-xwrap{margin-top:clamp(40px,5vw,72px)}
+main.cs2 .kd-ch{margin-top:clamp(56px,7vw,96px)}
+main.cs2 .kd-seq,main.cs2 .kd-mseq{margin-top:clamp(32px,4vw,56px)}
+
+/* ---------- key metrics: the loudest thing on the page ---------- */
+main.cs2 .kd-glance{padding-top:var(--cs-pad);padding-bottom:var(--cs-pad);border-top:1px solid var(--line)}
+main.cs2 .kd-m3>div{padding-top:18px;border-top:2px solid var(--ink)}
+@media(min-width:900px){main.cs2 .kd-m3>div:nth-child(n){margin-top:0}}
+main.cs2 .kd-big,main.cs2 .kd-imp .kd-big,main.cs2 .sw-big{
+  font:700 clamp(56px,7.4vw,112px)/.95 var(--f-display);letter-spacing:-.05em;color:var(--ink);
+}
+main.cs2 .kd-big span{color:var(--accent)}
+main.cs2 .kd-mc{margin-top:14px;max-width:16em;font:500 16px/1.4 var(--f-body);color:var(--ink)}
+main.cs2 .kd-mc b{font-weight:700;letter-spacing:-.01em}
+main.cs2 .xr-m strong{font:700 clamp(40px,5vw,72px)/1 var(--f-display);letter-spacing:-.04em;color:var(--ink)}
+
+/* ---------- dark bands: neutral black, same as the homepage footer ---------- */
+main.cs2 .kd-dark,main.cs2 .sw-band,main.cs2 .xr .xb-d{
+  margin-top:0;padding:var(--cs-pad) 0;background:#1b1a1f;color:#fafaf8;
+}
+main.cs2 .kd-dark,main.cs2 .sw-band,main.cs2 .xr .xb-d{--paper:#1b1a1f;--ink:#fafaf8;--muted:rgba(250,250,248,.7);--line:rgba(250,250,248,.16);--accent:#ff5a5f}
+main.cs2 .kd-dark .kd-title,main.cs2 .kd-dark .kd-h3,main.cs2 .kd-dark .sw-h3,main.cs2 .kd-dark .kd-xh{color:#fafaf8}
+main.cs2 .kd-dark .kd-read p,main.cs2 .kd-dark p{color:#d9d9d4}
+main.cs2 .kd-dark .kd-sub,main.cs2 .kd-dark .kd-xl,main.cs2 .kd-dec3 p,main.cs2 .kd-dark .kd-dec3 p{color:rgba(250,250,248,.72)}
+main.cs2 .kd-dark .kd-dec3 h5{color:#fafaf8}
+main.cs2 .kd-dark .kd-n,main.cs2 .kd-dec5 .kd-n,main.cs2 .kd-dec3 .kd-n,main.cs2 .kd-ms figcaption span{color:#ff5a5f}
+main.cs2 .kd-dec5,main.cs2 .kd-dec3{border-top-color:rgba(250,250,248,.3)}
+main.cs2 .kd-dec5 li,main.cs2 .kd-dec3 li{border-bottom-color:rgba(250,250,248,.14)}
+main.cs2 .kd-dark .kd-sq figcaption,main.cs2 .kd-dark .kd-ms figcaption,main.cs2 .kd-dark figcaption{color:rgba(250,250,248,.7)}
+main.cs2 .kd-dark .kd-sec{border-top:0;padding-top:0}
+main.cs2 .kd-dark .kd-sec + .kd-sec,main.cs2 .kd-dark .kd-ch{border-top:1px solid rgba(250,250,248,.16);padding-top:var(--cs-pad)}
+
+/* ---------- imagery: square, hairline, no heavy shadows ---------- */
+main.cs2 .kimg,main.cs2 .kd-tile,main.cs2 .kd-bt,main.cs2 .kd-hd,main.cs2 .kd-dashf,main.cs2 .sw-vid,main.cs2 .sw-live,
+main.cs2 .xr-more .kimg,main.cs2 .tw-fm .kimg,main.cs2 .stg{border-radius:var(--r)}
+main.cs2 .kd-bt,main.cs2 .kd-tile{box-shadow:0 0 0 1px rgba(250,250,248,.14),0 24px 48px -28px rgba(0,0,0,.6)}
+main.cs2 .kd-fig figcaption,main.cs2 figcaption{font:400 13px/1.5 var(--f-body);color:var(--muted);letter-spacing:0;margin-top:12px}
+main.cs2 .kd-fig{margin-top:clamp(32px,4vw,56px)}
+main.cs2 .kd-herov .kimg{border-radius:0}
+
+/* ---------- next project: light, hairline, bold, red on hover ---------- */
+main.cs2 .next{
+  margin-top:0;padding:var(--cs-pad) 0;background:#fafaf8;color:var(--ink);border-top:1px solid var(--line);
+}
+main.cs2 .next{padding-left:0;padding-right:0}
+main.cs2 .next small{font:600 12px/1.4 var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+main.cs2 .next span{font:700 clamp(32px,5vw,72px)/1 var(--f-display);letter-spacing:-.035em;margin-top:14px;transition:color .2s}
+main.cs2 .next:hover span{letter-spacing:-.035em;color:var(--accent)}
+main.cs2 .next:focus-visible{outline-color:var(--accent)}
+
+/* ---------- links and interactive elements ---------- */
+main.cs2 a{text-decoration-color:currentColor}
+main.cs2 .kd-read a,main.cs2 .xr-lnk,main.cs2 .sw-livelink a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+main.cs2 .kd-read a:hover,main.cs2 .xr-lnk:hover{color:var(--accent)}
+
+/* ---------- contact page ---------- */
+main.cs2.ctp{--cs-pad:clamp(56px,7vw,104px)}
+main.cs2 .ctp-h{font:700 clamp(36px,5.2vw,76px)/1 var(--f-display);letter-spacing:-.035em;color:var(--ink)}
+main.cs2 .ctp-k{font:600 12px/1.4 var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+
+/* ---------- Xara: replace its own palette (cream, lavender, purple) with the shared one ---------- */
+main.cs2.xr{--paper:#fafaf8;--ink:#0b0b0b;--muted:#6f6f69;--line:#e6e6e1;--accent:#F4262D;--tint:#f1f1ed;background:#fafaf8}
+main.cs2.xr .xb,main.cs2.xr .xb-n,main.cs2.xr .xb-p{background:#fafaf8}
+main.cs2.xr .xb-d{background:#1b1a1f;color:#fafaf8;--paper:#1b1a1f;--ink:#fafaf8;--muted:rgba(250,250,248,.7);--line:rgba(250,250,248,.16);--accent:#ff5a5f}
+main.cs2.xr .xb-d .kd-k{color:#fafaf8}
+main.cs2.xr .xb-d .kd-n,main.cs2.xr .xb-d .kd-title,main.cs2.xr .xb-d .xr-pr b{color:inherit}
+main.cs2.xr .xb-d .kd-n{color:#ff5a5f}
+main.cs2.xr .xr-3 li,main.cs2.xr .xr-3 li:nth-child(n){background:transparent;color:var(--ink);border:0;border-top:1px solid var(--ink);border-radius:0;padding-left:0;padding-right:0}
+main.cs2.xr .xr-ch,main.cs2.xr .xr-ch p{font:400 16.5px/1.65 var(--f-body);color:var(--ink);letter-spacing:0}
+main.cs2.xr .xr-ch b{font:inherit;font-weight:600;color:var(--ink)}
+main.cs2.xr .xr-obj{border-color:var(--accent)}
+/* flat, not card-heavy: tinted boxes become hairline-topped columns */
+main.cs2 .tw-3>*,main.cs2 .tw-own>*{background:transparent;border-radius:0;border:0;border-top:1px solid var(--ink);padding-left:0;padding-right:0}
+main.cs2 .tw-3 .kd-n{color:var(--accent)}
+main.cs2 .sw-3>*{border-top:1px solid var(--ink)}
+main.cs2 .sw-3 li{font:600 var(--t-h3)/1.2 var(--f-display);letter-spacing:-.02em;border-top:0;border-bottom:1px solid var(--line)}
+main.cs2 .sw-3 .kd-n{font:600 12px/1 var(--f-body);letter-spacing:.06em}
+main.cs2 .sw-take{font:600 clamp(20px,2.1vw,30px)/1.22 var(--f-display);letter-spacing:-.02em;max-width:26em;border-left:2px solid var(--accent)}
+main.cs2 .sw-take small{font:600 12px/1.4 var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+main.cs2.xr #x-discovery .xr-3 .xr-stat,main.cs2.xr .xr-stat{font-weight:700}
+/* password gate */
+.gate-t{font:700 clamp(30px,3.6vw,52px)/1.05 var(--f-display)!important;letter-spacing:-.035em!important}
