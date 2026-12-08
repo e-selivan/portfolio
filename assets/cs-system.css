@@ -412,7 +412,7 @@ main#case3 .tf-herov .hstage img:nth-child(3){left:56%;top:10%;width:16%}
   main#case3 .tf-herov .hstage img:nth-child(3){left:65%;top:12%;width:32%}
 }
 main#case3 .kd-hero .tg{margin:var(--s3) 0 0}
-main#case3 .gl h3{margin:0 0 var(--s5);font:600 clamp(24px,2.4vw,34px)/1.15 var(--f-display);letter-spacing:-.02em;text-transform:none;color:var(--ink)}
+main#case3 .gl h3{margin:0 0 var(--s5);font:600 clamp(24px,2.4vw,34px)/1.15 var(--f-display);letter-spacing:-.02em;text-transform:none;color:#F4262D}
 main#case3 .gl p{font:400 clamp(17px,1.4vw,20px)/1.45 var(--f-body);color:var(--ink)}
 main#case3 .sm{margin:var(--s2) 0 0;font:600 var(--t-h3)/1.15 var(--f-display);letter-spacing:-.02em;color:var(--ink)}
 main#case3 .three{margin-top:var(--s4)}
