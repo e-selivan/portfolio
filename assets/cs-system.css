@@ -541,3 +541,6 @@ main#case3 .tf-dsn>.wrap>.two.kd-two:first-child .read{margin-top:var(--s4);max-
 }
 /* Telefónica claim on a single line */
 main#case3 .tf-claim{max-width:none;white-space:nowrap;font-size:clamp(13px,3.6vw,48px)}
+/* Telefónica design: the goal statement is the key line, set large */
+main#case3 .tf-dsn>.wrap>.two.kd-two:first-child .read{max-width:none}
+main#case3 .tf-dsn>.wrap>.two.kd-two:first-child .read p:first-child{max-width:24em;font:500 clamp(24px,3vw,42px)/1.2 var(--f-display);letter-spacing:-.02em;color:#fafaf8;margin-bottom:var(--s3)}
