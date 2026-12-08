@@ -349,3 +349,9 @@ main.cs2 .kd-herov{margin-bottom:0}
 
 /* hero demo card: red circle instead of the green one */
 .hv-card::after{background:#F4262D}
+
+/* Xara (desktop): titles fill the first view, the hero image appears only after scrolling */
+@media(min-width:900px){
+  main.cs2.xr .kd-top{min-height:calc(100vh - 123px - clamp(48px,6vw,88px));min-height:calc(100svh - 123px - clamp(48px,6vw,88px));display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+  main.cs2.xr .kd-top .kd-intro{width:100%}
+}
