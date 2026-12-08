@@ -166,3 +166,12 @@ footer#contact .ct-cta,footer#contact .ct-cta:hover{color:var(--red)}
 
 /* How I work: no grey divider above the closing line, only the short red accent */
 .hw-m,.hw-card .hw-m{border-top:0!important}
+
+/* Footer: © line shares the baseline of the "This portfolio…" line; credit line in red */
+footer#contact .ct-bottom{align-items:flex-end!important}
+footer#contact .ct-c,footer#contact .ct-note{font-size:14px;line-height:1.5}
+footer#contact .ct-c{margin:0;color:var(--muted)}
+footer#contact .ct-note b{color:var(--red)}
+
+/* Experience: current employer in red */
+.xp2-list>li:first-child .xp2-co{color:var(--red)}
