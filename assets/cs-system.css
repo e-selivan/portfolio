@@ -447,3 +447,4 @@ main.cs2.sw .sw-3 li>span.sw-num{min-width:.62em;font:700 clamp(44px,4.2vw,60px)
 main#case3 section[aria-labelledby="gl-h"]{padding-top:var(--cs-pad)!important;padding-bottom:var(--cs-pad)!important}
 main#case3 .tf-herov video{display:block;width:min(100%,clamp(300px,44vw,620px));height:auto;margin-inline:auto;background:transparent}
 main#case3 .dec::before{content:none!important;display:none!important}
+main#case3 .walk .n{margin:0 0 var(--s4);font:700 clamp(56px,6.5vw,104px)/.85 var(--f-display);letter-spacing:-.045em;color:#F4262D}
