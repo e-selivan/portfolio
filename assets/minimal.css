@@ -158,3 +158,8 @@ footer#contact .ct-cta,footer#contact .ct-cta:hover{color:var(--red)}
 #work .proj:hover .proj-cta,#work .proj:focus-visible .proj-cta,#work .proj-cta:hover{background:#F4262D!important;color:#fafaf8!important}
 #work .proj:hover h3,#work .proj:focus-visible h3,#work .proj:hover h3 .u,#work .proj:focus-visible h3 .u{color:#F4262D!important}
 #work .proj h3,#work .proj h3 .u{transition:color .2s}
+
+/* Case study rows: no divider under For/Role; equal space above and below each cover */
+#work .wc-out{border-top:0!important}
+#work .work-grid .proj{margin-bottom:0!important;padding-top:clamp(40px,5vw,72px);padding-bottom:clamp(40px,5vw,72px)}
+#work .work-grid .proj:first-child{padding-top:0}
