@@ -315,3 +315,20 @@ main.cs2 .kd-eyebrow{display:inline-block;padding:5px 9px 4px;background:#F4262D
 .cv .pdf,.xp2 .cv .pdf{background:#0b0b0b!important;color:#fafaf8!important;border:0!important;border-radius:0!important;transition:background .2s}
 .cv:hover b,.cv:focus-visible b{color:#F4262D!important}
 .cv:hover .pdf,.cv:focus-visible .pdf{background:#F4262D!important;color:#fafaf8!important}
+
+/* Xara: its wrappers added their own padding on top of the shared section padding; the shared system owns spacing */
+main.cs2.xr .xb,main.cs2.xr .xb-ws{padding-top:0;padding-bottom:0}
+main.cs2.xr .xb-d{padding-top:var(--cs-pad);padding-bottom:var(--cs-pad)}
+main.cs2.xr .xb-d+.xb-d{padding-top:0}
+main.cs2.xr .xb-impl>.kd-sec,main.cs2.xr .xb-impl+.xb>.kd-sec{padding-top:var(--cs-pad)}
+
+/* Spin & Win: its own band/section paddings differed from each other; use the shared section step */
+main.cs2.sw .kd-sec,main.cs2.sw .sw-vsec,main.cs2.sw .sw-band,main.cs2.sw .kd-dark{margin-top:0;padding-top:var(--cs-pad);padding-bottom:var(--cs-pad)}
+main.cs2.sw :is(.sw-band,.kd-dark)+:is(.sw-band,.kd-dark){padding-top:var(--s2)}
+/* every hero ends on the shared section step as well */
+main.cs2 .kd-hero{padding-bottom:var(--cs-pad)}
+main.cs2.sw #sw-approach,main.cs2.sw #sw-design,main.cs2.sw #sw-visual,main.cs2.sw #sw-variations,main.cs2.sw #sw-outcome,main.cs2.sw #sw-live{margin-top:0;padding-top:var(--cs-pad);padding-bottom:var(--cs-pad)}
+main.cs2.sw #sw-design,main.cs2.sw #sw-visual,main.cs2.sw #sw-outcome{padding-top:var(--s2)}
+main.cs2.sw #sw-design{padding-top:var(--cs-pad)}
+main.cs2.sw #sw-design,main.cs2.sw #sw-visual{padding-bottom:var(--s2)}
+main.cs2.sw #sw-visual{padding-bottom:var(--cs-pad)}
