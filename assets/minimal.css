@@ -163,3 +163,6 @@ footer#contact .ct-cta,footer#contact .ct-cta:hover{color:var(--red)}
 #work .wc-out{border-top:0!important}
 #work .work-grid .proj{margin-bottom:0!important;padding-top:clamp(40px,5vw,72px);padding-bottom:clamp(40px,5vw,72px)}
 #work .work-grid .proj:first-child{padding-top:0}
+
+/* How I work: no grey divider above the closing line, only the short red accent */
+.hw-m,.hw-card .hw-m{border-top:0!important}
