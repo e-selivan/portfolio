@@ -24,7 +24,7 @@ main#top .stat-l,main#top .pfh-k+*{letter-spacing:.06em}
 
 /* ---------- header ---------- */
 header{background:rgba(250,250,248,.86);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid #e6e6e1}
-header .mark{font:500 12px/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase}
+header .mark{font:700 15px/1 var(--f-display);letter-spacing:.04em;text-transform:uppercase}
 header nav a{font:500 12px/1 var(--f-body)!important;letter-spacing:.08em;text-transform:uppercase}
 header nav ul{gap:clamp(22px,3vw,44px)}
 header nav a::after{bottom:4px}
@@ -149,3 +149,6 @@ footer#contact .ct-cta,footer#contact .ct-cta:hover{color:var(--red)}
 
 /* Xara cover: vector-rendered editor with transparent corners, no backdrop */
 #work .work-grid .vis.cover:has(img[src*="cover_xara"]){aspect-ratio:1522/917;background:transparent}
+
+/* KaDeWe cover: phone recording, same canvas as the Telefónica cover */
+#work .work-grid .vis.cover:has(video[poster*="kadewe"]){aspect-ratio:1700/1550}
