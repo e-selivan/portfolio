@@ -279,7 +279,7 @@ footer .ct-k{font-size:var(--t-meta)}
 #work .work-grid .proj{margin-bottom:clamp(56px,8vw,112px)}
 #work .work-grid .proj:last-child{margin-bottom:0}
 @media (min-width:900px){
-  #work .work-grid .proj{display:grid;grid-template-columns:minmax(0,5.5fr) minmax(0,4fr);column-gap:clamp(40px,6vw,104px);align-items:center}
+  #work .work-grid .proj{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);column-gap:clamp(40px,6vw,104px);align-items:center}
   #work .work-grid .vis{aspect-ratio:16/10}
   #work .work-grid .info{margin:0}
   #work .work-grid .info h3{font-size:clamp(26px,2.6vw,40px)}
