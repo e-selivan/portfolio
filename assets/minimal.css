@@ -66,7 +66,7 @@ main#top .sec-head span{font:var(--cap);text-transform:uppercase;color:var(--mut
 #work .proj .vis{background:#eeeeea}
 #work .proj h3{font-weight:700;letter-spacing:-.035em!important;color:var(--ink)}
 #work .proj .info p{color:var(--muted)}
-#work .proj-cta{display:inline-flex;height:44px;padding:0 22px;border-radius:2px;border:0;background:#F4262D;color:#fafaf8;font:500 12px/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase}
+#work .proj-cta{display:inline-flex;height:44px;padding:0 22px;border-radius:2px;border:0;background:#0b0b0b;color:#fafaf8;font:500 12px/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase}
 .proj:hover .proj-cta,.proj:focus-visible .proj-cta{background:var(--ink);border-color:transparent;color:#fafaf8}
 #work .wc-meta{border-top:1px solid var(--line);padding-top:16px;gap:8px 28px}
 #work .wc-meta dt{font:var(--cap);text-transform:uppercase;color:var(--muted)}
@@ -129,7 +129,7 @@ main#top .hw-n{display:none!important}
 .cv>span:first-child{flex:none}
 .cv:hover .pdf,.cv:focus-visible .pdf{background:var(--ink)!important;color:#fff!important;border-color:var(--ink)}
 .cv .pdf{margin:0!important}
-.hv-go:hover,.hv-go:focus-visible,#work .proj:hover .proj-cta,#work .proj:focus-visible .proj-cta,#work .proj-cta:hover{background:#0b0b0b!important;color:#fafaf8!important}
+.hv-go:hover,.hv-go:focus-visible{background:#0b0b0b!important;color:#fafaf8!important}
 /* case study meta: same type for label and value, label in grey */
 #work .wc-meta dt,#work .wc-meta dd{font:400 14px/1.4 var(--f-body)!important;letter-spacing:0!important;text-transform:none!important}
 #work .wc-meta dt{color:var(--muted)}
@@ -152,3 +152,9 @@ footer#contact .ct-cta,footer#contact .ct-cta:hover{color:var(--red)}
 
 /* KaDeWe cover: phone recording, same canvas as the Telefónica cover */
 #work .work-grid .vis.cover:has(video[poster*="kadewe"]){aspect-ratio:1700/1550}
+
+/* Case study cards: black button by default; on hover the button and the headline turn red */
+#work .proj .proj-cta{background:#0b0b0b!important;color:#fafaf8!important;transition:background .2s}
+#work .proj:hover .proj-cta,#work .proj:focus-visible .proj-cta,#work .proj-cta:hover{background:#F4262D!important;color:#fafaf8!important}
+#work .proj:hover h3,#work .proj:focus-visible h3,#work .proj:hover h3 .u,#work .proj:focus-visible h3 .u{color:#F4262D!important}
+#work .proj h3,#work .proj h3 .u{transition:color .2s}
