@@ -378,6 +378,6 @@ main.cs2 .kd-herov{margin-bottom:0}
   main.cs2.xr .xr-gap.xr-ctx{width:72%;margin-left:auto;margin-right:auto}
 }
 
-/* Xara implementation (dark band): the semi-transparent panel image sits on a light stage so it reads as designed */
-main.cs2.xr .xb-impl .xr-panels-fig{background:#fafaf8;padding:clamp(24px,3vw,48px) clamp(24px,3vw,48px) clamp(16px,2vw,28px);border-radius:var(--r)}
-main.cs2.xr .xb-impl .xr-panels-fig figcaption{color:#6f6f69}
+/* Xara implementation (dark band): the animated panels sit directly on the dark background */
+main.cs2.xr .xb-impl .xr-panels-fig figcaption{color:rgba(250,250,248,.7)}
+main.cs2.xr .xb-impl .xr-panels img.zm{box-shadow:0 0 0 1px rgba(250,250,248,.28),0 30px 56px -26px rgba(0,0,0,.85)!important}
