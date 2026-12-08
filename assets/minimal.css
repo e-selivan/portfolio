@@ -139,4 +139,10 @@ main#top .hw-n{display:none!important}
 .hw-m::before{background:var(--red)}
 footer#contact .ct-cta,footer#contact .ct-cta:hover{color:var(--red)}
 /* smaller case study covers (exploration only) for a sharper image */
-@media (min-width:900px){#work .work-grid .proj{grid-template-columns:minmax(0,4.4fr) minmax(0,4fr)}}
+@media (min-width:900px){
+  /* experiment: full-width covers, text underneath */
+  #work .work-grid .proj{grid-template-columns:minmax(0,1fr);row-gap:clamp(24px,2.6vw,40px);align-items:start}
+  #work .work-grid .vis{aspect-ratio:16/9}
+  #work .work-grid .info{max-width:44rem}
+  #work .work-grid .vis img{object-position:50% 38%}
+}
