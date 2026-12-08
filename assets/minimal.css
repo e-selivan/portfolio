@@ -123,11 +123,12 @@ main#top .hw-n{display:none!important}
 #work .wc-out b{color:var(--red)}
 .pfh-i:first-child .pfh-k{color:var(--red)}
 .cv b{color:var(--red)}
-.xp2 .cv,.cv{flex-direction:row!important;align-items:flex-end!important;justify-content:flex-start!important;gap:18px!important;min-height:0!important}
+.xp2 .cv,.cv{flex-direction:column!important;align-items:flex-start!important;justify-content:flex-start!important;gap:16px!important;min-height:0!important}
 .cv .pdf{margin-bottom:.5em}
 .xp2 .cv b,.cv b{font-size:clamp(26px,2.5vw,34px)!important;white-space:nowrap}
 .cv>span:first-child{flex:none}
-.cv .pdf{margin-bottom:2px!important}
+.cv:hover .pdf,.cv:focus-visible .pdf{background:var(--ink)!important;color:#fff!important;border-color:var(--ink)}
+.cv .pdf{margin:0!important}
 .hv-go:hover,.hv-go:focus-visible,#work .proj:hover .proj-cta,#work .proj:focus-visible .proj-cta,#work .proj-cta:hover{background:#0b0b0b!important;color:#fafaf8!important}
 /* case study meta: same type for label and value, label in grey */
 #work .wc-meta dt,#work .wc-meta dd{font:400 14px/1.4 var(--f-body)!important;letter-spacing:0!important;text-transform:none!important}
