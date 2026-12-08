@@ -297,3 +297,12 @@ main.cs2.ctp .ctp-in{padding-top:clamp(48px,9vh,112px);padding-bottom:clamp(64px
 @media(min-width:900px){
   main.cs2.ctp .ctp-in{min-height:calc(100vh - 69px);min-height:calc(100svh - 69px);align-content:center;padding-top:clamp(48px,8vh,96px);padding-bottom:clamp(64px,12vh,140px)}
 }
+
+/* ---------- General CTA rule: black by default, red on hover/focus ---------- */
+.hv-go,.ctp-go,.gate-go{background:#0b0b0b!important;color:#fafaf8!important;transition:background .2s}
+.hv-go:hover,.hv-go:focus-visible,.ctp-go:hover,.ctp-go:focus-visible,.gate-go:hover,.gate-go:focus-visible{background:#F4262D!important;color:#fafaf8!important;opacity:1}
+.ctp-go:focus-visible,.gate-go:focus-visible{outline:2px solid #0b0b0b;outline-offset:2px}
+main.cs2.ctp .ctp-go:hover{background:#F4262D!important}
+.gate-go:hover{background:#F4262D!important}
+/* more room between the contact fields */
+main.cs2.ctp .ctp-f .fld{margin-bottom:clamp(28px,4.2vh,44px)}
