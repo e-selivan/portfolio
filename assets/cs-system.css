@@ -476,3 +476,4 @@ main#case3 .tf-fs li{background:none;box-shadow:none;border-top:1px solid var(--
 @media(min-width:900px){
   main#case3 .tf-fs li:not(:last-child)::after{right:calc(-1 * clamp(20px,2.2vw,32px) + 6px);top:-5px;margin-top:0;width:9px;height:9px}
 }
+main#case3 .ins-row:last-child{border-bottom:0}
