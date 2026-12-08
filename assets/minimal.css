@@ -113,7 +113,6 @@ footer#contact a{text-decoration-color:#bdbdb8}
 .hv-go:hover,.hv-go:focus-visible{background:var(--ink)}
 header nav a:hover,header .mark:hover{color:var(--red)}
 #work .proj h3{transition:color .2s}
-#work .proj:hover h3{color:var(--red)}
 main#top .hw-n{color:var(--red)!important}
 footer#contact .ct-cta:hover,footer#contact a:hover{color:var(--red)}
 footer#contact .ct-cta span,footer#contact .ct-cta svg{color:var(--red)}
