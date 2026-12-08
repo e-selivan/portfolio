@@ -41,7 +41,7 @@ main#top .sec-head span{font:var(--cap);text-transform:uppercase;color:var(--mut
 .hv2{background:transparent}
 .hv-h{font-weight:700;letter-spacing:-.045em!important;line-height:.98}
 .hv-l1{color:var(--ink)}
-.hv-l2{color:var(--ink)}
+.hv-l2{color:var(--red)}
 .hv-sub{color:var(--muted);font-weight:400;max-width:22em}
 .hv-sub strong{color:var(--ink);font-weight:500}
 .hv-q{color:var(--muted);font:500 12px/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase}
@@ -109,7 +109,7 @@ footer#contact a{text-decoration-color:#bdbdb8}
 
 /* accent #F4262D: used sparingly */
 :root{--red:#F4262D}
-.hv-l2{color:var(--ink)}
+.hv-l2{color:var(--red)}
 .hv-go:hover,.hv-go:focus-visible{background:var(--ink)}
 header nav a:hover,header .mark:hover{color:var(--red)}
 #work .proj h3{transition:color .2s}
@@ -129,3 +129,4 @@ main#top .hw-n{display:none!important}
 .xp2 .cv b,.cv b{font-size:clamp(26px,2.5vw,34px)!important;white-space:nowrap}
 .cv>span:first-child{flex:none}
 .cv .pdf{margin-bottom:2px!important}
+.hv-go:hover,.hv-go:focus-visible,#work .proj:hover .proj-cta,#work .proj:focus-visible .proj-cta,#work .proj-cta:hover{background:#0b0b0b!important;color:#fafaf8!important}
