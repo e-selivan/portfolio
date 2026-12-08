@@ -309,3 +309,9 @@ main.cs2.ctp .ctp-f .fld{margin-bottom:clamp(28px,4.2vh,44px)}
 
 /* case title line (eyebrow above the H1): same red label as the homepage section titles */
 main.cs2 .kd-eyebrow{display:inline-block;padding:5px 9px 4px;background:#F4262D;color:#fafaf8;font:600 12px/1.3 var(--f-body);letter-spacing:.06em;text-transform:uppercase}
+
+/* resume link block: black like the case-study cards; button black, red on hover */
+.cv b,.xp2 .cv b{color:#0b0b0b!important;transition:color .2s}
+.cv .pdf,.xp2 .cv .pdf{background:#0b0b0b!important;color:#fafaf8!important;border:0!important;border-radius:0!important;transition:background .2s}
+.cv:hover b,.cv:focus-visible b{color:#F4262D!important}
+.cv:hover .pdf,.cv:focus-visible .pdf{background:#F4262D!important;color:#fafaf8!important}
