@@ -1,3 +1,6 @@
+/* bold clean sans display (replaces Bricolage) */
+:root{--f-display:"Inter Tight","Inter","Helvetica Neue",Arial,sans-serif;--f-body:"Inter","Helvetica Neue",Arial,sans-serif}
+main#top h1,main#top h2,main#top h3,main#top .hv-h,main#top .pfh-k,main#top .ch,main#top .about *,footer#contact .ct-cta,.cs2 h1,.cs2 h2,.cs2 h3{font-variation-settings:normal!important;font-optical-sizing:auto}
 /* ==========================================================================
    Minimal home page (exploration, loaded last).
    Scope: the home view (main#top), the header and the footer.
@@ -36,7 +39,7 @@ main#top .sec-head span{font:var(--cap);text-transform:uppercase;color:var(--mut
 
 /* ---------- hero ---------- */
 .hv2{background:transparent}
-.hv-h{font-weight:300;letter-spacing:-.035em!important}
+.hv-h{font-weight:700;letter-spacing:-.045em!important;line-height:.98}
 .hv-l1{color:#a6a6a1}
 .hv-l2{color:var(--ink)}
 .hv-sub{color:var(--muted);font-weight:400;max-width:22em}
@@ -51,7 +54,7 @@ main#top .sec-head span{font:var(--cap);text-transform:uppercase;color:var(--mut
 .pfh-grid{gap:0}
 .pfh-i{border-left:1px solid var(--line)}
 .pfh-i:first-child{border-left:0}
-.pfh-k{font-weight:300;letter-spacing:-.03em!important;color:var(--ink)}
+.pfh-k{font-weight:700;letter-spacing:-.04em!important;color:var(--ink)}
 .pfh-t{font:500 12px/1.4 var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin-top:clamp(20px,2vw,32px)}
 .pfh-d{color:var(--muted)}
 
@@ -61,7 +64,7 @@ main#top .sec-head span{font:var(--cap);text-transform:uppercase;color:var(--mut
 #work .proj:first-child{border-top:0;padding-top:0}
 #work .proj .vis,#work .proj .vis img{border-radius:0!important;box-shadow:none}
 #work .proj .vis{background:#eeeeea}
-#work .proj h3{font-weight:300;letter-spacing:-.03em!important;color:var(--ink)}
+#work .proj h3{font-weight:700;letter-spacing:-.035em!important;color:var(--ink)}
 #work .proj .info p{color:var(--muted)}
 #work .proj-cta{display:inline-flex;height:44px;padding:0 22px;border-radius:2px;border:0;background:var(--ink);color:#fafaf8;font:500 12px/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase}
 .proj:hover .proj-cta,.proj:focus-visible .proj-cta{background:#3a3a37;border-color:transparent;color:#fafaf8}
@@ -70,7 +73,7 @@ main#top .sec-head span{font:var(--cap);text-transform:uppercase;color:var(--mut
 #work .wc-meta dd{color:var(--ink)}
 #work .wc-lock{font:var(--cap);text-transform:uppercase;color:var(--muted)}
 #work .wc-lock svg{stroke:currentColor}
-#work .wc-out b{font-weight:300;letter-spacing:-.03em!important;color:var(--ink)}
+#work .wc-out b{font-weight:700;letter-spacing:-.035em!important;color:var(--ink)}
 #work .wc-out span{color:var(--muted)}
 
 /* ---------- how I work: hairline columns ---------- */
@@ -79,26 +82,27 @@ main#top .sec-head span{font:var(--cap);text-transform:uppercase;color:var(--mut
 .hw-card{border:0;border-left:1px solid var(--line);border-radius:0;background:transparent}
 .hw-card:first-child{border-left:0}
 .hw-n{font:var(--cap);text-transform:uppercase;color:var(--muted)}
-.hw-t{font-weight:400;letter-spacing:-.02em!important;color:var(--ink)}
+.hw-t{font-weight:600;letter-spacing:-.03em!important;color:var(--ink)}
 .hw-card p{color:var(--muted)}
 .hw-m,.hw-card .hw-m{color:var(--ink);border-top:1px solid var(--line)}
 
 /* ---------- experience: quiet table ---------- */
 .xp2-list>li{border-top:1px solid var(--line)}
 .xp2-yr{font:var(--cap);text-transform:uppercase;color:var(--muted)}
-.xp2-co{font-weight:400;letter-spacing:-.02em!important;color:var(--ink)}
+.xp2-co{font-weight:600;letter-spacing:-.03em!important;color:var(--ink)}
 .xp2-role,.xp2-d{color:var(--muted)}
 .cv{background:transparent!important;border:0;border-top:1px solid var(--ink);border-radius:0;padding:16px 0 0}
 .cv small{font:var(--cap);text-transform:uppercase;color:var(--muted)}
-.cv b{font-weight:300;letter-spacing:-.03em!important}
+.cv b{font-weight:700;letter-spacing:-.035em!important}
 .cv *{border-radius:0}
 
 /* ---------- footer: light, large type, hairline ---------- */
 footer#contact{background:#fafaf8;color:var(--ink);border-top:1px solid #e6e6e1}
 footer#contact .ct-k{font:500 11.5px/1.4 var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-footer#contact .ct-cta{color:var(--ink);font-weight:300;letter-spacing:-.035em!important}
+footer#contact .ct-cta{color:var(--ink);font-weight:700;letter-spacing:-.045em!important}
 footer#contact .ct-row a,footer#contact .ct-c,footer#contact .ct-note,footer#contact .ct-note b{color:var(--ink)}
 footer#contact .ct-note{color:var(--muted)}
 footer#contact .ct-row li+li{border-left-color:#d8d8d3}
 footer#contact .ct-bottom{border-top:1px solid #e6e6e1}
 footer#contact a{text-decoration-color:#bdbdb8}
+.hv-l1,.hv-l2{font-weight:700}
