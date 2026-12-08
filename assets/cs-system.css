@@ -367,3 +367,8 @@ main.cs2 .kd-herov{margin-bottom:0}
 @media(min-width:900px){
   main.cs2.xr .xr-pr li{column-gap:var(--cs-gap);grid-template-columns:clamp(64px,6vw,96px) minmax(0,1fr) minmax(0,calc((100% - var(--cs-gap)) * 7 / 12))}
 }
+
+/* Xara before/after slider: scale to the viewport height so the whole interface is visible at once (desktop) */
+@media(min-width:900px){
+  main.cs2.xr .ba-stage{width:min(100%,calc((100vh - 200px) * 1800 / 1018));width:min(100%,calc((100svh - 200px) * 1800 / 1018))}
+}
