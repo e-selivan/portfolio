@@ -184,3 +184,6 @@ footer#contact .ct-note b{color:var(--red)}
 html{--dp:55px;--dx:56px;--dy:68px;background:radial-gradient(circle at 50% 50%,rgba(244,38,45,.2) 0,rgba(244,38,45,.2) 1.5px,transparent 2px) calc(var(--dx) - var(--dp)/2) calc(var(--dy) - var(--dp)/2)/var(--dp) var(--dp),#fafaf8}
 main#top,footer#contact{background:transparent!important}
 body{background:transparent!important}
+
+/* How I work: no divider above the illustrations */
+.hw-grid{border-top:0!important}
