@@ -530,3 +530,8 @@ main#case3 .tf-shots+.tf-two2{margin-top:var(--s2)}
 /* Telefónica design: intro paragraphs stack under the title */
 main#case3 .tf-dsn>.wrap>.two.kd-two:first-child{display:block}
 main#case3 .tf-dsn>.wrap>.two.kd-two:first-child .read{margin-top:var(--s4);max-width:40rem}
+/* Telefónica principles: 30% and 10% pushed right, 10% flush to the graphic's right edge */
+@media(min-width:900px){
+  main#case3 .tf-mixl{grid-template-columns:1fr max-content max-content;column-gap:clamp(40px,5vw,72px)}
+  main#case3 .tf-mixl .m2 p,main#case3 .tf-mixl .m3 p{max-width:22ch}
+}
