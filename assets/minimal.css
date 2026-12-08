@@ -11,12 +11,12 @@ main#top h1,main#top h2,main#top h3,main#top .hv-h,main#top .pfh-k,main#top .ch,
 /* ---------- tokens ---------- */
 body:has(main#top:not([hidden])){background:#fafaf8}
 main#top{
-  --paper:#fafaf8; --ink:#0b0b0b; --muted:#85857f; --line:#e6e6e1; --accent:#0b0b0b; --tint:transparent;
+  --paper:#fafaf8; --ink:#0b0b0b; --muted:#85857f; --line:#e6e6e1; --accent:#F4262D; --tint:transparent;
   --plum:#0b0b0b; --lilac:#d8d8d3;
   --cap:500 11.5px/1.4 var(--f-body);
   background:#fafaf8;color:var(--ink);
 }
-main#top ::selection{background:#0b0b0b;color:#fafaf8}
+main#top ::selection{background:#F4262D;color:#fafaf8}
 
 /* tiny uppercase caption style, reused everywhere */
 main#top .sec-head span,main#top .wc-meta dt,main#top .wc-lock,main#top .hw-n,main#top .xp2-yr,main#top .cv small,
@@ -67,7 +67,7 @@ main#top .sec-head span{font:var(--cap);text-transform:uppercase;color:var(--mut
 #work .proj h3{font-weight:700;letter-spacing:-.035em!important;color:var(--ink)}
 #work .proj .info p{color:var(--muted)}
 #work .proj-cta{display:inline-flex;height:44px;padding:0 22px;border-radius:2px;border:0;background:var(--ink);color:#fafaf8;font:500 12px/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase}
-.proj:hover .proj-cta,.proj:focus-visible .proj-cta{background:#3a3a37;border-color:transparent;color:#fafaf8}
+.proj:hover .proj-cta,.proj:focus-visible .proj-cta{background:#F4262D;border-color:transparent;color:#fafaf8}
 #work .wc-meta{border-top:1px solid var(--line);padding-top:16px;gap:8px 28px}
 #work .wc-meta dt{font:var(--cap);text-transform:uppercase;color:var(--muted)}
 #work .wc-meta dd{color:var(--ink)}
@@ -106,3 +106,14 @@ footer#contact .ct-row li+li{border-left-color:#d8d8d3}
 footer#contact .ct-bottom{border-top:1px solid #e6e6e1}
 footer#contact a{text-decoration-color:#bdbdb8}
 .hv-l1,.hv-l2{font-weight:700}
+
+/* accent #F4262D: used sparingly */
+:root{--red:#F4262D}
+.hv-l2{color:var(--red)}
+.hv-go:hover,.hv-go:focus-visible{background:var(--red)}
+header nav a:hover,header .mark:hover{color:var(--red)}
+#work .proj h3{transition:color .2s}
+#work .proj:hover h3{color:var(--red)}
+main#top .hw-n{color:var(--red)!important}
+footer#contact .ct-cta:hover,footer#contact a:hover{color:var(--red)}
+footer#contact .ct-cta span,footer#contact .ct-cta svg{color:var(--red)}
