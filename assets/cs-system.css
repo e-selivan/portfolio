@@ -445,3 +445,4 @@ main#case3 #b-testing .vt-link:hover,main#case3 #b-testing .vt-link:focus-visibl
 main.cs2.sw .sw-3 li{display:grid;grid-template-columns:auto 1fr;column-gap:clamp(14px,1.6vw,24px);align-items:start}
 main.cs2.sw .sw-3 li>span.sw-num{min-width:.62em;font:700 clamp(44px,4.2vw,60px)/.9 var(--f-display);letter-spacing:-.04em;color:#F4262D}
 main#case3 section[aria-labelledby="gl-h"]{padding-top:var(--cs-pad)!important;padding-bottom:var(--cs-pad)!important}
+main#case3 .tf-herov video{display:block;width:min(100%,clamp(300px,44vw,620px));height:auto;margin-inline:auto;background:transparent}
