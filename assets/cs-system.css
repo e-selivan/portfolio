@@ -384,7 +384,7 @@ main.cs2.xr .xb-impl .xr-panels img.zm{box-shadow:0 0 0 1px rgba(250,250,248,.28
 
 /* ---- Winner Wheel: goals, hero video, key screens ---- */
 main.cs2.sw .sw-herov video{display:block;width:100%;height:auto}
-main.cs2.sw .sw-gk{margin-top:var(--s2);margin-bottom:0}
+main.cs2.sw .sw-gk{margin:var(--s2) 0 0;font:600 var(--t-h3)/1.15 var(--f-display);letter-spacing:-.02em;color:var(--ink)}
 main.cs2.sw .sw-gk+.sw-3{margin-top:var(--s4)}
 main.cs2.sw .sw-3 li{display:block}
 main.cs2.sw .sw-3 .kd-n{display:block;margin-bottom:var(--s5);color:var(--accent)}
