@@ -535,3 +535,7 @@ main#case3 .tf-dsn>.wrap>.two.kd-two:first-child .read{margin-top:var(--s4);max-
   main#case3 .tf-mixl{grid-template-columns:1fr max-content max-content;column-gap:clamp(40px,5vw,72px)}
   main#case3 .tf-mixl .m2 p,main#case3 .tf-mixl .m3 p{max-width:22ch}
 }
+/* 30% column starts exactly where the red part of the bar starts */
+@media(min-width:900px){
+  main#case3 .tf-mixl{grid-template-columns:calc((100% - 12px)*.6 + 6px - clamp(40px,5vw,72px)) 1fr max-content}
+}
