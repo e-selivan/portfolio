@@ -486,3 +486,31 @@ main#case3 .pn .pn-n{font:600 clamp(40px,4vw,60px)/.9 var(--f-display);letter-sp
 main#case3 .pn .pn-n small{font-size:.4em;margin-left:.06em;color:var(--muted);-webkit-text-fill-color:var(--muted)}
 main#case3 .pn .pn-t h3{font:600 clamp(20px,1.9vw,26px)/1.15 var(--f-display);letter-spacing:-.02em}
 main#case3 .pn .pn-t p{color:var(--muted);font:400 16.5px/1.6 var(--f-body);max-width:30ch}
+/* ---- Telefónica design section: dark band, proportion bar, staggered screenshots ---- */
+main#case3 .tf-dsn{padding-top:var(--cs-pad);padding-bottom:var(--cs-pad)}
+main#case3 .tf-mix{margin-top:var(--s2)}
+main#case3 .tf-bar{display:flex;gap:6px;height:clamp(18px,2.2vw,30px)}
+main#case3 .tf-bar i{display:block;border-radius:1px}
+main#case3 .tf-bar .b1{flex:60;background:#fafaf8}
+main#case3 .tf-bar .b2{flex:30;background:#F4262D}
+main#case3 .tf-bar .b3{flex:10;background:rgba(250,250,248,.28)}
+main#case3 .tf-mixl{list-style:none;margin:var(--s3) 0 0;padding:0;display:grid;gap:var(--s3)}
+@media(min-width:900px){main#case3 .tf-mixl{grid-template-columns:repeat(3,1fr);gap:var(--cs-gap)}}
+main#case3 .tf-mixl .pct{display:block;font:700 clamp(44px,4.4vw,64px)/.9 var(--f-display);letter-spacing:-.04em;color:#fafaf8}
+main#case3 .tf-mixl .m2 .pct{color:#ff5a5f}
+main#case3 .tf-mixl .m3 .pct{color:rgba(250,250,248,.5)}
+main#case3 .tf-mixl .pct small{font-size:.38em;letter-spacing:0;margin-left:.06em;vertical-align:top;position:relative;top:.2em}
+main#case3 .tf-mixl h3{margin:var(--s4) 0 0;font:600 clamp(20px,1.9vw,26px)/1.15 var(--f-display);letter-spacing:-.02em;color:#fafaf8}
+main#case3 .tf-mixl p{margin:10px 0 0;font:400 16.5px/1.6 var(--f-body);color:rgba(250,250,248,.7);max-width:30ch}
+main#case3 .tf-two2{margin-top:var(--s2)}
+main#case3 .tf-shots{margin-top:var(--s2);display:grid;gap:var(--s3)}
+main#case3 .tf-shots figure{margin:0}
+main#case3 .tf-shots .stg{display:block;background:none;border-radius:2px;overflow:hidden;box-shadow:0 0 0 1px rgba(250,250,248,.18),0 30px 60px -30px rgba(0,0,0,.8)}
+main#case3 .tf-shots img{display:block;width:100%;height:auto}
+main#case3 .tf-shots figcaption{margin-top:var(--s5);font:500 13px/1.3 var(--f-body);color:rgba(250,250,248,.7)}
+@media(min-width:900px){
+  main#case3 .tf-shots{grid-template-columns:7fr 5fr;gap:var(--cs-gap);align-items:start}
+  main#case3 .tf-shots .tf-f2{margin-top:clamp(64px,9vw,140px)}
+}
+main#case3 .tf-shots .stg{padding:0!important;margin:0!important;aspect-ratio:auto!important;height:auto!important;min-height:0!important;background:none!important;display:block}
+main#case3 .tf-shots .stg img{position:static!important;width:100%!important;height:auto!important;max-width:none!important;max-height:none!important;transform:none!important;margin:0!important}
