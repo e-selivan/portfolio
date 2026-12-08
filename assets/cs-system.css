@@ -459,3 +459,13 @@ main#case3 .ins-h h3{color:#F4262D}
 main#case3 .sc h3{color:#F4262D;font-size:clamp(24px,2.3vw,32px)}
 main#case3 .sc3c h3{color:#ff5a5f}
 main#case3 .sc-d{margin-top:var(--s5)}
+/* before funnel: five step panels */
+main#case3 .tf-funnel{margin-top:var(--s2)}
+main#case3 .tf-fk{margin:0 0 6px;font:600 12px/1 var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+main#case3 .tf-ft{margin:0 0 var(--s4);font:600 var(--t-h3)/1.15 var(--f-display);letter-spacing:-.02em;color:var(--ink)}
+main#case3 .tf-fs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+main#case3 .tf-fs li{position:relative;padding:clamp(20px,2.4vw,32px) clamp(16px,1.8vw,24px);background:#fff;box-shadow:0 0 0 1px var(--line);font:600 clamp(18px,1.7vw,24px)/1.2 var(--f-display);letter-spacing:-.02em;color:var(--ink)}
+@media(min-width:900px){
+  main#case3 .tf-fs{grid-template-columns:repeat(5,1fr);gap:clamp(20px,2.2vw,32px)}
+  main#case3 .tf-fs li:not(:last-child)::after{content:"";position:absolute;right:calc(-1 * clamp(20px,2.2vw,32px) / 2 - 4px);top:50%;width:8px;height:8px;margin-top:-4px;border-top:1px solid var(--ink);border-right:1px solid var(--ink);transform:rotate(45deg)}
+}
