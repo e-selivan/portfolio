@@ -103,7 +103,7 @@ footer#contact .ct-cta{color:var(--ink);font-weight:700;letter-spacing:-.045em!i
 footer#contact .ct-row a,footer#contact .ct-c,footer#contact .ct-note,footer#contact .ct-note b{color:var(--ink)}
 footer#contact .ct-note{color:var(--muted)}
 footer#contact .ct-row li+li{border-left-color:#d8d8d3}
-footer#contact .ct-bottom{border-top:1px solid #e6e6e1}
+footer#contact .ct-bottom{border-top:0!important}
 footer#contact a{text-decoration-color:#bdbdb8}
 .hv-l1,.hv-l2{font-weight:700}
 
@@ -137,3 +137,4 @@ main#top .hw-n{display:none!important}
 /* How I work: closing line = body style, red */
 .hw-m{font:400 18px/1.6 var(--f-body)!important;letter-spacing:0!important;color:var(--red)!important;max-width:34em;text-wrap:auto}
 .hw-m::before{background:var(--red)}
+footer#contact .ct-cta,footer#contact .ct-cta:hover{color:var(--red)}
