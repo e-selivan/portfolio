@@ -539,3 +539,5 @@ main#case3 .tf-dsn>.wrap>.two.kd-two:first-child .read{margin-top:var(--s4);max-
 @media(min-width:900px){
   main#case3 .tf-mixl{grid-template-columns:calc((100% - 12px)*.6 + 6px - clamp(40px,5vw,72px)) 1fr max-content}
 }
+/* Telefónica claim on a single line */
+main#case3 .tf-claim{max-width:none;white-space:nowrap;font-size:clamp(13px,3.6vw,48px)}
