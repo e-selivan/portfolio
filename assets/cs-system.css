@@ -412,7 +412,7 @@ main#case3 .tf-herov .hstage img:nth-child(3){left:56%;top:10%;width:16%}
   main#case3 .tf-herov .hstage img:nth-child(3){left:65%;top:12%;width:32%}
 }
 main#case3 .kd-hero .tg{margin:var(--s3) 0 0}
-main#case3 .gl h3{margin:0 0 var(--s5);font:600 12px/1 var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+main#case3 .gl h3{margin:0 0 var(--s5);font:600 clamp(24px,2.4vw,34px)/1.15 var(--f-display);letter-spacing:-.02em;text-transform:none;color:var(--ink)}
 main#case3 .gl p{font:400 clamp(17px,1.4vw,20px)/1.45 var(--f-body);color:var(--ink)}
 main#case3 .sm{margin:var(--s2) 0 0;font:600 var(--t-h3)/1.15 var(--f-display);letter-spacing:-.02em;color:var(--ink)}
 main#case3 .three{margin-top:var(--s4)}
@@ -470,3 +470,4 @@ main#case3 .tf-fs li{position:relative;padding:clamp(20px,2.4vw,32px) clamp(16px
   main#case3 .tf-fs li:not(:last-child)::after{content:"";position:absolute;right:calc(-1 * clamp(20px,2.2vw,32px) / 2 - 4px);top:50%;width:8px;height:8px;margin-top:-4px;border-top:1px solid var(--ink);border-right:1px solid var(--ink);transform:rotate(45deg)}
 }
 main#case3 .three h3{color:#F4262D}
+main#case3 .gl>div{border-top:1px solid var(--ink);padding-top:var(--s4)}
