@@ -262,3 +262,31 @@ main.cs2 .kd-dark .kd-ch:first-child{border-top:0;padding-top:0;margin-top:var(-
 .gate-field input[aria-invalid="true"],.gate-field input[aria-invalid="true"]:focus-visible{border-color:#F4262D;box-shadow:0 0 0 1px #F4262D}
 .gate-go:focus-visible{outline:2px solid #0b0b0b;outline-offset:2px}
 .gate-go:hover{background:#0b0b0b}
+
+/* ---------- Get in touch: compact, everything in the first view ---------- */
+main.cs2.ctp .ctp-in{padding-top:clamp(32px,4vw,56px);padding-bottom:clamp(40px,5vw,64px)}
+main.cs2.ctp .ctp-k{display:inline-block;margin:0 0 16px;padding:5px 9px 4px;background:#F4262D;color:#fafaf8;font:600 12px/1.3 var(--f-body);letter-spacing:.06em;text-transform:uppercase}
+main.cs2.ctp .ctp-h{font:700 clamp(36px,4.6vw,64px)/1 var(--f-display);letter-spacing:-.035em}
+main.cs2.ctp .ctp-p{margin-top:20px;font:400 16px/1.6 var(--f-body);max-width:30em}
+main.cs2.ctp .ctp-f{margin-top:var(--s3);max-width:none}
+main.cs2.ctp .ctp-f .fld{margin-bottom:20px}
+main.cs2.ctp .ctp-f label{font:600 12px/1.2 var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:0}
+main.cs2.ctp .ctp-f input,main.cs2.ctp .ctp-f textarea{padding:10px 0;font:400 16px/1.5 var(--f-body);border-bottom-color:#0b0b0b33}
+main.cs2.ctp .ctp-f textarea{min-height:96px;height:96px}
+main.cs2.ctp .ctp-f input:focus,main.cs2.ctp .ctp-f textarea:focus{border-bottom-color:#0b0b0b;box-shadow:0 1px 0 #0b0b0b}
+main.cs2.ctp .ctp-f [aria-invalid="true"]{border-bottom-color:#F4262D;box-shadow:0 1px 0 #F4262D}
+main.cs2.ctp .ctp-go{margin-top:4px;padding:16px 28px;border-radius:0}
+main.cs2.ctp .ctp-go:hover{opacity:1;background:#0b0b0b}
+main.cs2.ctp .ctp-s{margin-top:12px}
+@media(min-width:900px){
+  main.cs2.ctp .ctp-in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:var(--cs-gap);align-content:start;align-items:start}
+  main.cs2.ctp .ctp-in>.ctp-k,main.cs2.ctp .ctp-in>.ctp-h,main.cs2.ctp .ctp-in>.ctp-p{grid-column:1}
+  main.cs2.ctp .ctp-in>.ctp-k{justify-self:start}
+  main.cs2.ctp .ctp-f{grid-column:2;grid-row:1 / span 4;margin-top:0;display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(20px,3vw,40px);align-self:start}
+  main.cs2.ctp .ctp-f .fld:nth-child(3),main.cs2.ctp .ctp-f .ctp-go,main.cs2.ctp .ctp-f .ctp-s{grid-column:1 / -1}
+  main.cs2.ctp .ctp-f .ctp-go{justify-self:start}
+}
+
+/* footer title in white; arrow stays red, hover turns the whole line red */
+footer#contact .ct-cta{color:#fafaf8}
+footer#contact .ct-cta:hover{color:#F4262D}
