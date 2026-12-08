@@ -2407,10 +2407,5 @@ if(matchMedia('(prefers-reduced-motion:reduce)').matches||!('IntersectionObserve
 var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}else{v.pause()}})},{threshold:.35});
 vs.forEach(function(v){io.observe(v)})})();
 </script>
-<script>
-/* dot grid: 2N columns across the content box, dots on the content edges */
-(function(){var r=document.documentElement;function f(){var w=document.querySelector('#work')||document.querySelector('.wrap');if(!w)return;var b=w.getBoundingClientRect(),c=getComputedStyle(w),l=b.left+parseFloat(c.paddingLeft),cw=b.width-parseFloat(c.paddingLeft)-parseFloat(c.paddingRight);var n=Math.max(6,2*Math.round(cw/110));r.style.setProperty('--dp',(cw/n)+'px');r.style.setProperty('--dx',l+'px');}
-f();addEventListener('resize',f);addEventListener('load',f);})();
-</script>
 </body>
 </html>
