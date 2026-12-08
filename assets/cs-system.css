@@ -456,3 +456,6 @@ main#case3 .fw>div::before{display:none}
   main#case3 .fw>div:not(:last-child)::after{content:"";right:22px;top:-5px;width:9px;height:9px;padding:0;background:none;border-top:1px solid var(--ink);border-right:1px solid var(--ink);transform:rotate(45deg)}
 }
 main#case3 .ins-h h3{color:#F4262D}
+main#case3 .sc h3{color:#F4262D;font-size:clamp(24px,2.3vw,32px)}
+main#case3 .sc3c h3{color:#ff5a5f}
+main#case3 .sc-d{margin-top:var(--s5)}
