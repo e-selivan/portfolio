@@ -343,3 +343,6 @@ main.cs2.xr .xr-stages li b{margin-bottom:var(--s4)}
 main.cs2.xr .xr-stages li p{line-height:1.65;max-width:28em}
 main.cs2.xr .xr-stages li:last-child b::before{color:#F4262D}
 main.cs2.xr .xr-m li:nth-child(-n+2) strong{color:#F4262D}
+
+/* hero visual: no extra bottom margin, so image -> divider equals divider -> next title */
+main.cs2 .kd-herov{margin-bottom:0}
