@@ -175,3 +175,12 @@ footer#contact .ct-note b{color:var(--red)}
 
 /* Experience: current employer in red */
 .xp2-list>li:first-child .xp2-co{color:var(--red)}
+
+/* Experience: full width list, resume block underneath */
+#experience .xp2-grid{grid-template-columns:minmax(0,1fr)!important}
+#experience .xp2 .cv,#experience .cv{min-height:0!important}
+
+/* Page background: faint red dot grid, 100px pitch */
+html{background:radial-gradient(circle at 50px 50px,rgba(244,38,45,.18) 0,rgba(244,38,45,.18) 1.5px,transparent 2px) 0 0/100px 100px,#fafaf8}
+main#top,footer#contact{background:transparent!important}
+body{background:transparent!important}
