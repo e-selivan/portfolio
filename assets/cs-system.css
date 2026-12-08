@@ -13,8 +13,12 @@ main.cs2{
   --paper:#fafaf8; --ink:#0b0b0b; --muted:#6f6f69; --line:#e6e6e1; --accent:#F4262D; --tint:transparent;
   --plum:#0b0b0b; --lilac:#d8d8d3; --ivory:#fafaf8; --citron:#fafaf8; --deep:#1b1a1f;
   --r:2px; --hair:rgba(11,11,11,.1); --measure:38em;
-  --cs-pad:clamp(88px,11vw,176px);       /* vertical rhythm between sections */
-  --cs-gap:clamp(32px,5vw,88px);      /* column gap */
+  --cs-pad:clamp(72px,8.5vw,132px);       /* S1: between main sections (each side of the hairline) */
+  --cs-gap:clamp(28px,4.5vw,80px);      /* column gap */
+  --s2:clamp(56px,6vw,96px);            /* S2: between chapters inside a section */
+  --s3:clamp(32px,3.6vw,56px);          /* S3: title row -> its figure / list / statement */
+  --s4:clamp(20px,2vw,28px);            /* S4: between related items, label -> title */
+  --s5:12px;                            /* S5: figure -> caption, heading -> text */      /* column gap */
   --t-h2:clamp(26px,2.8vw,40px);
   --t-h3:clamp(20px,1.9vw,26px);
   --t-lead:clamp(19px,1.7vw,24px);
@@ -191,33 +195,62 @@ main.cs2.xr #x-discovery .xr-3 .xr-stat,main.cs2.xr .xr-stat{font-weight:700}
 /* password gate */
 .gate-t{font:700 clamp(30px,3.6vw,52px)/1.05 var(--f-display)!important;letter-spacing:-.035em!important}
 
-/* ---------- more air (v2) ---------- */
-main.cs2 .kd-hero{padding-top:clamp(56px,7vw,104px)}
-main.cs2 .kd-intro{margin-top:clamp(40px,5vw,72px)}
-main.cs2 .kd-herov{margin-top:clamp(48px,6vw,96px)}
-main.cs2 .kd-k{margin-bottom:clamp(20px,2vw,28px)}
-main.cs2 .kd-read p{margin-bottom:1.5em;line-height:1.7}
-main.cs2 .kd-desc{margin-top:24px}
-main.cs2 .kd-meta div{padding:16px 0}
-main.cs2 .kd-opp,main.cs2 .kd-take,main.cs2 .sw-take{margin-top:clamp(48px,6vw,96px)}
-main.cs2 .kd-after{margin-top:clamp(36px,4.5vw,64px)}
-main.cs2 .kd-learn,main.cs2 .kd-oppo,main.cs2 .kd-off,main.cs2 .kd-rg,main.cs2 .kd-wide,main.cs2 .kd-jmwrap,main.cs2 .kd-xwrap,main.cs2 .sw-det{margin-top:clamp(64px,8vw,120px)}
-main.cs2 .kd-ch{margin-top:clamp(88px,10vw,152px)}
-main.cs2 .kd-seq,main.cs2 .kd-mseq,main.cs2 .kd-f4,main.cs2 .kd-dec3,main.cs2 .sw-3,main.cs2 .kd-pri,main.cs2 .kd-method{margin-top:clamp(44px,5.5vw,80px)}
-main.cs2 .kd-fig{margin-top:clamp(48px,6vw,88px)}
-main.cs2 .kd-f4 li,main.cs2 .kd-f3>div,main.cs2 .kd-dec3 li{padding-top:30px;padding-bottom:34px}
-main.cs2 .kd-dec5 li{padding:24px 0}
-main.cs2 .kd-m3{gap:clamp(48px,6vw,88px)}
-main.cs2 .kd-m3>div{padding-top:24px}
-main.cs2 .kd-mc{margin-top:20px}
-main.cs2 .kd-f3 h3,main.cs2 .kd-f4 b,main.cs2 .kd-dec3 h5{margin-bottom:14px}
-main.cs2 .kd-title{margin-bottom:6px}
-main.cs2 .kd-sub{margin-top:18px}
-main.cs2 .next small{display:block;margin-bottom:8px}
 
-/* ---------- more air above section tags (v3) ---------- */
-main.cs2 .kd-sec,main.cs2 .kd-glance{padding-top:calc(var(--cs-pad) * 1.5);padding-bottom:calc(var(--cs-pad) * .75)}
-main.cs2 .kd-dark{padding-top:calc(var(--cs-pad) * 1.3)}
-main.cs2 .kd-dark .kd-sec + .kd-sec,main.cs2 .kd-dark .kd-ch{padding-top:calc(var(--cs-pad) * 1.3)}
-main.cs2 .kd-ch{margin-top:calc(var(--cs-pad) * .9)}
-main.cs2 .next{padding-top:calc(var(--cs-pad) * 1.2)}
+/* =====================================================================
+   Spacing system (single source of truth, loaded last in this file)
+   S1 section  > S2 chapter > S3 block > S4 item > S5 tight
+   ===================================================================== */
+/* S1: sections are symmetric around their hairline */
+main.cs2 .kd-sec,main.cs2 .kd-glance{padding-top:var(--cs-pad);padding-bottom:var(--cs-pad)}
+main.cs2 .kd-hero{padding-top:clamp(48px,6vw,88px);padding-bottom:var(--cs-pad)}
+main.cs2 .kd-dark,main.cs2 .sw-band,main.cs2 .xr .xb-d{margin-top:0;padding-top:var(--cs-pad);padding-bottom:var(--cs-pad)}
+main.cs2 .kd-dark>.kd-sec,main.cs2 .xb-d>.kd-sec{padding-top:0;padding-bottom:0;border-top:0}
+main.cs2 .kd-dark .kd-sec + .kd-sec,main.cs2 .kd-dark .kd-ch{padding-top:var(--cs-pad);margin-top:var(--cs-pad);border-top:1px solid rgba(250,250,248,.16)}
+main.cs2 .next{padding-top:var(--cs-pad);padding-bottom:var(--cs-pad)}
+
+/* S2: chapters / sub-blocks inside a section */
+main.cs2 .kd-ch,main.cs2 .kd-learn,main.cs2 .kd-oppo,main.cs2 .kd-off,main.cs2 .kd-rg,main.cs2 .kd-wide,
+main.cs2 .kd-jmwrap,main.cs2 .kd-xwrap,main.cs2 .sw-det,main.cs2 .kd-take{margin-top:var(--s2)}
+main.cs2 .kd-ch{margin-top:var(--s2)}
+
+/* S3: a title row and the figure, list or statement that belongs to it */
+main.cs2 .kd-opp,main.cs2 .sw-take,main.cs2 .kd-after,main.cs2 .kd-pri,main.cs2 .kd-f4,main.cs2 .kd-dec3,main.cs2 .kd-dec5,
+main.cs2 .sw-3,main.cs2 .kd-method,main.cs2 .kd-seq,main.cs2 .kd-mseq,main.cs2 .kd-fig,main.cs2 .kd-herov,main.cs2 .kd-intro{margin-top:var(--s3)}
+main.cs2 .kd-intro{margin-top:var(--s3)}
+main.cs2 .kd-herov{margin-top:var(--s2)}
+main.cs2 .kd-m3{gap:var(--s3) var(--cs-gap)}
+
+/* S4: related items */
+main.cs2 .kd-f4 li,main.cs2 .kd-f3>div,main.cs2 .kd-dec3 li,main.cs2 .kd-pri li,main.cs2 .sw-3 li{padding-top:var(--s4);padding-bottom:var(--s4)}
+main.cs2 .kd-dec5 li{padding:var(--s4) 0}
+main.cs2 .kd-k{margin-bottom:var(--s4)}
+main.cs2 .kd-read p{margin:0 0 1.2em;line-height:1.65}
+main.cs2 .kd-read p:last-child{margin-bottom:0}
+main.cs2 .kd-meta div{padding:14px 0}
+main.cs2 .kd-mc{margin-top:16px}
+main.cs2 .kd-f4 b,main.cs2 .kd-f3 h3,main.cs2 .kd-dec3 h5,main.cs2 .kd-pri h3{margin-bottom:var(--s5)}
+main.cs2 .kd-n{margin-bottom:var(--s5)}
+
+/* S5: heading -> text, figure -> caption */
+main.cs2 .kd-title{margin-bottom:0}
+main.cs2 .kd-sub,main.cs2 .kd-desc{margin-top:var(--s5)}
+main.cs2 .kd-desc{margin-top:16px}
+main.cs2 figcaption,main.cs2 .kd-fig figcaption{margin-top:var(--s5)}
+
+/* chapter heading (kd-h3) groups with its text */
+main.cs2 .kd-ch>.kd-two{margin-top:var(--s4)}
+main.cs2 .kd-sec>.kd-two+*{margin-top:var(--s3)}
+
+/* sections that follow each other without a hairline keep the same rhythm */
+main.cs2 .kd-sec>*:first-child{margin-top:0}
+
+/* feature stacks (admin, KaDeWe features, Spin & Win): same S2 between features, S4 inside */
+main.cs2 .tw-f{margin-top:var(--s2);gap:var(--s3)}
+main.cs2 .tw-ft .kd-n{margin-bottom:var(--s5)}
+main.cs2 .tw-ft h3{margin-bottom:var(--s4)}
+main.cs2 .kd-vis{margin-top:var(--s3);gap:var(--s2)}
+main.cs2 .kd-gift{gap:var(--s3)}
+main.cs2 .kd-mt h3{margin:var(--s5) 0 var(--s4)}
+main.cs2 .kd-xt,main.cs2 .kd-xh{margin-bottom:0}
+main.cs2 .kd-dark .kd-ch{margin-top:var(--s2);padding-top:var(--s2)}
+main.cs2 .kd-dark .kd-ch:first-child{border-top:0;padding-top:0;margin-top:var(--s2)}
