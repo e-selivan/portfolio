@@ -146,3 +146,6 @@ footer#contact .ct-cta,footer#contact .ct-cta:hover{color:var(--red)}
 
 /* Admin cover: transparent MacBook mockup, no backdrop, box matches the artwork's proportions */
 #work .work-grid .vis.cover:has(img[src*="cover_twint"]){aspect-ratio:1930/1155;background:transparent}
+
+/* Xara cover: vector-rendered editor with transparent corners, no backdrop */
+#work .work-grid .vis.cover:has(img[src*="cover_xara"]){aspect-ratio:1522/917;background:transparent}
