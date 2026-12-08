@@ -175,3 +175,7 @@ footer#contact .ct-note b{color:var(--red)}
 
 /* Experience: current employer in red */
 .xp2-list>li:first-child .xp2-co{color:var(--red)}
+
+/* How I work: red column titles, no vertical dividers */
+.hw-card,.hw-card:first-child{border-left:0!important}
+.hw-t{color:var(--red)!important;font-weight:700!important}
