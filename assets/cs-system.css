@@ -254,3 +254,11 @@ main.cs2 .kd-mt h3{margin:var(--s5) 0 var(--s4)}
 main.cs2 .kd-xt,main.cs2 .kd-xh{margin-bottom:0}
 main.cs2 .kd-dark .kd-ch{margin-top:var(--s2);padding-top:var(--s2)}
 main.cs2 .kd-dark .kd-ch:first-child{border-top:0;padding-top:0;margin-top:var(--s2)}
+
+/* password gate: square controls, black focus (red is reserved for the error state) */
+.gate-go{border-radius:0}
+.gate-field input{border-radius:0}
+.gate-field input:focus,.gate-field input:focus-visible{outline:0;border-color:#0b0b0b;box-shadow:0 0 0 1px #0b0b0b}
+.gate-field input[aria-invalid="true"],.gate-field input[aria-invalid="true"]:focus-visible{border-color:#F4262D;box-shadow:0 0 0 1px #F4262D}
+.gate-go:focus-visible{outline:2px solid #0b0b0b;outline-offset:2px}
+.gate-go:hover{background:#0b0b0b}
