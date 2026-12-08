@@ -140,3 +140,6 @@ main#top .hw-n{display:none!important}
 footer#contact .ct-cta,footer#contact .ct-cta:hover{color:var(--red)}
 /* smaller case study covers (exploration only) for a sharper image */
 @media (min-width:900px){#work .work-grid .proj{grid-template-columns:minmax(0,4.4fr) minmax(0,4fr)}}
+
+/* Telefónica cover: two native-resolution phone recordings, taller box so the phones render larger */
+#work .work-grid .vis.cover:has(video[data-cover]){aspect-ratio:1700/1550}
