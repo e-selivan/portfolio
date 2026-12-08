@@ -360,7 +360,7 @@ main.cs2 .kd-herov{margin-bottom:0}
 .hv2 .hv-replay,.hv-replay{color:#0b0b0b;text-decoration:none;gap:8px;padding:0 4px}
 .hv-replay:hover{color:#F4262D;text-decoration:none}
 .hv-replay span{display:inline-flex;align-items:center;margin:0;text-decoration:none}
-.hv-replay svg{display:block;width:14px;height:14px}
+.hv-replay svg{display:block;width:14px;height:14px;overflow:visible}
 .hv-replay:focus-visible{outline:2px solid #0b0b0b;outline-offset:3px}
 
 /* Xara principles: the description column starts exactly where the intro paragraph above starts */
