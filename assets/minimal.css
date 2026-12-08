@@ -63,7 +63,7 @@ main#top .sec-head span{font:var(--cap);text-transform:uppercase;color:var(--mut
 #work .proj .vis{background:#eeeeea}
 #work .proj h3{font-weight:300;letter-spacing:-.03em!important;color:var(--ink)}
 #work .proj .info p{color:var(--muted)}
-#work .proj-cta{display:inline-flex;height:44px;padding:0 22px;border-radius:2px;border:0;background:var(--ink);color:#fafaf8;font:500 11.5px/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase}
+#work .proj-cta{display:inline-flex;height:44px;padding:0 22px;border-radius:2px;border:0;background:var(--ink);color:#fafaf8;font:500 12px/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase}
 .proj:hover .proj-cta,.proj:focus-visible .proj-cta{background:#3a3a37;border-color:transparent;color:#fafaf8}
 #work .wc-meta{border-top:1px solid var(--line);padding-top:16px;gap:8px 28px}
 #work .wc-meta dt{font:var(--cap);text-transform:uppercase;color:var(--muted)}
