@@ -377,3 +377,7 @@ main.cs2 .kd-herov{margin-bottom:0}
 @media(min-width:900px){
   main.cs2.xr .xr-gap.xr-ctx{width:72%;margin-left:auto;margin-right:auto}
 }
+
+/* Xara implementation (dark band): the semi-transparent panel image sits on a light stage so it reads as designed */
+main.cs2.xr .xb-impl .xr-panels-fig{background:#fafaf8;padding:clamp(24px,3vw,48px) clamp(24px,3vw,48px) clamp(16px,2vw,28px);border-radius:var(--r)}
+main.cs2.xr .xb-impl .xr-panels-fig figcaption{color:#6f6f69}
