@@ -333,3 +333,12 @@ main.cs2.sw #sw-design{padding-top:var(--cs-pad)}
 main.cs2.sw #sw-design,main.cs2.sw #sw-visual{padding-bottom:var(--s2)}
 main.cs2.sw #sw-visual{padding-bottom:var(--cs-pad)}
 .cv .pdf{padding:0 22px;height:44px;display:inline-flex;align-items:center;font:600 14px/1 var(--f-body);letter-spacing:0;white-space:nowrap}
+
+/* Xara transition stages: prominent numbers (03 in red), more air */
+main.cs2.xr .xr-stages{gap:clamp(32px,4vw,72px)}
+main.cs2.xr .xr-stages li,main.cs2.xr .xr-stages li:nth-child(n){padding-top:clamp(28px,3vw,44px)}
+main.cs2.xr .xr-stages li b::before{margin-bottom:clamp(20px,2.4vw,32px);font:700 clamp(48px,5.6vw,80px)/.9 var(--f-display);letter-spacing:-.05em;color:var(--ink)}
+main.cs2.xr .xr-stages li:last-child b::before{color:var(--accent)}
+main.cs2.xr .xr-stages li b{margin-bottom:var(--s4)}
+main.cs2.xr .xr-stages li p{line-height:1.65;max-width:28em}
+main.cs2.xr .xr-stages li:last-child b::before{color:#F4262D}
