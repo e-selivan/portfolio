@@ -135,7 +135,7 @@ main#top .hw-n{display:none!important}
 #work .wc-meta dt{color:var(--muted)}
 #work .wc-meta dd{color:var(--ink)}
 /* How I work: closing line = body style, red */
-.hw-m{font:400 18px/1.6 var(--f-body)!important;letter-spacing:0!important;color:var(--red)!important;max-width:34em;text-wrap:auto}
+.hw-m{font:700 18px/1.6 var(--f-body)!important;letter-spacing:0!important;color:var(--red)!important;max-width:34em;text-wrap:auto}
 .hw-m::before{background:var(--red)}
 footer#contact .ct-cta,footer#contact .ct-cta:hover{color:var(--red)}
 /* smaller case study covers (exploration only) for a sharper image */
