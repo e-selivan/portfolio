@@ -97,8 +97,8 @@ nav a:hover::after,.u:hover::after{transform:scaleX(1)}
 .proj{display:block;margin-bottom:clamp(64px,10vw,150px)}
 .vis{position:relative;overflow:hidden;border-radius:4px;aspect-ratio:16/9}
 .vis i{position:absolute;inset:0;transition:transform 1.2s cubic-bezier(.22,.61,.36,1)}
-.proj:hover .vis i,.proj:hover .vis.cover img{transform:scale(1.04)}
-.vis.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.22,.61,.36,1)}
+.proj:hover .vis i,.proj:hover .vis.cover img,.proj:hover .vis.cover video{transform:scale(1.04)}
+.vis.cover img,.vis.cover video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.22,.61,.36,1)}
 .vis em{position:absolute;left:14px;bottom:12px;font:400 13px/1 var(--f-body);font-style:normal;opacity:.7;color:var(--ink);mix-blend-mode:difference;filter:invert(1)}
 .v1 i{background:radial-gradient(circle at 72% 40%,var(--v1b) 0 22%,transparent 22.4%),linear-gradient(var(--v1a),var(--v1a))}
 .v2 i{background:linear-gradient(90deg,var(--v2a) 0 38%,transparent 38%),repeating-linear-gradient(0deg,var(--v2b) 0 18px,color-mix(in srgb,var(--v2b) 80%,var(--ink)) 18px 19px)}
@@ -1282,7 +1282,7 @@ html,body{overflow-x:clip}
 
     <div class="work-grid">
     <a class="proj p1" href="#beyond-the-shop">
-      <div class="vis v1 cover rv"><img src="media/cover_beyond.webp" width="1683" height="935" alt="Two phones showing the O2 app: phone recommendations with a voice prompt, and the shopping cart with a smartphone and an o2 Mobile L plan" loading="lazy" decoding="async"></div>
+      <div class="vis v1 cover rv"><video data-cover muted loop playsinline preload="none" width="1683" height="935" poster="media/cover_beyond.webp" aria-label="Two phones showing the O2 app: the left phone plays a recording of the phone recommendation chat with a voice prompt and result cards, the right phone shows the shopping cart with a smartphone and an o2 Mobile L plan"><source src="media/cover_beyond.mp4" type="video/mp4"></video></div>
       <div class="info rv">
         <h3><span class="u">From Browsing to AI-Guided Shopping</span></h3>
         <div class="more"><div class="more-in"><p>Rethinking the telecom buying experience for an AI-driven environment.</p>
@@ -1355,7 +1355,7 @@ html,body{overflow-x:clip}
     </a>
 
     <a class="proj p1" href="#beyond-the-shop">
-      <div class="vis v1 cover"><img src="media/cover_beyond.webp" width="1683" height="935" alt="Two phones showing the O2 app: phone recommendations with a voice prompt, and the shopping cart with a smartphone and an o2 Mobile L plan" loading="lazy" decoding="async"></div>
+      <div class="vis v1 cover"><video data-cover muted loop playsinline preload="none" width="1683" height="935" poster="media/cover_beyond.webp" aria-label="Two phones showing the O2 app: the left phone plays a recording of the phone recommendation chat with a voice prompt and result cards, the right phone shows the shopping cart with a smartphone and an o2 Mobile L plan"><source src="media/cover_beyond.mp4" type="video/mp4"></video></div>
       <div class="info">
         <h3><span class="u">From Browsing to AI-Guided Shopping</span></h3>
         <div class="more"><div class="more-in"><p>Rethinking the telecom buying experience for an AI-driven environment.</p>
@@ -2399,5 +2399,12 @@ html,body{overflow-x:clip}
 </script>
 <script src="assets/hero.js"></script>
 <script src="assets/work.js"></script>
+<script>
+// cover videos: play only while visible, stay on the poster for reduced motion
+(function(){var vs=[].slice.call(document.querySelectorAll('video[data-cover]'));if(!vs.length)return;
+if(matchMedia('(prefers-reduced-motion:reduce)').matches||!('IntersectionObserver' in window))return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){})}else{v.pause()}})},{threshold:.35});
+vs.forEach(function(v){io.observe(v)})})();
+</script>
 </body>
 </html>
