@@ -471,3 +471,8 @@ main#case3 .tf-fs li{position:relative;padding:clamp(20px,2.4vw,32px) clamp(16px
 }
 main#case3 .three h3{color:#F4262D}
 main#case3 .gl>div{border-top:1px solid var(--ink);padding-top:var(--s4)}
+main#case3 .tf-now{color:#F4262D}
+main#case3 .tf-fs li{background:none;box-shadow:none;border-top:1px solid var(--ink);padding:var(--s4) 0 0;padding-right:40px}
+@media(min-width:900px){
+  main#case3 .tf-fs li:not(:last-child)::after{right:calc(-1 * clamp(20px,2.2vw,32px) + 6px);top:-5px;margin-top:0;width:9px;height:9px}
+}
