@@ -346,3 +346,6 @@ main.cs2.xr .xr-m li:nth-child(-n+2) strong{color:#F4262D}
 
 /* hero visual: no extra bottom margin, so image -> divider equals divider -> next title */
 main.cs2 .kd-herov{margin-bottom:0}
+
+/* hero demo card: red circle instead of the green one */
+.hv-card::after{background:#F4262D}
