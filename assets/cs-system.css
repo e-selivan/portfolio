@@ -663,3 +663,6 @@ main#case4 .kd-hm3>div{border-top:0!important;padding-top:0!important}
 @media(min-width:900px){
   main#case4 .kd-herov{--hr:1.62;padding-bottom:clamp(96px,8vw,120px)}
 }
+
+/* KaDeWe: gift cards block hidden for now (markup kept in index.html; remove this rule to show it again) */
+main#case4 .kd-gift{display:none!important}
