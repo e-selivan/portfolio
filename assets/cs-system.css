@@ -590,3 +590,11 @@ main#case4 .j2-or{font:500 12px var(--f-body);fill:var(--muted);text-anchor:midd
   main.cs2 .kd-two:not(.xr-pair)>.kd-read{max-width:46rem;padding-top:0;margin-top:0}
 }
 main.cs2 .kd-two>div>.kd-opp{margin-top:var(--s5)!important}
+
+/* KaDeWe strategy: three priorities as panels (like the customer-type panels) */
+main#case4 .kd-pri{display:grid;grid-template-columns:1fr;gap:18px;border-top:0;margin-top:var(--s3)}
+@media(min-width:900px){main#case4 .kd-pri{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}}
+main#case4 .kd-pri li{display:flex;flex-direction:column;gap:var(--s5);background:#fff;border:1px solid var(--line);border-radius:4px;padding:clamp(28px,2.6vw,40px)!important}
+main#case4 .kd-pri .kd-n{display:none}
+main#case4 .kd-pri h3{margin:0!important;font:600 clamp(24px,2.3vw,34px)/1.1 var(--f-display)!important;letter-spacing:-.03em;color:var(--accent)}
+main#case4 .kd-pri p{margin:0;max-width:none;font:400 clamp(16px,1.25vw,18px)/1.5 var(--f-body);color:var(--muted)}
