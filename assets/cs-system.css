@@ -678,3 +678,9 @@ main#case4 .kd-stairs li::before{color:var(--ink)!important;-webkit-text-stroke:
 main#case4 .kd-stairs li:last-child::before{color:#fff!important}
 main#case4 .kd-refl .kd-opp{color:#fafaf8}
 main#case4 .kd-refl .kd-opp{max-width:none!important;text-wrap:balance}
+main#case4 .kd-stairs li{font-size:clamp(14px,1.12vw,17px);line-height:1.3}
+main#case4 .kd-stairs li span{text-wrap:balance}
+main#case4 .kd-stairs li:last-child span{font-size:clamp(20px,2vw,28px)}
+
+/* KaDeWe hero: capped display size so the 1512px source stays crisp */
+@media(min-width:900px){main#case4 .kd-herov{max-width:1040px}}
