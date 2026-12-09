@@ -699,3 +699,14 @@ main#case5 .kd-top>*{min-width:0;max-width:100%}
 
 /* Twint discovery: no numbers, problem titles in red */
 main#case5 .tw-3 b{color:var(--accent)!important}
+
+/* Twint UX architecture: create / manage / monitor as three panels */
+main#case5 .tw-life{display:grid;grid-template-columns:1fr;gap:14px;margin-top:var(--s4);padding:0;border:0}
+main#case5 .tw-life>div{display:flex;flex-direction:column;gap:14px;padding:28px 28px 32px;background:#efefec;border:0;border-top:3px solid var(--ink);min-height:240px}
+main#case5 .tw-life>div:last-child{background:var(--ink);color:#fafaf8}
+main#case5 .tw-pn{font:600 12px/1 var(--f-body);letter-spacing:.1em;color:var(--accent)}
+main#case5 .tw-pt{margin:0;font:600 clamp(28px,3.2vw,44px)/1.05 var(--f-display);letter-spacing:-.02em;color:inherit}
+main#case5 .tw-life ul{margin:auto 0 0;padding:0;list-style:none;display:grid;gap:8px}
+main#case5 .tw-life li{margin:0;padding:10px 0 0;border-top:1px solid rgba(128,128,128,.35);font-size:clamp(15px,1.2vw,17px);line-height:1.4;color:inherit}
+main#case5 .tw-life>div:last-child .tw-pn{color:#ff5a5f}
+@media(min-width:900px){main#case5 .tw-life{grid-template-columns:repeat(3,1fr)}}
