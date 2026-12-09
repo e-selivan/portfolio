@@ -688,3 +688,4 @@ main#case4 .kd-stairs li:last-child span{font-size:clamp(20px,2vw,28px)}
 /* KaDeWe: numbers closer to the hero image */
 main#case4 .kd-glance{padding-top:0!important}
 @media(min-width:900px){main#case4 .kd-hero{padding-bottom:0}main#case4 .kd-herov{margin-bottom:0}}
+main#case4 .kd-oppo .kd-fig.kd-off{width:min(100%,640px)!important}
