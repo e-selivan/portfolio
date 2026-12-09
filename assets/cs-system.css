@@ -696,3 +696,6 @@ main#case5 .kd-herov{margin-top:var(--s3)}
 main#case5 .kd-top>.kd-eyebrow{align-self:flex-start}
 main#case5 .kd-top>*{min-width:0;max-width:100%}
 @media(max-width:520px){main#case5 .kd-h1{font-size:33px}}
+
+/* Twint discovery: no numbers, problem titles in red */
+main#case5 .tw-3 b{color:var(--accent)!important}
