@@ -737,3 +737,11 @@ main#case5 .tw-lh{font-weight:600!important;font-size:clamp(24px,2.6vw,38px)!imp
 main#case5 .tw-ia-t{margin:clamp(72px,9vw,128px) 0 0;font:600 clamp(16px,1.3vw,19px)/1.3 var(--f-body);letter-spacing:-.005em;color:var(--ink)}
 main#case5 .tw-ia-t + .tw-iafig{margin-top:var(--s2)}
 main#case5 .tw-ia-t + .tw-iafig{margin-top:20px!important}
+
+/* Twint panels: plain bullet points, no dividers */
+main#case5 .tw-life ul{list-style:disc!important;padding-left:1.2em!important;gap:8px!important;margin-top:auto}
+main#case5 .tw-life li{border-top:0!important;padding:0!important;display:list-item!important}
+main#case5 .tw-life li::marker{color:var(--accent)}
+main#case5 .tw-life>div:last-child li::marker{color:#ff5a5f}
+main#case5 .tw-life ul{margin-top:0!important}
+main#case5 .tw-life>div{min-height:clamp(200px,19vw,270px)!important}
