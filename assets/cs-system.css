@@ -651,3 +651,26 @@ main#case4 .kd-gift{display:none!important}
 
 /* KaDeWe: no divider line above the numbers */
 main#case4 .kd-glance{border-top:0!important}
+
+/* KaDeWe Validation & Delivery: rising staircase from prototype to launch */
+main#case4 .kd-stairs{counter-reset:ks;display:grid;gap:12px;margin-top:var(--s4);padding:0;list-style:none}
+main#case4 .kd-stairs li{counter-increment:ks;position:relative;display:flex;flex-direction:column;justify-content:space-between;gap:20px;padding:20px 20px 22px;border:0!important;border-top:3px solid var(--ink)!important;background:#efefec;color:var(--ink);font:500 clamp(17px,1.4vw,21px)/1.25 var(--f-display);min-height:140px}
+main#case4 .kd-stairs li::before{content:"0" counter(ks);position:static;width:auto;height:auto;border-radius:0;background:none!important;font:300 clamp(40px,4.4vw,64px)/1 var(--f-display);letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.5px var(--ink)}
+main#case4 .kd-stairs li em{position:absolute;top:18px;right:18px;font:600 11px/1 var(--f-body);letter-spacing:.1em;text-transform:uppercase;font-style:normal;color:var(--muted)}
+main#case4 .kd-stairs li:nth-child(n+4){background:#e4e4e0}
+main#case4 .kd-stairs li:last-child{background:var(--accent);border-top-color:var(--accent)!important;color:#fff}
+main#case4 .kd-stairs li:last-child::before{-webkit-text-stroke-color:#fff}
+main#case4 .kd-stairs li:last-child em{color:rgba(255,255,255,.85)}
+main#case4 .kd-stairs li:last-child span{font-size:clamp(22px,2.2vw,32px);letter-spacing:-.01em}
+@media(min-width:900px){
+  main#case4 .kd-stairs{grid-template-columns:repeat(5,1fr);align-items:end;gap:10px}
+  main#case4 .kd-stairs li:nth-child(1){min-height:150px}
+  main#case4 .kd-stairs li:nth-child(2){min-height:210px}
+  main#case4 .kd-stairs li:nth-child(3){min-height:270px}
+  main#case4 .kd-stairs li:nth-child(4){min-height:330px}
+  main#case4 .kd-stairs li:nth-child(5){min-height:390px}
+}
+@media(max-width:899px){
+  main#case4 .kd-stairs li:nth-child(2){margin-left:6%}main#case4 .kd-stairs li:nth-child(3){margin-left:12%}
+  main#case4 .kd-stairs li:nth-child(4){margin-left:18%}main#case4 .kd-stairs li:nth-child(5){margin-left:24%}
+}
