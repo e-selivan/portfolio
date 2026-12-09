@@ -676,3 +676,5 @@ main#case4 .kd-stairs li:last-child span{font-size:clamp(22px,2.2vw,32px);letter
 }
 main#case4 .kd-stairs li::before{color:var(--ink)!important;-webkit-text-stroke:0!important;font-weight:400}
 main#case4 .kd-stairs li:last-child::before{color:#fff!important}
+main#case4 .kd-refl .kd-opp{color:#fafaf8}
+main#case4 .kd-refl .kd-opp{max-width:none!important;text-wrap:balance}
