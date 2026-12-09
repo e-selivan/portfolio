@@ -546,3 +546,15 @@ main#case3 .tf-dsn>.wrap>.two.kd-two:first-child .read{max-width:none}
 main#case3 .tf-dsn>.wrap>.two.kd-two:first-child .read p:first-child{max-width:24em;font:500 clamp(24px,3vw,42px)/1.2 var(--f-display);letter-spacing:-.02em;color:#fafaf8;margin-bottom:var(--s3)}
 main#case3 .tf-claim{font-size:clamp(11px,2.95vw,44px)}
 @media(max-width:600px){main#case3 .tf-claim{white-space:normal;font-size:26px;line-height:1.15}}
+
+/* Hero image after the title fits fully on screen: never taller than the viewport minus the nav (desktop) */
+@media(min-width:900px){
+  main.cs2 .kd-herov{margin-inline:auto;width:min(100%,max(640px,calc((100svh - 128px)*var(--hr,1.6))))}
+  main#case4 .kd-herov{--hr:1.5}
+  main#case5 .kd-herov{--hr:1.434}
+  main#case6 .kd-herov{--hr:1.66}
+  main#case7 .kd-herov{--hr:1.703}
+}
+
+/* KaDeWe: smaller key numbers, whole figure in red (no black+red mix) */
+main#case4 .kd-big,main#case4 .kd-imp .kd-big{font-size:clamp(40px,5.2vw,76px);color:var(--accent)}
