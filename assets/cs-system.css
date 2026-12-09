@@ -716,3 +716,12 @@ main#case5 .tw-life>div:last-child .tw-pn{color:#ff5a5f}
   main#case5 .tw-fu{grid-template-columns:4fr 8fr;column-gap:clamp(32px,5vw,80px);align-items:center}
   main#case5 .tw-fu .tw-ft{display:block}
 }
+
+/* Twint UX architecture: title above the panels, more air */
+main#case5 .tw-lh{margin:clamp(72px,9vw,128px) 0 0;font:300 clamp(26px,3vw,44px)/1.1 var(--f-display);letter-spacing:-.02em;color:var(--ink);max-width:18em}
+main#case5 .tw-life{margin-top:var(--s3);gap:clamp(16px,2vw,28px)}
+main#case5 .tw-life>div{padding:clamp(28px,3vw,44px) clamp(24px,2.6vw,40px) clamp(32px,3.4vw,48px);min-height:clamp(240px,24vw,340px);gap:clamp(20px,2vw,32px)}
+main#case5 .tw-life li{padding-top:14px}
+main#case5 .tw-life ul{gap:12px}
+main#case5 .tw-iafig{margin-top:clamp(72px,9vw,128px)}
+main#case5 .tw-lh{font-weight:600!important;font-size:clamp(24px,2.6vw,38px)!important;letter-spacing:-.025em!important}
