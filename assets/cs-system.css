@@ -566,3 +566,27 @@ main#case4 .kd-f4 b{grid-column:2;margin-bottom:var(--s5)}
 main#case4 .kd-f4 p{grid-column:2}
 main#case4 .kd-f4 li{grid-template-columns:2em 1fr!important;column-gap:.15em}
 main#case4 .kd-f4 .kd-n{font-variant-numeric:tabular-nums}
+
+/* KaDeWe journey map v2: three clear columns joined by orthogonal connectors; red = path to the connected account */
+main#case4 .j2-card{fill:#fff;stroke:var(--ink);stroke-width:1}
+main#case4 .j2-card.d{stroke-dasharray:4 5;stroke:var(--muted)}
+main#case4 .j2-hub{fill:var(--ink)}
+main#case4 .j2-out{fill:var(--accent)}
+main#case4 .j2-t{font:500 18px var(--f-display);letter-spacing:-.005em;fill:var(--ink)}
+main#case4 .j2-ht{font:500 21px var(--f-display);letter-spacing:-.01em;fill:#fafaf8}
+main#case4 .j2-hs{font:400 14px var(--f-body);fill:#c9c8c3}
+main#case4 .j2-ot{font:500 20px var(--f-display);letter-spacing:-.01em;fill:var(--ink)}
+main#case4 .j2-ot.a{fill:#fff}
+main#case4 .j2-l{stroke:var(--ink);stroke-width:1.25;fill:none}
+main#case4 .j2-l.d{stroke-dasharray:3 5;stroke:var(--muted)}
+main#case4 .j2-r{stroke:var(--accent);stroke-width:2;fill:none}
+main#case4 .j2-rd{fill:var(--accent)}
+main#case4 .j2-pill{fill:#fafaf8}
+main#case4 .j2-or{font:500 12px var(--f-body);fill:var(--muted);text-anchor:middle;letter-spacing:.04em}
+
+/* Consistent case-study headers: title/label on top, supporting paragraph underneath, left-aligned with the title */
+@media(min-width:900px){
+  main.cs2 .kd-two:not(.xr-pair){grid-template-columns:minmax(0,1fr);gap:var(--s4)}
+  main.cs2 .kd-two:not(.xr-pair)>.kd-read{max-width:46rem;padding-top:0;margin-top:0}
+}
+main.cs2 .kd-two>div>.kd-opp{margin-top:var(--s5)!important}
