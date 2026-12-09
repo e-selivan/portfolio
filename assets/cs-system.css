@@ -684,3 +684,7 @@ main#case4 .kd-stairs li:last-child span{font-size:clamp(20px,2vw,28px)}
 
 /* KaDeWe hero: capped display size so the 1512px source stays crisp */
 @media(min-width:900px){main#case4 .kd-herov{max-width:1040px}}
+
+/* KaDeWe: numbers closer to the hero image */
+main#case4 .kd-glance{padding-top:0!important}
+@media(min-width:900px){main#case4 .kd-hero{padding-bottom:0}main#case4 .kd-herov{margin-bottom:0}}
