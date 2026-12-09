@@ -1606,11 +1606,16 @@ html,body{overflow-x:clip}
     <div class="wrap">
       <div class="kd-two">
         <div><p class="kd-k rv">Design</p><h2 class="kd-title rv">From registration to a connected loyalty experience</h2></div>
-        <div class="kd-read rv"><p>The design work focused on simplifying access and making loyalty useful once customers were connected.</p></div>
+        <div class="kd-read rv"><p>The design work focused on simplifying access and making loyalty useful once customers were connected. It is organized in two parts.</p></div>
       </div>
 
+      <ol class="kd-parts">
+        <li class="rv"><p class="kd-k">Part 1</p><h3>Connecting customers to the digital experience</h3><p>Registration, account creation, and loyalty linking.</p></li>
+        <li class="rv"><p class="kd-k">Part 2</p><h3>Making loyalty part of online shopping</h3><p>A new digital home for membership and benefits.</p></li>
+      </ol>
+
       <div class="kd-ch">
-        <p class="kd-k rv">Chapter 01</p><h3 class="kd-h3 rv">Connecting customers to the digital experience</h3><p class="kd-sub rv">Registration, account creation, and loyalty linking</p>
+        <p class="kd-k rv">Part 1</p><h3 class="kd-h3 rv">Connecting customers to the digital experience</h3><p class="kd-sub rv">Registration, account creation, and loyalty linking</p>
         <div class="kd-two kd-rg">
           <h4 class="kd-xh rv">Different customers. Different starting points.</h4>
           <div class="kd-read rv"><p>The challenge wasn't a registration form. It was connecting customers with different relationships to KaDeWe: online loyalty accounts, physical cards, eCommerce accounts without membership, or none of these.</p><p>A single flow couldn't serve them all without unnecessary steps.</p></div>
@@ -1631,7 +1636,7 @@ html,body{overflow-x:clip}
 
       <div class="kd-ch">
         <div class="kd-two">
-          <div><p class="kd-k rv">Chapter 02</p><h3 class="kd-h3 rv">Making loyalty part of online shopping</h3><p class="kd-sub rv">A new digital home for membership and benefits</p></div>
+          <div><p class="kd-k rv">Part 2</p><h3 class="kd-h3 rv">Making loyalty part of online shopping</h3><p class="kd-sub rv">A new digital home for membership and benefits</p></div>
           <div class="kd-read rv"><p>Connecting accounts was only the first step. Customers also needed a reason to use their membership online.</p><p>Three features addressed customer needs and the business goals of engagement, retention, and cross-channel shopping.</p></div>
         </div>
 
@@ -2156,11 +2161,19 @@ html,body{overflow-x:clip}
     });
     // nav: smooth in-page jumps without piling up history entries
     var links=[].slice.call(c2.querySelectorAll('.csnav a[href^="#'+px+'-"]'));
-    links.forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var t=document.getElementById(a.getAttribute('href').slice(1));if(t){t.scrollIntoView();t.focus({preventScroll:true})}})});
-    if('IntersectionObserver' in window){
-      var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){if(a.getAttribute('href')==='#'+e.target.id)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')})}})},{rootMargin:'-30% 0px -60% 0px'});
-      [].slice.call(c2.querySelectorAll('section[id]')).forEach(function(x){so.observe(x)});
+    var secs=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1))}),lock=null;
+    function setCur(id){links.forEach(function(a){if(a.getAttribute('href')==='#'+id)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')})}
+    function spy(){
+      if(c2.hidden||lock)return;
+      var probe=Math.min(innerHeight*.4,260),cur=null;
+      secs.forEach(function(t){if(t&&t.getBoundingClientRect().top<=probe)cur=t.id});
+      if(innerHeight+scrollY>=document.documentElement.scrollHeight-4&&secs.length){var last=secs[secs.length-1];if(last)cur=last.id}
+      setCur(cur||'');
     }
+    links.forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var id=a.getAttribute('href').slice(1),t=document.getElementById(id);if(t){lock=id;setCur(id);t.scrollIntoView();t.focus({preventScroll:true})}})});
+    // a click selects its link immediately; the lock is released as soon as the visitor scrolls themselves
+    ['wheel','touchstart','keydown','mousedown'].forEach(function(ev){addEventListener(ev,function(){if(lock){lock=null}},{passive:true})});
+    addEventListener('scroll',spy,{passive:true});spy();
     [].slice.call(c2.querySelectorAll('[data-zoom]')).forEach(function(el){
       el.addEventListener('click',function(){zoom(el)});
       el.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();zoom(el)}});
