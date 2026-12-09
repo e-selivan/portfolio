@@ -621,3 +621,6 @@ main#case4 .kd-xo{fill:#F4262D}
 main#case4 .kd-xot{fill:#fff}main#case4 .kd-xod{fill:rgba(255,255,255,.92)}
 main#case4 .kd-xwrap{margin-bottom:clamp(96px,11vw,176px)!important}
 main#case4 .kd-xs{font-size:19px}
+
+/* "Our approach" is a lead-in to the heading, not a section label: plain text, no red tag */
+main#case4 .kd-lead-in{margin:var(--s3) 0 var(--s5);font:500 clamp(16px,1.3vw,19px)/1.3 var(--f-body);color:rgba(250,250,248,.62)}
