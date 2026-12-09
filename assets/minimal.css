@@ -1,0 +1,208 @@
+/* bold clean sans display (replaces Bricolage) */
+:root{--f-display:"Inter Tight","Inter","Helvetica Neue",Arial,sans-serif;--f-body:"Inter","Helvetica Neue",Arial,sans-serif}
+main#top h1,main#top h2,main#top h3,main#top .hv-h,main#top .pfh-k,main#top .ch,main#top .about *,footer#contact .ct-cta,.cs2 h1,.cs2 h2,.cs2 h3{font-variation-settings:normal!important;font-optical-sizing:auto}
+/* ==========================================================================
+   Minimal home page (exploration, loaded last).
+   Scope: the home view (main#top), the header and the footer.
+   Swiss / editorial: near-white paper, black type, grey captions, hairlines,
+   square corners, no accent colour. Content is unchanged.
+   ========================================================================== */
+
+/* ---------- tokens ---------- */
+body:has(main#top:not([hidden])){background:#fafaf8}
+main#top{
+  --paper:#fafaf8; --ink:#0b0b0b; --muted:#85857f; --line:#e6e6e1; --accent:#F4262D; --tint:transparent;
+  --plum:#0b0b0b; --lilac:#d8d8d3;
+  --cap:500 11.5px/1.4 var(--f-body);
+  background:#fafaf8;color:var(--ink);
+}
+main#top ::selection{background:#F4262D;color:#fafaf8}
+
+/* tiny uppercase caption style, reused everywhere */
+main#top .sec-head span,main#top .wc-meta dt,main#top .wc-lock,main#top .hw-n,main#top .xp2-yr,main#top .cv small,
+main#top .stat-l,main#top .pfh-k+*{letter-spacing:.06em}
+
+/* ---------- header ---------- */
+header{background:rgba(250,250,248,.86);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid #e6e6e1}
+header .mark{font:700 15px/1 var(--f-display);letter-spacing:.04em;text-transform:uppercase}
+header nav a{font:500 12px/1 var(--f-body)!important;letter-spacing:.08em;text-transform:uppercase}
+header nav ul{gap:clamp(22px,3vw,44px)}
+header nav a::after{bottom:4px}
+
+/* ---------- section frame: hairline top, label left, content right ---------- */
+main#top section.wrap{border-top:1px solid var(--line);padding-top:clamp(28px,3vw,44px)}
+main#top section.hv2{border-top:0}
+main#top .sec-head{display:flex;align-items:baseline;justify-content:space-between;margin:0 0 clamp(48px,7vw,104px);border:0;padding:0}
+main#top .sec-head h2,
+#work>.sec-head h2,#how>.sec-head h2,#experience>.sec-head h2{font:500 11.5px/1.4 var(--f-body)!important;letter-spacing:.08em!important;text-transform:uppercase;color:var(--ink)}
+main#top .sec-head span{font:var(--cap);text-transform:uppercase;color:var(--muted)}
+
+/* ---------- hero ---------- */
+.hv2{background:transparent}
+.hv-h{font-weight:700;letter-spacing:-.045em!important;line-height:.98}
+.hv-l1{color:var(--ink)}
+.hv-l2{color:var(--red)}
+.hv-sub{color:var(--muted);font-weight:400;max-width:22em}
+.hv-sub strong{color:var(--ink);font-weight:500}
+.hv-q{color:var(--muted);font:500 12px/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase}
+.hv-go{height:44px;padding:0 22px;border-radius:2px;background:#F4262D;color:#fafaf8;font:500 12px/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase}
+.hv-go:hover{background:var(--ink);color:#fafaf8}
+.hv2 .hv-replay{font:500 12px/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase}
+
+/* ---------- highlights: three quiet columns ---------- */
+.pfh{padding-bottom:clamp(72px,10vw,152px)!important}
+.pfh-grid{gap:0}
+.pfh-i{border-left:1px solid var(--line)}
+.pfh-i:first-child{border-left:0}
+.pfh-k{font-weight:700;letter-spacing:-.04em!important;color:var(--ink)}
+.pfh-t{font:500 12px/1.4 var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin-top:clamp(20px,2vw,32px)}
+.pfh-d{color:var(--muted)}
+
+/* ---------- work: image left, caption right, no cards ---------- */
+#work{padding-bottom:clamp(48px,6vw,96px)}
+#work .proj{border-top:1px solid var(--line);padding-top:clamp(16px,1.6vw,24px);padding-bottom:clamp(40px,5vw,72px);border-radius:0}
+#work .proj:first-child{border-top:0;padding-top:0}
+#work .proj .vis,#work .proj .vis img{border-radius:0!important;box-shadow:none}
+#work .proj .vis{background:#eeeeea}
+#work .proj h3{font-weight:700;letter-spacing:-.035em!important;color:var(--ink)}
+#work .proj .info p{color:var(--muted)}
+#work .proj-cta{display:inline-flex;height:44px;padding:0 22px;border-radius:2px;border:0;background:#0b0b0b;color:#fafaf8;font:500 12px/1 var(--f-body);letter-spacing:.08em;text-transform:uppercase}
+.proj:hover .proj-cta,.proj:focus-visible .proj-cta{background:var(--ink);border-color:transparent;color:#fafaf8}
+#work .wc-meta{border-top:1px solid var(--line);padding-top:16px;gap:8px 28px}
+#work .wc-meta dt{font:var(--cap);text-transform:uppercase;color:var(--muted)}
+#work .wc-meta dd{color:var(--ink)}
+#work .wc-lock{font:var(--cap);text-transform:uppercase;color:var(--muted)}
+#work .wc-lock svg{stroke:currentColor}
+#work .wc-out b{font-weight:700;letter-spacing:-.035em!important;color:var(--ink)}
+#work .wc-out span{color:var(--muted)}
+
+/* ---------- how I work: hairline columns ---------- */
+#how{padding-bottom:clamp(48px,6vw,96px)}
+.hw-grid{gap:0;border-top:1px solid var(--line)}
+.hw-card{border:0;border-left:1px solid var(--line);border-radius:0;background:transparent}
+.hw-card:first-child{border-left:0}
+.hw-n{font:var(--cap);text-transform:uppercase;color:var(--muted)}
+.hw-t{font-weight:600;letter-spacing:-.03em!important;color:var(--ink)}
+.hw-card p{color:var(--muted)}
+.hw-m,.hw-card .hw-m{color:var(--ink);border-top:1px solid var(--line)}
+
+/* ---------- experience: quiet table ---------- */
+.xp2-list>li{border-top:1px solid var(--line)}
+.xp2-yr{font:var(--cap);text-transform:uppercase;color:var(--muted)}
+.xp2-co{font-weight:600;letter-spacing:-.03em!important;color:var(--ink)}
+.xp2-role,.xp2-d{color:var(--muted)}
+.cv{background:transparent!important;border:0;border-top:1px solid var(--ink);border-radius:0;padding:16px 0 0}
+.cv small{font:var(--cap);text-transform:uppercase;color:var(--muted)}
+.cv b{font-weight:700;letter-spacing:-.035em!important}
+.cv *{border-radius:0}
+
+/* ---------- footer: light, large type, hairline ---------- */
+footer#contact{background:#fafaf8;color:var(--ink);border-top:1px solid #e6e6e1}
+footer#contact .ct-k{font:500 11.5px/1.4 var(--f-body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+footer#contact .ct-cta{color:var(--ink);font-weight:700;letter-spacing:-.045em!important}
+footer#contact .ct-row a,footer#contact .ct-c,footer#contact .ct-note,footer#contact .ct-note b{color:var(--ink)}
+footer#contact .ct-note{color:var(--muted)}
+footer#contact .ct-row li+li{border-left-color:#d8d8d3}
+footer#contact .ct-bottom{border-top:0!important}
+footer#contact a{text-decoration-color:#bdbdb8}
+.hv-l1,.hv-l2{font-weight:700}
+
+/* accent #F4262D: used sparingly */
+:root{--red:#F4262D}
+.hv-l2{color:var(--red)}
+.hv-go:hover,.hv-go:focus-visible{background:var(--ink)}
+header nav a:hover,header .mark:hover{color:var(--red)}
+#work .proj h3{transition:color .2s}
+main#top .hw-n{color:var(--red)!important}
+footer#contact .ct-cta:hover,footer#contact a:hover{color:var(--red)}
+footer#contact .ct-cta span,footer#contact .ct-cta svg{color:var(--red)}
+
+/* round 2 */
+.hv-sub strong{color:var(--muted);font-weight:400}
+main#top .hw-n{display:none!important}
+#work .wc-out b{color:var(--red)}
+.pfh-i:first-child .pfh-k{color:var(--red)}
+.cv b{color:var(--red)}
+.xp2 .cv,.cv{flex-direction:column!important;align-items:flex-start!important;justify-content:flex-start!important;gap:16px!important;min-height:0!important}
+.cv .pdf{margin-bottom:.5em}
+.xp2 .cv b,.cv b{font-size:clamp(26px,2.5vw,34px)!important;white-space:nowrap}
+.cv>span:first-child{flex:none}
+.cv:hover .pdf,.cv:focus-visible .pdf{background:var(--ink)!important;color:#fff!important;border-color:var(--ink)}
+.cv .pdf{margin:0!important}
+.hv-go:hover,.hv-go:focus-visible{background:#0b0b0b!important;color:#fafaf8!important}
+/* case study meta: same type for label and value, label in grey */
+#work .wc-meta dt,#work .wc-meta dd{font:400 14px/1.4 var(--f-body)!important;letter-spacing:0!important;text-transform:none!important}
+#work .wc-meta dt{color:var(--muted)}
+#work .wc-meta dd{color:var(--ink)}
+/* How I work: closing line = body style, red */
+.hw-m{font:700 18px/1.6 var(--f-body)!important;letter-spacing:0!important;color:var(--red)!important;max-width:34em;text-wrap:auto}
+.hw-m::before{background:var(--red)}
+footer#contact .ct-cta,footer#contact .ct-cta:hover{color:var(--red)}
+/* smaller case study covers (exploration only) for a sharper image */
+@media (min-width:900px){#work .work-grid .proj{grid-template-columns:minmax(0,4.4fr) minmax(0,4fr)}}
+
+/* Telefónica cover: two native-resolution phone recordings, taller box so the phones render larger */
+#work .work-grid .vis.cover:has(video[data-cover]){aspect-ratio:1700/1550}
+
+/* Admin cover: transparent MacBook mockup, no backdrop, box matches the artwork's proportions */
+#work .work-grid .vis.cover:has(img[src*="cover_twint"]){aspect-ratio:1915/1138;background:transparent}
+
+/* Xara cover: vector-rendered editor with transparent corners, no backdrop */
+#work .work-grid .vis.cover:has(img[src*="cover_xara"]){aspect-ratio:1217/965;background:transparent}
+
+/* KaDeWe cover: phone recording, same canvas as the Telefónica cover */
+#work .work-grid .vis.cover:has(video[poster*="kadewe"]){aspect-ratio:1700/1550}
+
+/* Case study cards: black button by default; on hover the button and the headline turn red */
+#work .proj .proj-cta{background:#0b0b0b!important;color:#fafaf8!important;transition:background .2s}
+#work .proj:hover .proj-cta,#work .proj:focus-visible .proj-cta,#work .proj-cta:hover{background:#F4262D!important;color:#fafaf8!important}
+#work .proj:hover h3,#work .proj:focus-visible h3,#work .proj:hover h3 .u,#work .proj:focus-visible h3 .u{color:#F4262D!important}
+#work .proj h3,#work .proj h3 .u{transition:color .2s}
+
+/* Case study rows: no divider under For/Role; equal space above and below each cover */
+#work .wc-out{border-top:0!important}
+#work .work-grid .proj{margin-bottom:0!important;padding-top:clamp(40px,5vw,72px);padding-bottom:clamp(40px,5vw,72px)}
+#work .work-grid .proj:first-child{padding-top:0}
+
+/* How I work: no grey divider above the closing line, only the short red accent */
+.hw-m,.hw-card .hw-m{border-top:0!important}
+
+/* Footer: © line shares the baseline of the "This portfolio…" line; credit line in red */
+footer#contact .ct-bottom{align-items:flex-end!important}
+footer#contact .ct-c,footer#contact .ct-note{font-size:14px;line-height:1.5}
+footer#contact .ct-c{margin:0;color:var(--muted)}
+footer#contact .ct-note b{color:var(--red)}
+
+/* Experience: current employer in red */
+.xp2-list>li:first-child .xp2-co{color:var(--red)}
+
+/* Experience: full width list, resume block underneath */
+#experience .xp2-grid{grid-template-columns:minmax(0,1fr)!important}
+#experience .xp2 .cv,#experience .cv{min-height:0!important}
+
+
+/* How I work: no divider above the illustrations */
+.hw-grid{border-top:0!important}
+
+/* Section titles: white label on a red highlight */
+main#top .sec-head h2,#work>.sec-head h2,#how>.sec-head h2,#experience>.sec-head h2{display:inline-block;background:var(--red);color:#fafaf8!important;padding:5px 9px 4px;font-size:12px!important;line-height:1.3!important;border-radius:0}
+
+/* Dividers between page sections run edge to edge at any screen width (project dividers stay at content width) */
+main#top{overflow-x:clip}
+main#top > section.wrap{max-width:none;padding-left:max(var(--gutter),calc((100% - 1600px)/2 + var(--gutter)));padding-right:max(var(--gutter),calc((100% - 1600px)/2 + var(--gutter)))}
+
+/* Highlights: three columns vertically centred between the section dividers */
+main#top section.pfh{padding-top:clamp(56px,7vw,104px)!important;padding-bottom:clamp(56px,7vw,104px)!important}
+
+/* Footer: back on the dark background */
+footer#contact{background:var(--deep,#0b0b0b)!important;color:#fafaf8;border-top:0}
+footer#contact .ct-k{color:rgba(250,250,248,.6)}
+footer#contact .ct-row a,footer#contact .ct-c,footer#contact .ct-note{color:rgba(250,250,248,.62)}
+footer#contact .ct-row a{color:#fafaf8}
+footer#contact .ct-row li+li{border-left-color:rgba(250,250,248,.28)}
+footer#contact a{text-decoration-color:rgba(250,250,248,.35)}
+footer#contact .ct-note b{color:var(--red)}
+footer#contact a:hover{color:var(--red)}
+
+/* Resume block: no rule above "Want the full picture?" */
+.cv,.xp2 .cv{border-top:0!important;padding-top:0!important}

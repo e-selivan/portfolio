@@ -7,9 +7,9 @@
 <meta name="description" content="Resume of Katya Selivanova, Senior Product Designer based in Berlin. Available in English and German.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap">
 <style>
-:root{--paper:#F7F4EE;--ink:#000;--muted:#6a6280;--line:#ddd7ca;--accent:#000;--dot:#B49AFF;--f-display:"Bricolage Grotesque","Inter Display","Helvetica Neue",Arial,sans-serif;--f-body:"Instrument Sans",Inter,system-ui,-apple-system,"Segoe UI",sans-serif;--gutter:clamp(20px,4vw,56px);color-scheme:light}
+:root{--paper:#fafaf8;--ink:#0b0b0b;--muted:#6f6f69;--line:#e6e6e1;--accent:#0b0b0b;--red:#F4262D;--dot:#F4262D;--f-display:"Inter Tight","Inter","Helvetica Neue",Arial,sans-serif;--f-body:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--gutter:clamp(20px,4vw,56px);color-scheme:light}
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.55 var(--f-body);-webkit-font-smoothing:antialiased}
@@ -55,6 +55,33 @@ dt{font-size:12px;color:var(--muted)}dd{margin:0;font-size:15px}
 .ed h4{margin-top:0}
 .ed p{margin:0;color:var(--muted);font-size:14.5px}.ed .y{margin-top:6px}
 .lg{display:flex;flex-wrap:wrap;gap:8px}.lg .pill{color:var(--muted);font-size:14px;padding:5px 14px}.lg b{font-weight:500;color:var(--ink)}
+/* homepage style: square, red CTA; bold Inter Tight display; red label tags; black focus */
+:focus-visible{outline-color:var(--ink);border-radius:0}
+::selection{background:var(--red);color:#fafaf8}
+.bar{background:color-mix(in srgb,#fafaf8 94%,transparent)}
+.bar .back{color:var(--ink);font-weight:500}
+.bar .back:hover{color:var(--red)}
+.sw{border-radius:0;border-color:var(--line);padding:2px}.sw button{border-radius:0;font-weight:500;color:var(--muted)}
+.sw button:hover{color:var(--ink)}
+.sw button{padding:8px 12px;font-size:13px;letter-spacing:.04em}
+.sw button[aria-pressed="true"]{background:#eeeeea;color:var(--ink)}
+.dl{background:var(--ink);color:#fafaf8;border-radius:0;padding:13px 20px;font:600 14px/1 var(--f-body);transition:background .2s}
+.dl:hover{background:var(--red);color:#fafaf8;opacity:1}
+a:hover{color:var(--red)}
+.top h1{font:700 clamp(40px,6.4vw,84px)/1 var(--f-display);letter-spacing:-.035em;color:var(--ink)}
+.sub b{font:600 clamp(20px,2vw,24px)/1.2 var(--f-display);letter-spacing:-.02em}
+.top+.r{border-top:1px solid var(--ink)}
+.r>h2{margin:0;font:600 15px/1.4 var(--f-body);color:var(--ink);letter-spacing:0;text-transform:none}
+.r.exp>h2{margin-bottom:12px}
+.prof p:first-child{font:600 clamp(20px,2vw,26px)/1.25 var(--f-display);letter-spacing:-.02em}
+.job h3{font:700 clamp(22px,2.2vw,28px)/1.15 var(--f-display);letter-spacing:-.03em}
+.rl b{font-weight:600}
+.sk h4,.ed h4{font:600 19px/1.25 var(--f-display);letter-spacing:-.02em}
+.sk .n{color:var(--red);font-weight:600}
+.pill{border-radius:0}
+.job li::before{border-radius:0;width:5px;height:5px}
+.when .pill{border:0;padding:0;font-size:14px;line-height:1.4;color:var(--ink);white-space:normal}
+.job .when small{margin-top:4px}
 @media screen and (max-width:760px){
  .r,.job{grid-template-columns:1fr}
  .contact dl{grid-template-columns:1fr}
@@ -63,7 +90,7 @@ dt{font-size:12px;color:var(--muted)}dd{margin:0;font-size:15px}
 }
 @media print{
  @page{size:A4;margin:12mm 13mm 12mm}
- :root{--paper:#fff;--ink:#000;--muted:#6a6280;--line:#ddd7ca;--accent:#000;--dot:#B49AFF}
+ :root{--paper:#fff;--ink:#000;--muted:#6f6f69;--line:#e6e6e1;--accent:#000;--dot:#F4262D}
  body{font-size:9pt;line-height:1.32;background:#fff;color:#000}
  .bar{display:none}.wrap{max-width:none;padding:0}
  .top h1{font-size:30pt}.sub b{font-size:12.5pt}.sub span{font-size:9pt}
@@ -84,7 +111,7 @@ dt{font-size:12px;color:var(--muted)}dd{margin:0;font-size:15px}
 <div class="bar"><div class="in">
   <a class="back" href="index.html">&larr; Portfolio</a>
   <div class="tools">
-    <div class="sw" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true">English</button><button type="button" data-l="de" aria-pressed="false">Deutsch</button></div>
+    <div class="sw" role="group" aria-label="Language"><button type="button" data-l="en" aria-pressed="true" aria-label="English">EN</button><button type="button" data-l="de" aria-pressed="false" aria-label="Deutsch">DE</button></div>
     <a class="dl" id="dl" href="resume-en.pdf" download="CV-Katya-Selivanova-EN.pdf"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 21h16"/></svg><span>Download PDF</span></a>
   </div>
 </div></div>
