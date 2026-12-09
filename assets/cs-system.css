@@ -758,3 +758,8 @@ footer#contact .ct-k{display:block;width:fit-content;margin:0 0 clamp(20px,3vw,3
 main#top #work,main#top #how,main#top #experience{padding-top:clamp(88px,9vw,152px)!important;padding-bottom:clamp(104px,10.5vw,176px)!important}
 main#top #highlights{padding-top:clamp(112px,9vw,150px)!important;padding-bottom:clamp(112px,9vw,150px)!important}
 footer#contact{padding-top:clamp(112px,10vw,168px)!important}
+
+/* Home card for the admin tool: the same animated dashboard as in the case study */
+#work .work-grid .vis.cover:has(.tw-homedash){aspect-ratio:auto!important;background:transparent!important;display:block}
+#work .tw-homedash{width:100%}
+#work .tw-homedash .dash-s{border-radius:14px;box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(0,0,0,.25)}
