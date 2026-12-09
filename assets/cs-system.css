@@ -753,3 +753,8 @@ main#top #work .wc-meta dd{font-weight:700!important;color:var(--ink)}
 footer#contact .ct-k{display:inline-block;background:#F4262D;color:#fafaf8!important;padding:5px 9px 4px;font:500 12px/1.3 var(--f-body);letter-spacing:.08em;text-transform:uppercase;border-radius:0}
 footer#contact .ct-k{align-self:start;margin-top:clamp(8px,1vw,14px)}
 footer#contact .ct-k{display:block;width:fit-content;margin:0 0 clamp(20px,3vw,36px)}
+
+/* Home: more white space between the sections */
+main#top #work,main#top #how,main#top #experience{padding-top:clamp(88px,9vw,152px)!important;padding-bottom:clamp(104px,10.5vw,176px)!important}
+main#top #highlights{padding-top:clamp(112px,9vw,150px)!important;padding-bottom:clamp(112px,9vw,150px)!important}
+footer#contact{padding-top:clamp(112px,10vw,168px)!important}
