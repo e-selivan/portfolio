@@ -598,3 +598,4 @@ main#case4 .kd-pri li{display:flex;flex-direction:column;gap:var(--s5);backgroun
 main#case4 .kd-pri .kd-n{display:none}
 main#case4 .kd-pri h3{margin:0!important;font:600 clamp(24px,2.3vw,34px)/1.1 var(--f-display)!important;letter-spacing:-.03em;color:var(--accent)}
 main#case4 .kd-pri p{margin:0;max-width:none;font:400 clamp(16px,1.25vw,18px)/1.5 var(--f-body);color:var(--muted)}
+main#case4 .j2-note{font:400 12.5px var(--f-body);fill:var(--muted)}
