@@ -725,3 +725,11 @@ main#case5 .tw-life li{padding-top:14px}
 main#case5 .tw-life ul{gap:12px}
 main#case5 .tw-iafig{margin-top:clamp(72px,9vw,128px)}
 main#case5 .tw-lh{font-weight:600!important;font-size:clamp(24px,2.6vw,38px)!important;letter-spacing:-.025em!important}
+
+/* Twint design solution: alternate image/text sides, text aligned to the top of the image */
+@media(min-width:900px){
+  main#case5 .tw-fu{align-items:start}
+  main#case5 .tw-fu:nth-of-type(odd){grid-template-columns:8fr 4fr}
+  main#case5 .tw-fu:nth-of-type(odd) .tw-fm{order:-1}
+  main#case5 .tw-fu .tw-ft .kd-n{margin-bottom:var(--s3)}
+}
