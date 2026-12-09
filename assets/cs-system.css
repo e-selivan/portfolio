@@ -646,23 +646,8 @@ main#case4 .kd-m3p .kd-ms figcaption b{color:inherit}
 /* KaDeWe hero: transparent cut-out of laptop + phone, no frame or backdrop */
 main#case4 .kd-herov .kd-cut{box-shadow:none!important;background:transparent!important;border-radius:0;width:100%;height:auto;display:block}
 
-/* KaDeWe: impact numbers sit on the hero image, no divider */
-main#case4 .kd-herov{position:relative}
-main#case4 .kd-hm3{margin-top:var(--s3)}
-@media(min-width:900px){
-  main#case4 .kd-hm3{position:absolute;left:3%;bottom:2%;width:62%;margin:0;grid-template-columns:repeat(3,1fr);gap:clamp(20px,2.4vw,40px)}
-  main#case4 .kd-hm3>div:nth-child(n){margin-top:0}
-  main#case4 .kd-hm3 .kd-mc{font-size:clamp(13px,1vw,15px);max-width:15em}
-  main#case4 .kd-hm3 .kd-big{font-size:clamp(32px,3.6vw,52px)}
-}
-main#case4 .kd-hm3>div{border-top:0!important;padding-top:0!important}
-@media(min-width:900px){
-  main#case4 .kd-herov{padding-bottom:clamp(120px,11vw,160px)}
-  main#case4 .kd-hm3{bottom:0;left:4%}
-}
-@media(min-width:900px){
-  main#case4 .kd-herov{--hr:1.62;padding-bottom:clamp(96px,8vw,120px)}
-}
-
 /* KaDeWe: gift cards block hidden for now (markup kept in index.html; remove this rule to show it again) */
 main#case4 .kd-gift{display:none!important}
+
+/* KaDeWe: no divider line above the numbers */
+main#case4 .kd-glance{border-top:0!important}
