@@ -609,3 +609,15 @@ main#case4 .kd-parts li{border:1px solid rgba(250,250,248,.22);border-radius:4px
 main#case4 .kd-parts .kd-k{align-self:flex-start;margin:0}
 main#case4 .kd-parts h3{margin:0;font:600 clamp(24px,2.3vw,34px)/1.1 var(--f-display);letter-spacing:-.03em;color:#fafaf8}
 main#case4 .kd-parts li>p:last-child{margin:0;font:400 clamp(16px,1.25vw,18px)/1.5 var(--f-body);color:#bdbcb7}
+
+/* KaDeWe design part 1 journey map: higher contrast on black, journey types in panels, no purple, more space after */
+main#case4 .kd-xb{fill:rgba(255,255,255,.09);stroke:rgba(255,255,255,.62)}
+main#case4 .kd-xc{stroke:rgba(255,255,255,.62)}
+main#case4 .kd-xq{fill:rgba(255,255,255,.06);stroke:rgba(255,255,255,.85);stroke-width:1.4}
+main#case4 .kd-xl{stroke:rgba(255,255,255,.88);stroke-width:1.4}
+main#case4 .kd-xt,main#case4 .kd-xs{fill:#fff}
+main#case4 .kd-xd{fill:#fff}main#case4 .kd-xar{fill:#fff}
+main#case4 .kd-xo{fill:#F4262D}
+main#case4 .kd-xot{fill:#fff}main#case4 .kd-xod{fill:rgba(255,255,255,.92)}
+main#case4 .kd-xwrap{margin-bottom:clamp(96px,11vw,176px)!important}
+main#case4 .kd-xs{font-size:19px}
