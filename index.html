@@ -343,6 +343,10 @@ footer .ct-note b{font-weight:500;color:var(--ivory)}
 .ctp-s{min-height:1.5em;margin:18px 0 0;font-size:15px;color:var(--muted)}
 @media(max-width:700px){footer .ct-list{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+::view-transition-old(root){animation:vtOut .22s cubic-bezier(.4,0,.6,1) both}
+::view-transition-new(root){animation:vtIn .38s cubic-bezier(.22,.61,.36,1) .06s both}
+@keyframes vtOut{to{opacity:0}}
+@keyframes vtIn{from{opacity:0}}
 
 /* ---------- case study ---------- */
 [hidden]{display:none!important}
@@ -1252,7 +1256,7 @@ html,body{overflow-x:clip}
           <div class="hv-ask">
             <p class="hv-q" role="status">Too complicated?</p>
             <button class="hv-go" type="button" data-hv-go>Make it simple</button>
-            <button class="hv-replay" type="button" data-hv-replay hidden><span aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9.3 4.5A8 8 0 1 1 4.8 8.6"/><path d="M1.6 7.4L4.8 8.6L6 12"/></svg></span>Replay</button>
+            <button class="hv-replay" type="button" data-hv-replay hidden><span aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10.2"/><path d="M15.6 9.1A4.7 4.7 0 1 0 16.7 12.2"/><path d="M15.9 6.9v2.6h-2.6"/></svg></span>Replay</button>
           </div>
         </figcaption>
       </figure>
@@ -1323,7 +1327,7 @@ html,body{overflow-x:clip}
         <h3><span class="u">Making Gamification Work for Finance</span></h3>
         <div class="more"><div class="more-in"><p>Designing a playful reward experience that balances customer engagement, sponsor visibility, and brand trust.</p>
         <span class="proj-cta">See details</span>
-        <dl class="wc-meta"><div><dt>For</dt><dd>TWINT</dd></div><div><dt>Role</dt><dd>Design Lead</dd></div></dl><ul class="wc-out" aria-label="Outcomes"><li><b>20M+</b> spins in 2025, reported by TWINT</li></ul></div></div>
+        <dl class="wc-meta"><div><dt>For</dt><dd>TWINT</dd></div><div><dt>Role</dt><dd>Design Lead</dd></div></dl><ul class="wc-out" aria-label="Outcomes"><li><b>20M+</b> spins in 2025</li></ul></div></div>
       </div>
     </a>
 
@@ -1383,7 +1387,7 @@ html,body{overflow-x:clip}
       <div class="info">
         <h3><span class="u">Making Gamification Work for Finance</span></h3>
         <div class="more"><div class="more-in"><p>Designing a playful reward experience that balances customer engagement, sponsor visibility, and brand trust.</p>
-        <dl class="wc-meta"><div><dt>For</dt><dd>TWINT</dd></div><div><dt>Role</dt><dd>Design Lead</dd></div></dl><ul class="wc-out" aria-label="Outcomes"><li><b>20M+</b> spins in 2025, reported by TWINT</li></ul></div></div>
+        <dl class="wc-meta"><div><dt>For</dt><dd>TWINT</dd></div><div><dt>Role</dt><dd>Design Lead</dd></div></dl><ul class="wc-out" aria-label="Outcomes"><li><b>20M+</b> spins in 2025</li></ul></div></div>
       </div>
     </a>
 
@@ -2114,11 +2118,14 @@ html,body{overflow-x:clip}
   function route(first){
     var v=caseFor(location.hash),h=location.hash;
     if(cur===null&&v&&!first)homeY=window.scrollY;
+    var sw=(v!==cur)?'instant':'auto';
     var go=function(){
+      var de=document.documentElement;if(sw==='instant')de.style.scrollBehavior='auto';
       home.hidden=!!v;cases.forEach(function(c){c.hidden=c!==v});
-      if(!v){var el=document.getElementById(h.slice(1));if(el&&el!==home)el.scrollIntoView();else if(!first)window.scrollTo(0,h?0:homeY);window.dispatchEvent(new Event('scroll'))}
-      else{var t=h.indexOf('#'+v.getAttribute('data-prefix')+'-')===0?document.getElementById(h.slice(1)):null;if(t)t.scrollIntoView();else window.scrollTo(0,0)}
+      if(!v){var el=document.getElementById(h.slice(1));if(el&&el!==home)el.scrollIntoView({behavior:sw});else if(!first)window.scrollTo({top:h?0:homeY,left:0,behavior:sw});window.dispatchEvent(new Event('scroll'))}
+      else{var t=h.indexOf('#'+v.getAttribute('data-prefix')+'-')===0?document.getElementById(h.slice(1)):null;if(t)t.scrollIntoView({behavior:sw});else window.scrollTo({top:0,left:0,behavior:sw})}
       cur=v;
+      requestAnimationFrame(function(){requestAnimationFrame(function(){de.style.scrollBehavior=''})});
     };
     if(!first&&document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches)document.startViewTransition(go);else go();
   }

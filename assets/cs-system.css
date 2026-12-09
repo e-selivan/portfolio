@@ -360,7 +360,7 @@ main.cs2 .kd-herov{margin-bottom:0}
 .hv2 .hv-replay,.hv-replay{color:#0b0b0b;text-decoration:none;gap:8px;padding:0 4px}
 .hv-replay:hover{color:#F4262D;text-decoration:none}
 .hv-replay span{display:inline-flex;align-items:center;margin:0;text-decoration:none}
-.hv-replay svg{display:block;width:14px;height:14px;overflow:visible}
+.hv-replay svg{display:block;width:18px;height:18px;overflow:visible}
 .hv-replay:focus-visible{outline:2px solid #0b0b0b;outline-offset:3px}
 
 /* Xara principles: the description column starts exactly where the intro paragraph above starts */
@@ -745,3 +745,6 @@ main#case5 .tw-life li::marker{color:var(--accent)}
 main#case5 .tw-life>div:last-child li::marker{color:#ff5a5f}
 main#case5 .tw-life ul{margin-top:0!important}
 main#case5 .tw-life>div{min-height:clamp(200px,19vw,270px)!important}
+
+/* Home: company names and roles in bold */
+main#top #work .wc-meta dd{font-weight:700!important;color:var(--ink)}
