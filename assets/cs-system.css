@@ -777,3 +777,6 @@ main#case3 #b-testing .ov-m3+.ov-find{margin-top:clamp(56px,7vw,104px)}
 main#case3 #b-testing .kd-read .vt-proto{padding:clamp(20px,2.4vw,28px) 0 0!important;border:0!important}
 main#case3 #b-testing .ov-m3>div{border-top:0!important;padding-top:0!important}
 main#case3 .band.learn p{font-size:clamp(20px,2.2vw,30px)!important;line-height:1.3!important;max-width:30em}
+main#case3 #b-testing .ov-find{gap:clamp(16px,1.8vw,24px)!important}
+main#case3 #b-testing .ov-find .kd-k{margin-bottom:0!important}
+main#case3 #b-testing .ov-find .kd-read{margin-top:0!important;padding-top:0!important}
