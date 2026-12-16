@@ -773,3 +773,5 @@ main#case3 .ov-m3 .kd-mc b{display:block;margin-bottom:6px;font-weight:600;color
 main#case3 .ov-find{margin-top:clamp(56px,7vw,104px)}
 main#case3 .ov-cap{margin-top:clamp(28px,3vw,44px)!important;font:400 13px/1.5 var(--f-body)!important;color:var(--muted)!important;letter-spacing:.01em}
 @media(max-width:899px){main#case3 .ov-m3{gap:36px}}
+main#case3 #b-testing .ov-m3+.ov-find{margin-top:clamp(56px,7vw,104px)}
+main#case3 #b-testing .kd-read .vt-proto{padding:clamp(20px,2.4vw,28px) 0 0!important;border:0!important}
