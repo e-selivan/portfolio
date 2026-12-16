@@ -763,3 +763,13 @@ footer#contact{padding-top:clamp(112px,10vw,168px)!important}
 #work .work-grid .vis.cover:has(.tw-homedash){aspect-ratio:auto!important;background:transparent!important;display:block}
 #work .tw-homedash{width:100%}
 #work .tw-homedash .dash-s{border-radius:14px;box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px -24px rgba(0,0,0,.25)}
+
+/* O2 case study: outcome & validation metrics */
+main#case3 .ov-m3{margin-top:clamp(56px,7vw,104px)}
+main#case3 .ov-m3 .kd-big{font-size:clamp(52px,6.2vw,96px)!important;white-space:nowrap}
+main#case3 .ov-m3 .kd-big span{font-weight:500}
+main#case3 .ov-m3 .kd-mc{max-width:17em;font-weight:400!important;color:var(--muted)!important}
+main#case3 .ov-m3 .kd-mc b{display:block;margin-bottom:6px;font-weight:600;color:var(--ink);letter-spacing:0}
+main#case3 .ov-find{margin-top:clamp(56px,7vw,104px)}
+main#case3 .ov-cap{margin-top:clamp(28px,3vw,44px)!important;font:400 13px/1.5 var(--f-body)!important;color:var(--muted)!important;letter-spacing:.01em}
+@media(max-width:899px){main#case3 .ov-m3{gap:36px}}
