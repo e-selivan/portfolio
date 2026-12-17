@@ -844,3 +844,4 @@ main#case6 .vi-grid-v .vi-res{grid-template-columns:repeat(2,minmax(0,1fr))}
   main#case6 .vi-grid-v{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start}
 }
 main#case6 .vi-part .vi-note{margin-top:clamp(28px,3vw,40px)}
+main#case6 .vi-hero .vi-bars{margin-top:24px}
