@@ -896,3 +896,5 @@ main#case6 .vi-concl b{font-weight:600;color:var(--accent)}
 main#case6 .vi-nps-n{display:flex;align-items:baseline;gap:.22em}
 main#case6 .vi-nps-n .vi-arr{font-size:.55em;font-weight:400;color:var(--muted)}
 main#case6 .vi-nps-n em{font-style:normal;color:var(--accent)}
+main#case6 .vi-nps-n{gap:.4em}
+main#case6 .vi-nps-n em{color:inherit;font:inherit;letter-spacing:inherit}
