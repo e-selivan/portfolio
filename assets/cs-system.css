@@ -893,3 +893,6 @@ main#case6 .vi-concl{margin:clamp(8px,1vw,16px) 0 0;max-width:34em;font:400 clam
 main#case6 .vi-concl b{font-weight:600;color:var(--accent)}
 @media(min-width:900px){main#case6 .vi-cats{grid-template-columns:minmax(0,4fr) minmax(0,8fr)}}
 @media(max-width:560px){main#case6 .vi-cm2{grid-template-columns:1fr}}
+main#case6 .vi-nps-n{display:flex;align-items:baseline;gap:.22em}
+main#case6 .vi-nps-n .vi-arr{font-size:.55em;font-weight:400;color:var(--muted)}
+main#case6 .vi-nps-n em{font-style:normal;color:var(--accent)}
