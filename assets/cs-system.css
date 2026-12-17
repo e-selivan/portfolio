@@ -835,3 +835,12 @@ main#case6 .vi-st li{display:block}
 main#case6 .vi-st strong{display:block;margin-bottom:14px}
 main#case6 .vi-st b{display:block;font:600 clamp(17px,1.5vw,20px)/1.25 var(--f-display)}
 main#case6 .vi-st span{margin-top:4px}
+
+/* Xara: validation block with a single lead sentence */
+main#case6 .vi-grid-v{gap:clamp(36px,4.5vw,64px)}
+main#case6 .vi-txt p{font:400 clamp(19px,1.9vw,26px)/1.4 var(--f-display);letter-spacing:-.01em;max-width:30em;margin:0}
+main#case6 .vi-grid-v .vi-res{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:900px){
+  main#case6 .vi-grid-v{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start}
+}
+main#case6 .vi-part .vi-note{margin-top:clamp(28px,3vw,40px)}
