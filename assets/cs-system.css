@@ -850,3 +850,12 @@ main#case6 .vi-hero .vi-bars{margin-top:24px}
 @media(min-width:900px){main#case6 .vi-grid-v{grid-template-columns:minmax(0,1fr)}}
 main#case6 .vi-grid-v .vi-res{max-width:none}
 main#case6 .vi-grid-v .vi-res>div:first-child .vi-n{color:var(--accent)}
+
+/* Xara: early retention subsection */
+main#case6 .vi-rt{margin-top:clamp(56px,7vw,96px);padding-top:clamp(24px,3vw,36px);border-top:1px solid var(--line);display:grid;gap:24px clamp(32px,5vw,72px);align-items:start}
+main#case6 .vi-rtt h4{margin:0 0 8px;font:600 clamp(18px,1.6vw,22px)/1.25 var(--f-display);letter-spacing:-.01em;color:var(--ink)}
+main#case6 .vi-rtt p{margin:0;max-width:24em;font:400 15px/1.5 var(--f-body);color:var(--muted)}
+main#case6 .vi-rtm{list-style:none;margin:0;padding:0;display:flex;gap:clamp(32px,5vw,72px)}
+main#case6 .vi-rtm strong{display:block;font:600 clamp(32px,3.4vw,48px)/1 var(--f-display);letter-spacing:-.03em;color:var(--ink);white-space:nowrap}
+main#case6 .vi-rtm span{display:block;margin-top:8px;font:400 14px/1.3 var(--f-body);color:var(--muted)}
+@media(min-width:900px){main#case6 .vi-rt{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}}
