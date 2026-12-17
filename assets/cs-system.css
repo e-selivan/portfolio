@@ -877,3 +877,19 @@ main#case6 .vi-nps{display:flex;align-items:baseline;gap:clamp(16px,2vw,28px)}
 main#case6 .vi-nps strong{font:700 clamp(40px,4.4vw,64px)/1 var(--f-display);letter-spacing:-.03em;color:var(--ink);white-space:nowrap}
 main#case6 .vi-nps .vi-hi{color:var(--accent)}
 main#case6 .vi-nps .vi-arr{font:400 clamp(28px,3vw,44px)/1 var(--f-display);color:var(--muted)}
+
+/* Xara: concept validation results in two categories */
+main#case6 .vi-st1{grid-template-columns:minmax(0,1fr)}
+main#case6 .vi-st1 span{max-width:24em}
+main#case6 .vi-cats{display:grid;gap:clamp(40px,5vw,64px) clamp(32px,4vw,64px)}
+main#case6 .vi-ck{margin:0 0 clamp(16px,2vw,24px);font:600 13px/1.3 var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+main#case6 .vi-cat{border-top:1px solid var(--ink);padding-top:clamp(16px,2vw,24px)}
+main#case6 .vi-cm2{display:grid;gap:clamp(28px,3vw,40px) clamp(24px,3vw,48px);grid-template-columns:repeat(2,minmax(0,1fr))}
+main#case6 .vi-cm b{display:block;margin-top:12px;font:600 17px/1.3 var(--f-display);color:var(--ink)}
+main#case6 .vi-cm p{margin:6px 0 0;max-width:22em;font:400 15px/1.5 var(--f-body);color:var(--muted)}
+main#case6 .vi-n span{font-weight:500;color:var(--muted)}
+main#case6 .vi-n.vi-red{color:var(--accent)}
+main#case6 .vi-concl{margin:clamp(8px,1vw,16px) 0 0;max-width:34em;font:400 clamp(18px,1.7vw,22px)/1.45 var(--f-display);letter-spacing:-.01em;color:var(--ink)}
+main#case6 .vi-concl b{font-weight:600;color:var(--accent)}
+@media(min-width:900px){main#case6 .vi-cats{grid-template-columns:minmax(0,4fr) minmax(0,8fr)}}
+@media(max-width:560px){main#case6 .vi-cm2{grid-template-columns:1fr}}
