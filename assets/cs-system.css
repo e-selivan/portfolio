@@ -780,3 +780,46 @@ main#case3 .band.learn p{font-size:clamp(20px,2.2vw,30px)!important;line-height:
 main#case3 #b-testing .ov-find{gap:clamp(16px,1.8vw,24px)!important}
 main#case3 #b-testing .ov-find .kd-k{margin-bottom:0!important}
 main#case3 #b-testing .ov-find .kd-read{margin-top:0!important;padding-top:0!important}
+
+/* Xara: combined Validation & Impact */
+main#case6 .vi-st{list-style:none;margin:clamp(40px,5vw,72px) 0 0;padding:0;display:grid;gap:28px clamp(24px,3vw,48px);grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);padding-top:clamp(20px,2.4vw,32px)}
+main#case6 .vi-st li{position:relative}
+main#case6 .vi-st strong{display:inline;font:600 clamp(28px,3vw,42px)/1 var(--f-display);letter-spacing:-.03em;color:var(--ink);margin-right:.3em}
+main#case6 .vi-st b{font:500 15px/1.3 var(--f-body);color:var(--ink)}
+main#case6 .vi-st span{display:block;margin-top:8px;font:400 15px/1.4 var(--f-body);color:var(--muted)}
+main#case6 .vi-part{margin-top:clamp(72px,9vw,136px)}
+main#case6 .vi-h{margin:0 0 clamp(24px,3vw,40px);font:600 clamp(22px,2.2vw,30px)/1.2 var(--f-display);letter-spacing:-.02em;color:var(--ink)}
+main#case6 .vi-grid{display:grid;gap:clamp(36px,5vw,72px);align-items:start}
+main#case6 .vi-txt p{margin:0 0 1em;max-width:32em;font:400 16.5px/1.65 var(--f-body);color:var(--ink)}
+main#case6 .vi-res{display:grid;gap:clamp(32px,4vw,48px);grid-template-columns:repeat(2,minmax(0,1fr))}
+main#case6 .vi-res>div,main#case6 .vi-side>div:first-child{border-top:1px solid var(--ink);padding-top:clamp(16px,2vw,24px)}
+main#case6 .vi-n{display:block;font:700 clamp(44px,5vw,72px)/1 var(--f-display);letter-spacing:-.04em;color:var(--ink);white-space:nowrap;font-variant-numeric:tabular-nums}
+main#case6 .vi-res b,main#case6 .vi-side b,main#case6 .vi-hero b{display:block;margin-top:12px;font:600 17px/1.3 var(--f-display);color:var(--ink)}
+main#case6 .vi-res p,main#case6 .vi-side p,main#case6 .vi-hero p{margin:6px 0 0;max-width:26em;font:400 15px/1.5 var(--f-body);color:var(--muted)}
+main#case6 .vi-bars{margin-top:20px;display:grid;gap:8px}
+main#case6 .vi-bar{display:grid;grid-template-columns:48px 1fr auto;align-items:center;gap:12px;font:400 13px/1 var(--f-body);color:var(--muted)}
+main#case6 .vi-bar i{display:block;height:8px;width:var(--w);background:color-mix(in srgb,var(--ink) 22%,transparent);transform:scaleX(0);transform-origin:left;transition:transform 1s cubic-bezier(.2,.7,.2,1) .25s}
+main#case6 .vi-bar.vi-hi i{background:var(--accent)}
+main#case6 .vi-bar em{font:600 13px/1 var(--f-body);font-style:normal;color:var(--ink);font-variant-numeric:tabular-nums}
+main#case6 .in .vi-bar i{transform:scaleX(1)}
+main#case6 .vi-impact{padding-top:clamp(48px,6vw,88px);border-top:1px solid var(--line)}
+main#case6 .vi-impact .vi-h{margin-bottom:8px}
+main#case6 .vi-src{margin:0 0 clamp(28px,3.5vw,48px);font:400 14px/1.4 var(--f-body);color:var(--muted)}
+main#case6 .vi-hero{border-top:2px solid var(--accent);padding-top:clamp(20px,2.6vw,32px)}
+main#case6 .vi-big{display:block;font:700 clamp(84px,13vw,188px)/.9 var(--f-display);letter-spacing:-.05em;color:var(--accent);font-variant-numeric:tabular-nums}
+main#case6 .vi-hero b{font-size:clamp(19px,1.7vw,24px);margin-top:16px}
+main#case6 .vi-hero .vi-bars{max-width:30em}
+main#case6 .vi-side{display:grid;gap:clamp(32px,4vw,48px)}
+main#case6 .vi-ret{padding-top:0}
+main#case6 .vi-rk{margin:0 0 12px!important;font:600 13px/1.3 var(--f-body)!important;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)!important}
+main#case6 .vi-ret ul{list-style:none;margin:0;padding:0;display:flex;gap:clamp(24px,3vw,40px)}
+main#case6 .vi-ret li strong{display:block;font:600 clamp(22px,2vw,28px)/1.1 var(--f-display);letter-spacing:-.02em;color:var(--ink)}
+main#case6 .vi-ret li span{display:block;margin-top:4px;font:400 13px/1.3 var(--f-body);color:var(--muted)}
+main#case6 .vi-note{margin:clamp(36px,4vw,56px) 0 0;max-width:40em;padding-top:16px;border-top:1px solid var(--line);font:400 13.5px/1.55 var(--f-body);color:var(--muted)}
+@media(min-width:900px){
+  main#case6 .vi-grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+  main#case6 .vi-grid-i{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+}
+@media(max-width:899px){main#case6 .vi-st{grid-template-columns:1fr}main#case6 .vi-st li{padding-bottom:4px}}
+@media(max-width:560px){main#case6 .vi-res{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){main#case6 .vi-bar i{transform:none;transition:none}}
