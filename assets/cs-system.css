@@ -871,3 +871,9 @@ main#case6 .vi-st2 li{border-top:0;padding-top:0}
 main#case6 .vi-st2 li::before{display:none}
 main#case6 .vi-side>div{border-top:1px solid var(--ink);padding-top:clamp(16px,2vw,24px)}
 main#case6 .vi-side .vi-bars{max-width:26em}
+
+/* Xara: NPS closing metric */
+main#case6 .vi-nps{display:flex;align-items:baseline;gap:clamp(16px,2vw,28px)}
+main#case6 .vi-nps strong{font:700 clamp(40px,4.4vw,64px)/1 var(--f-display);letter-spacing:-.03em;color:var(--ink);white-space:nowrap}
+main#case6 .vi-nps .vi-hi{color:var(--accent)}
+main#case6 .vi-nps .vi-arr{font:400 clamp(28px,3vw,44px)/1 var(--f-display);color:var(--muted)}
