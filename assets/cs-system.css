@@ -867,3 +867,5 @@ main#case6 .vi-st2{grid-template-columns:repeat(2,minmax(0,1fr))}
 main#case6 .vi-fig{margin:0!important}
 main#case6 .vi-p0{margin-top:clamp(48px,6vw,88px)}
 @media(max-width:899px){main#case6 .vi-st2{grid-template-columns:1fr}}
+main#case6 .vi-st2 li{border-top:0;padding-top:0}
+main#case6 .vi-st2 li::before{display:none}
