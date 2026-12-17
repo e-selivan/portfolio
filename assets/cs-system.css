@@ -823,3 +823,15 @@ main#case6 .vi-note{margin:clamp(36px,4vw,56px) 0 0;max-width:40em;padding-top:1
 @media(max-width:899px){main#case6 .vi-st{grid-template-columns:1fr}main#case6 .vi-st li{padding-bottom:4px}}
 @media(max-width:560px){main#case6 .vi-res{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){main#case6 .vi-bar i{transform:none;transition:none}}
+
+/* Xara: methodology strip, stacked and aligned */
+main#case6 .vi-st{border-top:0;padding-top:0;margin-top:clamp(48px,6vw,88px);gap:clamp(28px,3vw,48px)}
+main#case6 .vi-st li{padding-top:clamp(20px,2.2vw,28px);border-top:1px solid var(--ink);display:grid;grid-template-columns:auto 1fr;grid-template-areas:"n l" "d d";column-gap:16px;align-items:baseline}
+main#case6 .vi-st li::before{content:"";position:absolute;left:0;top:-4px;width:7px;height:7px;border-radius:50%;background:var(--accent)}
+main#case6 .vi-st strong{grid-area:n;margin:0;font:600 clamp(44px,5vw,72px)/.95 var(--f-display);letter-spacing:-.04em}
+main#case6 .vi-st b{grid-area:l;font:500 clamp(16px,1.4vw,19px)/1.2 var(--f-display);letter-spacing:0}
+main#case6 .vi-st span{grid-area:d;margin-top:14px;font:400 15px/1.45 var(--f-body)}
+main#case6 .vi-st li{display:block}
+main#case6 .vi-st strong{display:block;margin-bottom:14px}
+main#case6 .vi-st b{display:block;font:600 clamp(17px,1.5vw,20px)/1.25 var(--f-display)}
+main#case6 .vi-st span{margin-top:4px}
